@@ -675,18 +675,43 @@ def _word_in(text: str, word: str) -> bool:
 
 
 def _item_tokens(text: str) -> list[str]:
-    """Significant words of an ingredient name, for matching against step
-    text. 'boneless chicken thighs' needs 'boneless', 'chicken', and
-    'thighs' all present somewhere in the steps; 'dried navy beans' needs
-    all three. Tier 2 reruns this against the ingredient tree instead."""
-    return [t for t in re.findall(r"[a-z]+", text.lower()) if len(t) >= 3]
+    """The head noun of an ingredient name: its last word. 'boneless
+    chicken thighs' matches a step's 'thighs' or 'thigh'; 'unsalted
+    butter' matches a step's 'butter'; 'tomatoes' matches a step's
+    'tomato'. Matching only the head noun, singular or plural, keeps a
+    sound recipe from failing on a modifier the steps never repeat.
+    Tier 2 reruns this against the ingredient tree instead."""
+    words = [t for t in re.findall(r"[a-z]+", text.lower()) if len(t) >= 3]
+    if not words:
+        return []
+    return [words[-1]]
+
+
+def _head_noun_forms(head: str) -> list[str]:
+    """Singular and plural forms of a head noun: 'tomato' matches
+    'tomatoes', 'thighs' matches 'thigh'."""
+    forms = {head, head + "s", head + "es"}
+    if head.endswith("s") and len(head) > 3:
+        base = head[:-1]
+        forms |= {base, base + "s", base + "es"}
+    if head.endswith("es") and len(head) > 4:
+        base = head[:-2]
+        forms |= {base, base + "s", base + "es"}
+    return sorted(forms, key=len, reverse=True)
 
 
 def _item_used(item: str, steps_joined: str) -> bool:
     if not item:
         return False
     tokens = _item_tokens(item)
-    return bool(tokens) and all(_word_in(steps_joined, token) for token in tokens)
+    if not tokens:
+        return False
+    for token in tokens:
+        if any(
+            _word_in(steps_joined, form) for form in _head_noun_forms(token)
+        ):
+            return True
+    return False
 
 
 def check_coherence(recipe: dict, where: str) -> list[Finding]:
