@@ -726,16 +726,16 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
             )
 
     # A step uses a food with no line (warning the reviewer must clear).
+    # Water and ice are in every kitchen; a step may mention them with no
+    # line, so they are not foods the check looks for.
     line_words = " ".join(
         [line.get("item", "") for _, line in _all_lines(recipe)]
         + [line.get("text", "") for _, line in _all_lines(recipe)]
     ).lower()
-    pantry_lower = {word.lower() for word in PANTRY_EXCEPTIONS}
+    checked_foods = [food for food in COMMON_FOODS if food not in PANTRY_EXCEPTIONS]
     for text in steps_text:
         lowered = text.lower()
-        for food in COMMON_FOODS:
-            if food in pantry_lower:
-                continue
+        for food in checked_foods:
             if re.search(rf"(?<![a-z]){re.escape(food)}(?![a-z])", lowered) and food not in line_words:
                 findings.append(
                     Finding(
