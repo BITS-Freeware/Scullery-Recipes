@@ -771,12 +771,14 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
             )
         )
 
-    # Step durations add up to within 25% of cook (warning).
+    # Step durations add up to within 25% of cook (warning). Each time in
+    # a step counts once, with its lower bound; two steps of "5 minutes"
+    # add up as two steps.
     if None not in (cook,) and cook > 0:
-        durations = set()
+        durations = []
         for text in steps_text:
             for match in TIME_RE.finditer(text):
-                durations.add(_time_seconds(match))
+                durations.append(_time_seconds(match))
         summed = sum(durations)
         if summed < cook * 0.75:
             findings.append(

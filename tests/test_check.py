@@ -394,6 +394,19 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"), level=check_mod.WARNING)
         self.assertIn("COHERENCE_COOK_TIME", found)
 
+    def test_repeated_durations_across_steps_all_count(self):
+        # Two steps of "5 minutes" add up as two steps, not one: the sum
+        # must reach within 25% of a 600-second cook time.
+        recipe = good_recipe()
+        recipe["times"]["cook"] = 600
+        recipe["times"]["total"] = 1300
+        recipe["stepSections"][0]["steps"] = [
+            {"text": "Cook the onion over medium heat until soft, 5 minutes.", "timers": [300]},
+            {"text": "Add the garlic and cook until fragrant, 5 minutes.", "timers": [300]},
+        ]
+        found = codes(check_mod.check_coherence(recipe, "x"), level=check_mod.WARNING)
+        self.assertNotIn("COHERENCE_COOK_TIME", found)
+
     def test_celsius_mismatch_fails(self):
         recipe = good_recipe()
         recipe["stepSections"][0]["steps"][0]["text"] = (
