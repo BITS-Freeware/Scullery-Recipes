@@ -694,34 +694,34 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
     steps_text = [step.get("text", "") for _, step in _all_steps(recipe)]
     steps_joined = " ".join(steps_text).lower()
 
-    # Every ingredient line is used in some step, by its item or by its
-    # section's name.
-    for section, line in _all_lines(recipe):
-        item = (line.get("item") or "").lower()
-        section_name = (section.get("name") or "").lower()
-        used = _item_used(item, steps_joined)
-        if not used and _item_used(section_name, steps_joined):
-            used = True
-        if not used:
-            findings.append(
-                Finding(
-                    ERROR, "COHERENCE_LINE_UNUSED", where,
-                    f"ingredient line '{line.get('text', '')}' is never used in a step",
-                )
-            )
-
-    # Every ingredient section is used: its name appears in a step, or one
-    # of its lines is used.
+    # An unused section is reported once, as the section; its lines are
+    # not reported separately.
+    unused_sections = set()
     for section in recipe.get("ingredientSections", []):
         section_name = (section.get("name") or "").lower()
         name_used = _item_used(section_name, steps_joined)
         lines_used = any(_item_used(line.get("item", "").lower(), steps_joined)
                          for line in section.get("lines", []))
         if not (name_used or lines_used):
+            unused_sections.add(id(section))
             findings.append(
                 Finding(
                     ERROR, "COHERENCE_SECTION_UNUSED", where,
                     f"ingredient section '{section.get('name', '')}' is never used",
+                )
+            )
+
+    # Every ingredient line is used in some step, by its item. Lines of an
+    # unused section are not reported; the section carries the defect.
+    for section, line in _all_lines(recipe):
+        if id(section) in unused_sections:
+            continue
+        item = (line.get("item") or "").lower()
+        if not _item_used(item, steps_joined):
+            findings.append(
+                Finding(
+                    ERROR, "COHERENCE_LINE_UNUSED", where,
+                    f"ingredient line '{line.get('text', '')}' is never used in a step",
                 )
             )
 
@@ -904,10 +904,12 @@ def run_all(root: str, base=None) -> list[Finding]:
         findings += check_versions(slug, manifest, recipes, base)
         for recipe_id, (path, recipe) in sorted(recipes.items()):
             where = os.path.relpath(path, root)
-            findings += check_source_shape(recipe, recipe_schema, where)
-            findings += check_words(recipe, where)
-            findings += check_prose(recipe, where)
-            findings += check_coherence(recipe, where)
+            shape = check_source_shape(recipe, recipe_schema, where)
+            findings += shape
+            if not any(f.level == ERROR for f in shape):
+                findings += check_words(recipe, where)
+                findings += check_prose(recipe, where)
+                findings += check_coherence(recipe, where)
             library[f"{slug}/{recipe_id}"] = recipe
 
     findings += check_duplicates(library, overlaps)
