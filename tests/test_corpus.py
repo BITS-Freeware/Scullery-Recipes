@@ -28,7 +28,12 @@ def findings_for(path):
     recipe = check_mod.load_json(path)
     schema, _ = check_mod.load_schemas(REPO_ROOT)
     found = []
-    found += check_mod.check_source_shape(recipe, schema, path)
+    shape = check_mod.check_source_shape(recipe, schema, path)
+    found += shape
+    if any(f.level == check_mod.ERROR for f in shape):
+        # A shape error is the recipe's defect; the content checks read a
+        # recipe the schema already rejected. Same rule as run_all.
+        return found
     found += check_mod.check_words(recipe, path)
     found += check_mod.check_prose(recipe, path)
     found += check_mod.check_coherence(recipe, path)
@@ -63,6 +68,19 @@ class TestCorpus(unittest.TestCase):
                 self.assertTrue(warnings, f"{name}: warning-class fixture produced no warning")
             else:
                 self.assertTrue(errors, f"{name}: fixture produced no error")
+
+    def test_every_broken_recipe_has_exactly_one_finding_code(self):
+        # The corpus README: a broken recipe differs from its clean base in
+        # exactly one way, so it produces exactly one finding code.
+        for name in self.manifest["broken"]:
+            entry = self.answers["broken"][name]
+            found = findings_for(os.path.join(CORPUS, entry["file"]))
+            found_codes = {f.code for f in found}
+            self.assertEqual(
+                len(found_codes), 1,
+                f"{name}: expected exactly one finding code, got {sorted(found_codes)}:"
+                f" {[f'{f.level} {f.code}: {f.message}' for f in found]}",
+            )
 
     def test_every_control_is_sound(self):
         for name in self.manifest["controls"]:

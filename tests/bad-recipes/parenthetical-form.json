@@ -34,7 +34,8 @@
           "preparation": "sliced"
         },
         {
-          "text": "1 (14-ounce) can diced tomatoes"
+          "text": "1 (14-ounce) can diced tomatoes",
+          "item": "diced tomatoes"
         }
       ]
     }
@@ -50,7 +51,7 @@
           ]
         },
         {
-          "text": "Add the remaining olive oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes.",
+          "text": "Add the remaining olive oil, the onion, and the diced tomatoes. Cook over medium heat until the onion softens, 4 to 5 minutes.",
           "timers": [
             240
           ]
