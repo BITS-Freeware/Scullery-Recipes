@@ -1,0 +1,67 @@
+{
+  "id": "control-roast-chicken",
+  "title": "Roast Chicken",
+  "summary": "A whole roast chicken. High heat crisps the skin.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 3900,
+    "total": 5000
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 whole chicken, about 3½ pounds",
+          "amount": "1",
+          "item": "whole chicken"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 425°F (220°C). Rub the whole chicken with the olive oil and salt.",
+          "timers": []
+        },
+        {
+          "text": "Roast the whole chicken until the thickest part reads 165°F, 1 hour to 1 hour 15 minutes.",
+          "timers": [
+            3600
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-roast-chicken",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

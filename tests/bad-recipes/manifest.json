@@ -1,0 +1,48 @@
+{
+  "broken": [
+    "brand-name",
+    "celsius-only",
+    "certification-term",
+    "cook-time-mismatch",
+    "filler-words",
+    "food-without-line",
+    "four-sentence-step",
+    "juice-of",
+    "long-sentence",
+    "oil-marginal",
+    "oil-too-hot",
+    "oven-marginal",
+    "oven-too-low",
+    "parenthetical-form",
+    "schema-missing-field",
+    "schema-unknown-key",
+    "timer-mismatch",
+    "total-less-than-sum",
+    "unused-line",
+    "unused-section",
+    "wrong-celsius"
+  ],
+  "controls": [
+    "control-bean-soup",
+    "control-chicken-a",
+    "control-chicken-b",
+    "control-egg-fried",
+    "control-guacamole",
+    "control-oatmeal",
+    "control-pancakes",
+    "control-pasta",
+    "control-rice",
+    "control-roast-chicken",
+    "control-stir-fry"
+  ],
+  "reviewer-defects": [
+    "baking-soda-no-acid",
+    "chicken-no-165",
+    "cream-carbonara",
+    "garlic-oil-room-temp",
+    "raw-dough-served-raw",
+    "rinsed-risotto",
+    "ten-minute-stew",
+    "ten-times-salt"
+  ]
+}

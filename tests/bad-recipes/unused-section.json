@@ -1,0 +1,81 @@
+{
+  "id": "unused-section",
+  "title": "Skillet Chicken",
+  "summary": "A simple skillet dinner for four. The chicken sears fast over high heat.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 720,
+    "total": 1500
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 pound boneless chicken thighs",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "boneless chicken thighs"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 onion, sliced",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "sliced"
+        }
+      ]
+    },
+    {
+      "name": "Garnish",
+      "lines": [
+        {
+          "text": "1 lemon, cut into wedges",
+          "amount": "1",
+          "item": "lemon",
+          "preparation": "cut into wedges"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add the boneless chicken thighs and cook until deep golden and 165°F in the center, 8 to 10 minutes per side.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Add the remaining olive oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes.",
+          "timers": [
+            240
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/unused-section",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

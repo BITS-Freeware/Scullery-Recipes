@@ -1,0 +1,70 @@
+{
+  "id": "control-bean-soup",
+  "title": "White Bean Soup",
+  "summary": "A hearty white bean soup. Soaking the beans shortens the cook.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 3000,
+    "total": 4000
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 pound dried navy beans",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "dried navy beans"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 carrots, chopped",
+          "amount": "2",
+          "item": "carrots",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Soak the dried navy beans overnight, then drain them. Cook the dried navy beans over medium heat with the onion and carrots until tender, 45 to 60 minutes.",
+          "timers": [
+            2700
+          ]
+        },
+        {
+          "text": "Season with salt and serve the soup hot, 5 minutes.",
+          "timers": [
+            300
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "soup"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-bean-soup",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scullery.cc/library/schemas/recipe-source.schema.json",
+  "title": "recipe-source",
+  "description": "Strict shape of one library recipe source file (modules/<slug>/recipes/<recipe-id>.json). recipe-v1 allows unknown keys, so a typo such as 'preperation' would pass it and vanish; this schema allows only the known keys plus provenance, nothing else.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "summary",
+    "yield",
+    "times",
+    "ingredientSections",
+    "stepSections",
+    "cuisine",
+    "categories",
+    "tags",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "description": "The recipe ID, chosen by hand and frozen once released. The file name must match it.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": {
+      "description": "The dish's common name, with the native name when it differs.",
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "description": "An original headnote: what the dish is and why the method works. An origin or history claim needs a source in provenance, or it is left out.",
+      "type": "string",
+      "minLength": 1
+    },
+    "yield": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["amount", "unit"],
+      "properties": {
+        "amount": {
+          "description": "A plain count as a string, such as '4' or '24'.",
+          "type": "string",
+          "pattern": "^[0-9]+(\\.[0-9]+)?$"
+        },
+        "unit": {
+          "description": "servings for cooked dishes, or the count's noun for baking, such as 'cookies'.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "times": {
+      "description": "Whole seconds. total includes resting, rising, or marinating and is at least prep plus cook.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["prep", "cook", "total"],
+      "properties": {
+        "prep": { "type": "integer", "minimum": 0 },
+        "cook": { "type": "integer", "minimum": 0 },
+        "total": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "ingredientSections": {
+      "description": "Named sections when a dish has parts; each line has text plus the parsed fields.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "lines"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "lines": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["text"],
+              "properties": {
+                "text": {
+                  "description": "The fixed grammar: AMOUNT UNIT ITEM, PREPARATION.",
+                  "type": "string",
+                  "minLength": 1
+                },
+                "amount": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$" },
+                "amountHigh": {
+                  "description": "The high end of a range such as '1 to 2'; amount holds the low end.",
+                  "type": "string",
+                  "pattern": "^[0-9]+(\\.[0-9]+)?$"
+                },
+                "unit": {
+                  "description": "From the app's unit catalog.",
+                  "type": "string",
+                  "minLength": 1
+                },
+                "item": { "type": "string", "minLength": 1 },
+                "preparation": { "type": "string", "minLength": 1 },
+                "note": { "type": "string", "minLength": 1 },
+                "optional": { "type": "boolean" },
+                "toTaste": { "type": "boolean" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "stepSections": {
+      "description": "Short imperative steps, one stage of work each. Every timer must match a duration in the step's text.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "steps"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "steps": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["text", "timers"],
+              "properties": {
+                "text": { "type": "string", "minLength": 1 },
+                "timers": {
+                  "description": "Timer durations in whole seconds; each must equal the lower bound of the time in the step's text.",
+                  "type": "array",
+                  "items": { "type": "integer", "minimum": 1 }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "cuisine": {
+      "description": "One name that resolves to a single cuisine-tree node, the most specific that fits.",
+      "type": "string",
+      "minLength": 1
+    },
+    "categories": {
+      "description": "Courses from the standard course list only.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "tags": {
+      "description": "From the library vocabulary: method, occasion, season, effort, the four allowed diet tags, and Kitchen-tested (only when a person cooked the recipe as written).",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "notes": {
+      "description": "Original tips, make-ahead and storage notes, variations.",
+      "type": "string"
+    },
+    "attribution": {
+      "description": "Always 'Scullery Recipe Library'.",
+      "type": "string",
+      "const": "Scullery Recipe Library"
+    },
+    "sourceURL": {
+      "description": "The recipe's page on scullery.cc.",
+      "type": "string",
+      "pattern": "^https://scullery\\.cc/library/"
+    },
+    "provenance": {
+      "description": "Source-only fields; the builder strips them, except the safety class, which becomes the advisory.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["written", "writer", "kitchenTested"],
+      "properties": {
+        "written": {
+          "description": "The date the recipe was written, YYYY-MM-DD.",
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "writer": { "type": "string", "minLength": 1 },
+        "sources": {
+          "description": "Sources for facts such as origins or safety temperatures, preferably government sources.",
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "kitchenTested": { "type": "boolean" },
+        "tester": { "type": "string", "minLength": 1 },
+        "testedOn": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "reviewer": {
+          "description": "The review by role and date, never by tool or model name.",
+          "type": "string",
+          "minLength": 1
+        },
+        "rawOrUndercooked": {
+          "description": "The safety class for a dish served raw or undercooked; the reviewer confirms it.",
+          "type": "string",
+          "enum": ["eggs", "meat", "fish"]
+        }
+      },
+      "allOf": [
+        {
+          "if": { "required": ["kitchenTested"], "properties": { "kitchenTested": { "const": true } } },
+          "then": { "required": ["tester", "testedOn"] }
+        }
+      ]
+    }
+  }
+}

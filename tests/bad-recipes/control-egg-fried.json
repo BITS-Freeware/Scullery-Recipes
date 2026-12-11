@@ -1,0 +1,57 @@
+{
+  "id": "control-egg-fried",
+  "title": "Skillet Fried Eggs",
+  "summary": "Crisp-edged fried eggs. The white sets while the yolk stays jammy.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 180,
+    "total": 500
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "4 eggs",
+          "amount": "4",
+          "item": "eggs"
+        },
+        {
+          "text": "1 tablespoon olive oil",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "olive oil"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the olive oil in a small skillet over medium-high heat until shimmering. Crack in the eggs and cook until the whites are set and the edges crisp, 3 to 4 minutes.",
+          "timers": [
+            180
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "breakfast"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-egg-fried",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

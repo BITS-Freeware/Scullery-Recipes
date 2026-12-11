@@ -1,0 +1,70 @@
+{
+  "id": "oil-too-hot",
+  "title": "Crisp Fried Chicken",
+  "summary": "Crisp fried chicken. The oil holds a steady temperature for an even crust.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 1020,
+    "total": 2000
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 pound chicken thighs",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "chicken thighs"
+        },
+        {
+          "text": "1 cup flour",
+          "amount": "1",
+          "unit": "cup",
+          "item": "flour"
+        },
+        {
+          "text": "1 quart oil",
+          "amount": "1",
+          "unit": "qt",
+          "item": "oil"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oil to 450°F in a deep pot over high heat. Fry the chicken thighs until deep golden and 165°F in the center, 12 to 15 minutes.",
+          "timers": [
+            720
+          ]
+        },
+        {
+          "text": "Drain on a rack and rest, 5 minutes.",
+          "timers": [
+            300
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/fry-base",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

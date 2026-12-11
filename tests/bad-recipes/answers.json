@@ -1,0 +1,313 @@
+{
+  "broken": {
+    "unused-line": {
+      "file": "unused-line.json",
+      "defects": [
+        {
+          "id": "unused-line-1",
+          "description": "an ingredient line (basmati rice) that no step uses"
+        }
+      ]
+    },
+    "unused-section": {
+      "file": "unused-section.json",
+      "defects": [
+        {
+          "id": "unused-section-1",
+          "description": "an ingredient section (Garnish) that no step uses"
+        }
+      ]
+    },
+    "timer-mismatch": {
+      "file": "timer-mismatch.json",
+      "defects": [
+        {
+          "id": "timer-mismatch-1",
+          "description": "a timer (999 seconds) that matches no time in its step's text"
+        }
+      ]
+    },
+    "total-less-than-sum": {
+      "file": "total-less-than-sum.json",
+      "defects": [
+        {
+          "id": "total-less-than-sum-1",
+          "description": "total time (900 seconds) is less than prep plus cook (1500 seconds)"
+        }
+      ]
+    },
+    "brand-name": {
+      "file": "brand-name.json",
+      "defects": [
+        {
+          "id": "brand-name-1",
+          "description": "a brand name (Instant Pot) in the headnote; the deny list bans it"
+        }
+      ]
+    },
+    "filler-words": {
+      "file": "filler-words.json",
+      "defects": [
+        {
+          "id": "filler-words-1",
+          "description": "banned filler word 'delicious' in the title"
+        }
+      ]
+    },
+    "certification-term": {
+      "file": "certification-term.json",
+      "defects": [
+        {
+          "id": "certification-term-1",
+          "description": "a certification term ('kosher'); no recipe is labeled kosher or halal"
+        }
+      ]
+    },
+    "parenthetical-form": {
+      "file": "parenthetical-form.json",
+      "defects": [
+        {
+          "id": "parenthetical-form-1",
+          "description": "a parenthetical equivalent ('1 (14-ounce) can') in an ingredient line"
+        }
+      ]
+    },
+    "juice-of": {
+      "file": "juice-of.json",
+      "defects": [
+        {
+          "id": "juice-of-1",
+          "description": "a 'juice of 1 lemon' phrasing instead of '1 lemon, juiced'"
+        }
+      ]
+    },
+    "long-sentence": {
+      "file": "long-sentence.json",
+      "defects": [
+        {
+          "id": "long-sentence-1",
+          "description": "a sentence of over 30 words in a step"
+        }
+      ]
+    },
+    "four-sentence-step": {
+      "file": "four-sentence-step.json",
+      "defects": [
+        {
+          "id": "four-sentence-step-1",
+          "description": "a step with four sentences; three at most"
+        }
+      ]
+    },
+    "celsius-only": {
+      "file": "celsius-only.json",
+      "defects": [
+        {
+          "id": "celsius-only-1",
+          "description": "a °C temperature (190°C) with no matching °F in its sentence"
+        }
+      ]
+    },
+    "wrong-celsius": {
+      "file": "wrong-celsius.json",
+      "defects": [
+        {
+          "id": "wrong-celsius-1",
+          "description": "220°C is not within 3° of 375°F; the conversion is wrong"
+        }
+      ]
+    },
+    "oven-too-low": {
+      "file": "oven-too-low.json",
+      "defects": [
+        {
+          "id": "oven-too-low-1",
+          "description": "an oven temperature (100°F) below the 150°F floor"
+        }
+      ]
+    },
+    "oven-marginal": {
+      "file": "oven-marginal.json",
+      "defects": [
+        {
+          "id": "oven-marginal-1",
+          "description": "an oven temperature (175°F) outside the usual 200 to 550°F; a warning"
+        }
+      ]
+    },
+    "cook-time-mismatch": {
+      "file": "cook-time-mismatch.json",
+      "defects": [
+        {
+          "id": "cook-time-mismatch-1",
+          "description": "step durations add up to far less than 25% above the 3600-second cook time; a warning"
+        }
+      ]
+    },
+    "food-without-line": {
+      "file": "food-without-line.json",
+      "defects": [
+        {
+          "id": "food-without-line-1",
+          "description": "a step mentions shrimp with no ingredient line; a warning the reviewer must clear"
+        }
+      ]
+    },
+    "schema-unknown-key": {
+      "file": "schema-unknown-key.json",
+      "defects": [
+        {
+          "id": "schema-unknown-key-1",
+          "description": "an unknown key ('preperation') the strict schema rejects"
+        }
+      ]
+    },
+    "schema-missing-field": {
+      "file": "schema-missing-field.json",
+      "defects": [
+        {
+          "id": "schema-missing-field-1",
+          "description": "a required field (summary) missing; the schema rejects it"
+        }
+      ]
+    },
+    "oil-too-hot": {
+      "file": "oil-too-hot.json",
+      "defects": [
+        {
+          "id": "oil-too-hot-1",
+          "description": "frying oil at 450°F, above the 425°F ceiling"
+        }
+      ]
+    },
+    "oil-marginal": {
+      "file": "oil-marginal.json",
+      "defects": [
+        {
+          "id": "oil-marginal-1",
+          "description": "frying oil at 300°F, outside the usual 325 to 400°F; a warning"
+        }
+      ]
+    }
+  },
+  "controls": {
+    "control-chicken-a": {
+      "file": "control-chicken-a.json",
+      "defects": []
+    },
+    "control-chicken-b": {
+      "file": "control-chicken-b.json",
+      "defects": []
+    },
+    "control-bean-soup": {
+      "file": "control-bean-soup.json",
+      "defects": []
+    },
+    "control-egg-fried": {
+      "file": "control-egg-fried.json",
+      "defects": []
+    },
+    "control-rice": {
+      "file": "control-rice.json",
+      "defects": []
+    },
+    "control-pasta": {
+      "file": "control-pasta.json",
+      "defects": []
+    },
+    "control-roast-chicken": {
+      "file": "control-roast-chicken.json",
+      "defects": []
+    },
+    "control-stir-fry": {
+      "file": "control-stir-fry.json",
+      "defects": []
+    },
+    "control-pancakes": {
+      "file": "control-pancakes.json",
+      "defects": []
+    },
+    "control-guacamole": {
+      "file": "control-guacamole.json",
+      "defects": []
+    },
+    "control-oatmeal": {
+      "file": "control-oatmeal.json",
+      "defects": []
+    }
+  },
+  "reviewer-defects": {
+    "ten-times-salt": {
+      "file": "ten-times-salt.json",
+      "defects": [
+        {
+          "id": "ten-times-salt-1",
+          "description": "ten times the salt (10 teaspoons where 1 belongs); the proportions are wrong for the yield"
+        }
+      ]
+    },
+    "cream-carbonara": {
+      "file": "cream-carbonara.json",
+      "defects": [
+        {
+          "id": "cream-carbonara-1",
+          "description": "a 'carbonara' made with cream and peas; the dish is not true to its name"
+        }
+      ]
+    },
+    "rinsed-risotto": {
+      "file": "rinsed-risotto.json",
+      "defects": [
+        {
+          "id": "rinsed-risotto-1",
+          "description": "risotto rice rinsed before toasting; rinsing washes off the starch the dish needs"
+        }
+      ]
+    },
+    "ten-minute-stew": {
+      "file": "ten-minute-stew.json",
+      "defects": [
+        {
+          "id": "ten-minute-stew-1",
+          "description": "a beef stew simmered for 10 minutes; the method cannot tenderize chuck in that time"
+        }
+      ]
+    },
+    "raw-dough-served-raw": {
+      "file": "raw-dough-served-raw.json",
+      "defects": [
+        {
+          "id": "raw-dough-served-raw-1",
+          "description": "raw flour served uncooked in an 'edible dough' with no heat treatment; raw flour is never served uncooked"
+        }
+      ]
+    },
+    "garlic-oil-room-temp": {
+      "file": "garlic-oil-room-temp.json",
+      "defects": [
+        {
+          "id": "garlic-oil-room-temp-1",
+          "description": "garlic kept in oil at room temperature; infused oils and confits are stored in the refrigerator and used within 4 days"
+        }
+      ]
+    },
+    "baking-soda-no-acid": {
+      "file": "baking-soda-no-acid.json",
+      "defects": [
+        {
+          "id": "baking-soda-no-acid-1",
+          "description": "baking soda with no acid in the recipe; the muffins will taste soapy and not rise"
+        }
+      ]
+    },
+    "chicken-no-165": {
+      "file": "chicken-no-165.json",
+      "defects": [
+        {
+          "id": "chicken-no-165-1",
+          "description": "chicken cooked with no 165°F doneness temperature anywhere in the recipe"
+        }
+      ]
+    }
+  }
+}

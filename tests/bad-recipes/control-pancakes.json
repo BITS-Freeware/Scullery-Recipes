@@ -1,0 +1,79 @@
+{
+  "id": "control-pancakes",
+  "title": "Buttermilk Pancakes",
+  "summary": "Tangy buttermilk pancakes. Rest the batter so the flour hydrates.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 300,
+    "total": 1000
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "2 cups flour",
+          "amount": "2",
+          "unit": "cup",
+          "item": "flour"
+        },
+        {
+          "text": "2 cups buttermilk",
+          "amount": "2",
+          "unit": "cup",
+          "item": "buttermilk"
+        },
+        {
+          "text": "2 eggs",
+          "amount": "2",
+          "item": "eggs"
+        },
+        {
+          "text": "1 tablespoon baking powder",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "baking powder"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Whisk the flour and baking powder in a bowl. Whisk in the buttermilk and eggs until smooth.",
+          "timers": []
+        },
+        {
+          "text": "Cook ladles of the batter on a griddle over medium heat until bubbles break on top, then flip and brown, 2 to 3 minutes per side.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Rest the cooked pancakes on a rack while the next batch cooks, 3 minutes.",
+          "timers": [
+            180
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "breakfast"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-pancakes",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

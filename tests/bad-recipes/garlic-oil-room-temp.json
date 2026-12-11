@@ -1,0 +1,70 @@
+{
+  "id": "garlic-oil-room-temp",
+  "title": "Garlic Confit",
+  "summary": "Gently cooked garlic cloves in oil. The confit keeps in the refrigerator for up to four days.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1800,
+    "total": 4500
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "2 cups olive oil",
+          "amount": "2",
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 head garlic, cloves peeled",
+          "amount": "1",
+          "item": "head garlic",
+          "preparation": "cloves peeled"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Combine the olive oil, head garlic, and salt in a small pan over low heat until the garlic is tender and golden, 30 minutes.",
+          "timers": [
+            1800
+          ]
+        },
+        {
+          "text": "Cool and store the confit at room temperature in a jar, 1 hour.",
+          "timers": [
+            3600
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "condiment"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/confit-base",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}
