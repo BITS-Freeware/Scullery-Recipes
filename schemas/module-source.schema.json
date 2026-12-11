@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scullery.cc/library/schemas/module-source.schema.json",
+  "title": "module-source",
+  "description": "Strict shape of a library module's source manifest (modules/<slug>/module.json). It mirrors ModuleWriter.Metadata for library use. The published manifest schema can't validate sources because it requires formatVersion, contents, and integrity, which only the builder writes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "title",
+    "description",
+    "languages",
+    "authors",
+    "publisher",
+    "license",
+    "attribution",
+    "homepage",
+    "minTaxonomyVersion"
+  ],
+  "properties": {
+    "id": {
+      "description": "cc.scullery.library.<slug>. Never changes; the prefix is reserved for the library key.",
+      "type": "string",
+      "pattern": "^cc\\.scullery\\.library\\.[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "version": {
+      "description": "Semantic version: patch for wording fixes, minor for added recipes, major for removed recipes. A released version is never changed or re-signed.",
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "title": {
+      "description": "Plain English, no trademarks.",
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "description": "Plain English, no trademarks. Says the recipes are AI-drafted and names how many are kitchen-tested.",
+      "type": "string",
+      "minLength": 1
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^[a-z]{2}(-[A-Za-z0-9]+)*$" }
+    },
+    "authors": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "publisher": { "type": "string", "minLength": 1 },
+    "license": {
+      "description": "Always CC0-1.0 for modules/.",
+      "type": "string",
+      "const": "CC0-1.0"
+    },
+    "attribution": {
+      "description": "A request, never a condition.",
+      "type": "string",
+      "minLength": 1
+    },
+    "homepage": {
+      "type": "string",
+      "pattern": "^https://scullery\\.cc/library/[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "minTaxonomyVersion": {
+      "description": "The ingredient tree version the module's lines need. The installer refuses a module whose value is above the bundled tree's.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "excludes": {
+      "description": "Optional module-wide rules Tier 2 enforces, such as pork, alcohol, or meat-with-dairy for a holiday table.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}
