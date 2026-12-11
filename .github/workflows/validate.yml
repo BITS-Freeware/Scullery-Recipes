@@ -1,0 +1,35 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch the base branch for the identity and version checks
+        run: git fetch origin "${{ github.base_ref || 'main' }}:${{ github.base_ref || 'main' }}"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the pinned jsonschema
+        run: pip install jsonschema==4.26.0
+
+      - name: Run the Tier 1 checks
+        run: python tools/check.py --root . --base "origin/${{ github.base_ref || 'main' }}"
+
+      - name: Run the unit tests
+        run: python -m unittest discover -s tests -v
+
+      # Tier 2 (the pinned scullery-library-check binary from the tools-vN
+      # release) is added here when the binary exists. Until then, only
+      # Tier 1 runs, and the roadmap's brief says so: never a check skipped
+      # because a tool is missing; stop and report instead.
