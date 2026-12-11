@@ -14,7 +14,9 @@ jobs:
           fetch-depth: 0
 
       - name: Fetch the base branch for the identity and version checks
-        run: git fetch origin "${{ github.base_ref || 'main' }}:${{ github.base_ref || 'main' }}"
+        run: |
+          git fetch origin "${{ github.base_ref || 'main' }}"
+          git update-ref "refs/remotes/origin/${{ github.base_ref || 'main' }}" FETCH_HEAD
 
       - uses: actions/setup-python@v5
         with:
