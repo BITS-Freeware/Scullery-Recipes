@@ -362,6 +362,48 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_LINE_UNUSED", found)
 
+    def test_modifier_ingredient_matches_head_noun(self):
+        # 'unsalted butter' is used when a step says 'butter'; the steps
+        # need not repeat the modifier.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 tablespoons unsalted butter", "amount": "2", "unit": "tbsp", "item": "unsalted butter"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the butter and the onion to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_plural_item_matches_singular_step(self):
+        # 'tomatoes' is used when a step says 'tomato'.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 tomatoes, diced", "amount": "2", "item": "tomatoes", "preparation": "diced"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the tomato and the onion to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_section_name_rule_still_applies(self):
+        # A line is used when its section's name appears in a step.
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Garnish",
+            "lines": [{"text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon"}],
+        })
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the garnish of lemon wedges over the chicken. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+        self.assertNotIn("COHERENCE_SECTION_UNUSED", found)
+
     def test_unused_section_fails(self):
         recipe = good_recipe()
         recipe["ingredientSections"].append({"name": "Garnish", "lines": [{"text": "1 lemon, wedges"}]})
