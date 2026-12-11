@@ -4,7 +4,7 @@ Last updated 2026-12-11. This is the plan for building the library; the library'
 
 ## Summary
 
-Scullery gets a free, open recipe library: original recipes grouped into themed modules, built in the public `BITS-Freeware/Scullery-Recipes` repository and installed in the app as signed `.scullery` collection files. The target is about 115 modules and 3,500 recipes in four waves, starting with a 30-recipe pilot. This revision reflects an independent technical review and a legal review, both on 2026-12-10, and the maintainer's approval of the decisions below.
+Scullery gets a free, open recipe library: original recipes grouped into themed modules, built in the public `BITS-Freeware/Scullery-Recipes` repository and installed in the app as signed `.scullery` collection files. The target is 114 modules and about 3,500 recipes in four waves, starting with a 30-recipe pilot. This revision reflects an independent technical review and a legal review, both on 2026-12-10, and the maintainer's approval of the decisions below.
 
 **What exists today (2026-12-10).** Scullery ships no recipes: the app opens on an empty library, and scullery.cc serves no site yet. The collection machinery works for one-off files: the signed `.scullery` format (`docs/modules.md`, decision 0024), `recipe-cli collection keygen|create|sign|validate`, and a Collections screen that installs, updates, and removes collections (decision 0030). The only recipes in the repository are test material. This repository was created on 2026-12-10.
 
@@ -199,7 +199,7 @@ Sous vide below USDA temperatures, deep-fried whole turkey, and room-temperature
 
 **Scope.** Food only: drinks beyond coffee, tea, and non-alcoholic basics belong to Jigger, the home bar app. Four servings by default. No health or weight claims ("healthy," "low-carb") until the library has nutrition data.
 
-**Testing and disclosure.** Every recipe starts with `provenance.kitchenTested: false`. "Kitchen-tested" is used only when a person cooked the recipe as written, and `provenance` records who tested it and on what date; the app and site both show the mark. The README, each module's description, and the site say the recipes were written for the library with help from AI tools and reviewed by people, and which are kitchen-tested. Testing every recipe would take years (4,000 recipes at three a day is over three years), so each module gets a tested sample of five recipes; if more than one in ten tested recipes needs a fix beyond wording, the wave pauses and the standard is fixed first. Starter modules offered in the app's onboarding are fully tested before the first public release.
+**Testing and disclosure.** Every recipe starts with `provenance.kitchenTested: false`. "Kitchen-tested" is used only when a person cooked the recipe as written, and `provenance` records who tested it and on what date; the app and site both show the mark. The README, each module's description, and the site say the recipes were written for the library with help from AI tools and reviewed by people, and which are kitchen-tested. Testing every recipe would take years (3,500 recipes at three a day is over three years), so each module gets a tested sample of five recipes; if more than one in ten tested recipes needs a fix beyond wording, the wave pauses and the standard is fixed first. Starter modules offered in the app's onboarding are fully tested before the first public release.
 
 **Disclaimer text.** Counsel drafted it, and it is pasted as written; changes need legal review first.
 
@@ -329,7 +329,7 @@ The library's pages are a static site generated from the public repository and s
 - **No tracking.** No analytics, no cookies, and no third-party scripts. Pages carry no email address and no internal operating detail. That rules out Cloudflare Web Analytics, Bot Fight Mode and challenge cookies, Zaraz, Rocket Loader, and email obfuscation, each of which adds a cookie or a script.
 - **Privacy first.** Scullery Privacy Policy 1.1.0 is live before the first library page is.
 - **Hosting setup.** A Cloudflare Pages project, a deploy token scoped to it, and the `scullery.cc` DNS records are set up in the Cloudflare account, with the features above left off. Only the `library-release` workflow deploys; `site.yml` in the public repository builds the site as a downloadable artifact for review and never deploys or hosts previews.
-- **Size.** About 3,500 recipe pages and 115 module files, roughly 40 MB in all, which is small for a static host.
+- **Size.** About 3,500 recipe pages and 114 module files, roughly 40 MB in all, which is small for a static host.
 
 ## Milestones
 
