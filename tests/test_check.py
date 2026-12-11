@@ -436,6 +436,25 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_OIL_TEMP", found)
 
+    def test_bake_without_oven_word_errors(self):
+        # "Bake at 600°F" is an oven sentence even without the word oven.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = "Bake at 600°F until golden, 10 minutes."
+        recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_OVEN_TEMP", found)
+
+    def test_roast_and_broil_sentences_count(self):
+        for verb in ("Roast", "Broil"):
+            with self.subTest(verb=verb):
+                recipe = good_recipe()
+                recipe["stepSections"][0]["steps"][0]["text"] = (
+                    f"{verb} at 600°F until golden, 10 minutes."
+                )
+                recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+                found = codes(check_mod.check_coherence(recipe, "x"))
+                self.assertIn("COHERENCE_OVEN_TEMP", found)
+
     def test_heating_step_without_temp_fails(self):
         recipe = good_recipe()
         recipe["stepSections"][0]["steps"][1]["text"] = "Cook the onion over no heat at all until softened."
