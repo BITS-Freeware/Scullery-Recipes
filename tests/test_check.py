@@ -450,6 +450,55 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertNotIn("COHERENCE_HEAT_NO_TEMP", found)
 
+    def test_heat_verb_after_comma_counts(self):
+        # "In a skillet, heat the oil" counts: the verb follows a comma.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "In a large skillet, heat the oil until it shimmers, 2 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [120]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_HEAT_NO_TEMP", found)
+
+    def test_cook_after_and_counts(self):
+        # "Add the onions and cook until soft" counts: the verb follows
+        # "and" mid-sentence.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the onions and cook until soft, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_HEAT_NO_TEMP", found)
+
+    def test_brown_sugar_is_not_heating(self):
+        # "brown sugar" in a mixing step is an ingredient, not heating.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "1/2 cup brown sugar", "amount": "0.5", "unit": "cup", "item": "brown sugar"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Mix the butter and the brown sugar in a bowl, 2 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [120]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_HEAT_NO_TEMP", found)
+
+    def test_new_heat_verbs_count(self):
+        for verb_step in (
+            "Bring the stock to a boil, 5 minutes.",
+            "Melt the butter in the pan, 2 minutes.",
+            "Reduce the liquid by half, 10 minutes.",
+            "Braise the meat until tender, 90 minutes.",
+            "Stew the tomatoes until thick, 30 minutes.",
+        ):
+            with self.subTest(step=verb_step):
+                recipe = good_recipe()
+                recipe["stepSections"][0]["steps"][1]["text"] = verb_step
+                recipe["stepSections"][0]["steps"][1]["timers"] = []
+                found = codes(check_mod.check_coherence(recipe, "x"))
+                self.assertIn("COHERENCE_HEAT_NO_TEMP", found)
+
 
 class TestRunAll(unittest.TestCase):
     """End-to-end over a temporary repository tree."""

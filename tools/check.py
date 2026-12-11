@@ -133,9 +133,10 @@ HEAT_LEVELS = ["low", "medium", "high", "hot"]
 
 # Verbs that mean a step heats something.
 HEAT_VERBS = [
-    "bake", "boil", "broil", "brown", "cook", "fry", "grill", "poach",
-    "preheat", "roast", "sauté", "saute", "sear", "simmer", "steam",
-    "toast", "warm",
+    "bake", "boil", "braise", "broil", "brown", "bring", "caramelize",
+    "cook", "deep-fry", "fry", "grill", "heat", "melt", "poach",
+    "preheat", "reduce", "roast", "sauté", "saute", "sear", "simmer",
+    "stew", "steam", "toast", "warm",
 ]
 
 TIME_RE = re.compile(
@@ -846,16 +847,21 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
                         )
 
     # Every step that heats names a temperature or a heat level. A heat
-    # verb counts only when it acts on something (a sentence that starts
-    # with it or follows "then"), so "brown sugar" in a mixing step is not
-    # read as heating.
+    # verb counts anywhere in an imperative clause — at the start of a
+    # sentence or after a comma, "and", or "then" — so "Heat the oil in a
+    # skillet" and "Add the onions and cook until soft" both count. A
+    # listed verb followed by "sugar" ("brown sugar" in a mixing step) is
+    # an ingredient, not heating.
     for _, step in _all_steps(recipe):
         text = step.get("text", "")
         heats = False
         for sentence in _sentence_split(text):
             lowered = sentence.lower()
             for verb in HEAT_VERBS:
-                pattern = rf"^(?:then\s+)?{re.escape(verb)}\b"
+                pattern = (
+                    rf"(?:^|[,;]|\band\b|\bthen\b)"
+                    rf"\s*{re.escape(verb)}\b(?!\s+sugar\b)"
+                )
                 if re.search(pattern, lowered):
                     heats = True
                     break
