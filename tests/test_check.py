@@ -396,12 +396,6 @@ class TestCoherence(unittest.TestCase):
 
     def test_celsius_mismatch_fails(self):
         recipe = good_recipe()
-        recipe["stepSections"][0]["steps"][0]["text"] = (
-            "Heat the oven to 375°F (190°C). Cook the chicken until 165°F, 10 minutes."
-        )
-        recipe["stepSections"][0]["steps"][0]["text"] = (
-            "Bake until golden, 10 to 12 minutes."
-        )
         recipe["stepSections"][0]["steps"][0]["timers"] = [600]
         recipe["stepSections"][0]["steps"][0]["text"] = (
             "Bake at 375°F (220°C) until golden, 10 to 12 minutes."

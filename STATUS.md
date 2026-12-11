@@ -8,13 +8,13 @@ The setup phase builds the checks, tests, schemas, and CI before any module reci
 
 | Step | State | Notes |
 | --- | --- | --- |
-| STATUS.md | pull request #4 | This file |
-| tools/check.py with Tier 1 and coherence checks | pull request #6 | Python script with 54 unit tests |
-| tests/bad-recipes/ with answers.json | pull request #7 | 21 broken recipes, 11 controls, 8 reviewer-judgment fixtures, answers.json |
-| Strict recipe-source and module-source schemas | pull request #5 | In schemas/, validated with jsonschema 4.26.0 |
-| .github/workflows/validate.yml running Tier 1 | pull request #8 | Required check; runs Tier 1 and the unit tests |
-| STYLE.md | pull request #9 | Drafted from the roadmap |
-| REVIEW.md | pull request #9 | Drafted from the roadmap |
+| STATUS.md | done | This file (pull request #4) |
+| tools/check.py with Tier 1 and coherence checks | done | Python script with unit tests (pull request #6) |
+| tests/bad-recipes/ with answers.json | done | 21 broken recipes, 11 controls, 8 reviewer-judgment fixtures, answers.json (pull request #7) |
+| Strict recipe-source and module-source schemas | done | In schemas/, validated with jsonschema 4.26.0 (pull request #5) |
+| .github/workflows/validate.yml running Tier 1 | done | Required check; runs Tier 1 and the unit tests (pull request #8) |
+| STYLE.md | done | Drawn from the roadmap (pull request #9) |
+| REVIEW.md | done | Drawn from the roadmap (pull request #9) |
 | Tier 2 binary (tools-vN release) | waiting | Built by Scullery's CI |
 | Gate 2 (reviewer passes bad-recipe corpus) | waiting | Requires Tier 2 binary |
 
@@ -37,4 +37,4 @@ None yet.
 
 ## Last activity
 
-- 2026-12-11: Setup phase complete; six pull requests open (#4 STATUS.md, #5 schemas, #6 check.py, #7 bad-recipe corpus, #8 validate.yml, #9 STYLE.md and REVIEW.md). Waiting for review; no modules start until Gate 2.
+- 2026-12-11: Setup pull requests #4 to #9 merged; the setup table now marks them done. Issue #10's fixes are in flight: pull requests #12 to #17 cover items 1 to 6, and this pull request covers items 7 to 9. No modules start until Gate 2.
