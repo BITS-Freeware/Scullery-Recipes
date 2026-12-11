@@ -32,7 +32,7 @@ Each has a fix in the sections below, scheduled before the pilot or Wave 1.
 | 6 | The "Michelin Favorites" name | Rename to "Fine Dining at Home"; no Michelin name or star imagery anywhere |
 | 7 | Photos in the first waves | None; original photography later as its own track |
 | 8 | Publish a Linux check binary built from private Scullery code, so the public CI enforces the app's own checks | Yes; it embeds only the trees and checks the app already ships |
-| 9 | Merge authority in the library repository | The maintainer approves the pilot; afterwards a separate review session approves each module and the agent squash-merges on green |
+| 9 | Merge authority in the library repository | The maintainer approves the pilot; afterwards the review session reviews every recipe, approves each module, and squash-merges on green. The writer never merges or approves (amended 2026-12-11) |
 | 10 | Who kitchen-tests recipes | The maintainer's household and beta testers, on a sample per module (see Testing) |
 
 ## Where things live
@@ -51,6 +51,7 @@ Recipe sources live in the public `BITS-Freeware/Scullery-Recipes`; the format, 
 README.md               what the library is, how to install a module, "Safety and allergens," "Report a problem"
 CLAUDE.md               short rules for AI agent sessions
 STYLE.md                the writing standard, with the banned-forms, deny, and allow lists
+REVIEW.md               the recipe review rubric: seven checks and the pass, fix, or reject verdict
 CONTRIBUTING.md         CC0 and MIT terms, DCO sign-off, originality pledge, review rules, how to run the checks
 STATUS.md               every module's state: planned, drafting, in review, merged, released, tested
 LICENSE                 CC0 1.0 for modules/, with the named affirmer; says what it doesn't cover
@@ -63,8 +64,11 @@ modules/<slug>/
   recipes/<recipe-id>.json   one recipe per file, recipe-v1 shape plus provenance, pretty-printed
   CHANGELOG.md
 tools/
-  check.py              prose, identity, version-bump, and source-shape checks
+  check.py              prose, identity, version-bump, source-shape, and coherence checks
   build_site.py         scullery.cc pages from modules/ and the release report
+tests/
+  bad-recipes/          recipes broken on purpose, sound controls, and answers.json listing each defect
+  test_check.py         unit tests for every check in check.py
 site/                   templates, the Legal and safety page, and the shared footer
 .github/
   workflows/validate.yml    required check: check.py plus the pinned Scullery check binary
@@ -232,6 +236,20 @@ Two required checks gate every pull request, from the agent or anyone else: `dco
 | Duplicates | Two recipes share a normalized title, or their ingredient sets overlap by more than 80%, unless `overlaps.json` lists the pair with a reason |
 | Prose | A step over three sentences, a sentence over 30 words, or a missing headnote, yield, or time |
 
+**Coherence checks** (also in `check.py`, each with unit tests, so they run before the Tier 2 binary exists). They catch recipes that are well formed but don't hang together.
+
+| Check | Result |
+| --- | --- |
+| Every ingredient line is used in some step, by its item or by its section's name ("the sauce") | Error |
+| Every ingredient section is used | Error |
+| A step uses a food with no line, no pantry exception (water, ice), and no earlier step's product | Warning the reviewer must clear |
+| Each timer equals the lower bound of the time in its step | Error |
+| `total` is at least `prep` + `cook` | Error |
+| Step durations add up to within 25% of `cook` (resting and marinating count toward `total`, not `cook`) | Warning |
+| Every °C is within 3° of its °F | Error |
+| Oven from 200 to 550°F, frying oil from 325 to 400°F | Warning outside those; error for an oven below 150°F or above 550°F, or oil above 425°F |
+| Every step that heats names a temperature or a heat level | Error |
+
 **Tier 2: `scullery-library-check`**, a Linux build of `recipe-cli library check` from private Scullery. Scullery's CI builds it on each release of the checks and attaches it to a `tools-vN` release of the public repository; `validate.yml` downloads it pinned by SHA-256. It embeds the trees and tables the app ships, and nothing else (decision 8).
 
 - Decodes every recipe with `ModuleRecipeCodec`, the installer's own codec.
@@ -242,12 +260,31 @@ Two required checks gate every pull request, from the agent or anyone else: `dco
 - Applies the safety table, the `rawOrUndercooked` class and its advisory, the hard stops, and the required steps (infused oils, kidney beans, raw dough, honey).
 - Checks ratios with the unit catalog's densities: baking ratios (leavening, yeast, salt, and liquid per 100 g of flour) outside their ranges are errors; salt above 0.75 teaspoon per serving and a yield outside 1 to 24 apply only to `servings` and warn.
 - Scales every recipe to half and double and fails on a zero, negative, or absurd amount.
+- Fails a step whose partial use ("1 cup of the stock") exceeds its line, converting units where needed, and reruns the food-without-a-line check against the ingredient tree instead of a word list.
 - Computes `minTaxonomyVersion`, builds the module with `ModuleWriter.archive(metadata:recipePayloads:)`, and verifies it with `CollectionInstaller.verify`.
 - Writes `report.json` with each recipe's allergen classes and safety advisory for the website.
 
-The agent can run the same binary locally, or build `recipe-cli` in the Swift container, before opening a pull request.
+The writer runs the same binary before opening a pull request.
 
-**Human review.** Each module pull request gets a review pass from a separate session with fresh context, or the maintainer for the pilot. It reads every headnote and `readings.tsv`, spot-checks five recipes for originality by searching two distinctive sentences of each on the web (every recipe in the pilot), and checks the module reads as a coherent set. A match means the whole recipe is rewritten and ten more recipes in the module are spot-checked. Modules for religious or cultural holidays also need a reviewer who knows the tradition.
+**Recipe review (Tier 3).** Both tiers can pass a recipe that no cook would make: risotto rice rinsed before toasting, a stew simmered for 10 minutes, two tablespoons of cayenne in a mild dish, or a "carbonara" made with cream and peas. So every recipe gets a blocking review from a reviewer that is independent of the writer and runs on a different, stronger model family: the review session (decision 9). It works from `REVIEW.md`, a public rubric with seven checks:
+
+1. **Cook-through.** Follow every ingredient's state from step to step; nothing appears from nowhere, vanishes, or is used twice.
+2. **Proportions.** Amounts suit the yield and each other: salt, spice, leavening, liquid, and fat.
+3. **Method.** The technique works and comes in a sensible order, with enough time for what it has to do.
+4. **True to the name.** The dish is what its name promises.
+5. **Flavor sanity.** A cook would want to eat it, and its seasoning and heat match the headnote.
+6. **Safety.** Temperatures, advisories, hard stops, and required steps, read in context.
+7. **Clarity.** A home cook can follow each step without guessing.
+
+Each recipe gets one verdict: pass, fix (with the change), or reject (with the reason). The verdict table goes in a pull request review, and any fix or reject requests changes and blocks the module. After the writer's changes, the reviewer rereads only the recipes that changed. `provenance.reviewer` records the review by role and date, never by tool or model name.
+
+**Module review.** The same pass reads every headnote and `readings.tsv`, spot-checks five recipes for originality by searching two distinctive sentences of each on the web (every recipe in the pilot, where the maintainer also reviews), and checks the module reads as a coherent set. A match means the whole recipe is rewritten and ten more recipes in the module are spot-checked. Modules for religious or cultural holidays also need a reviewer who knows the tradition.
+
+**Proving the gate.** `tests/bad-recipes/` holds about 25 recipes broken on purpose and about 10 sound controls, with each defect listed separately in `answers.json`. The defects include an unused line, ten times the salt, baking soda with no acid, a wrong °C, chicken with no 165°F, a cream "carbonara," rinsed risotto rice, a 10-minute stew, raw dough served raw, and garlic oil kept at room temperature. The unit tests must catch every defect a script can find. The reviewer gets the recipes without `answers.json`, and must flag every broken recipe and pass every control before it reviews the pilot, and again after any change to `REVIEW.md`. A miss changes the rubric or the checks before any real module is reviewed.
+
+**Writer self-check.** Before opening a pull request, the writer runs the same rubric over its own recipes in a fresh pass and fixes what it finds, and the pull request says what changed. This never replaces the recipe review.
+
+**Closing the loop.** Every defect that a review, a kitchen test, or a problem report finds becomes a fixture in `tests/bad-recipes/`, plus a check or a rubric line where one fits.
 
 ## Building, signing, and releasing
 
@@ -337,10 +374,10 @@ The work runs in four phases across three workstreams, with three gates only the
 
 | Phase | Library repository (agent) | Scullery app and release | scullery.cc |
 | --- | --- | --- | --- |
-| Set up (now) | This repository; README, STYLE, LICENSE; check.py, DCO, and CI | Check binary for CI; installer fixes and the two keys; strict reads and tree gaps | Pages project and DNS |
+| Set up (now) | This repository; README, STYLE, REVIEW, LICENSE; check.py with coherence checks, the bad-recipe corpus, DCO, and CI | Check binary for CI; installer fixes and the two keys; strict reads and tree gaps | Pages project and DNS |
 | Gate 1 | Passed 2026-12-10: decisions 2 to 10 approved; legal review done | | |
 | Pilot (1 module) | Weeknight Basics, 30 recipes; both tiers pass; the maintainer reviews | Signing key on the release Mac; release script and catalog; `LibraryCatalog` in core | `build_site.py` and a site artifact for each pull request |
-| Gate 2 | The maintainer approves the pilot module and the writing standard | | |
+| Gate 2 | The maintainer approves the pilot module and the writing standard; the reviewer has passed the bad-recipe corpus | | |
 | Wave 1 (13 modules) | Modules 2 to 13, about 395 recipes, one pull request each | Recipe Library screen; built-in key and updates; `installedModule` kind | scullery.cc/library goes live in a maintenance window |
 | Gate 3 | First public release: Privacy Policy 1.1.0, report path, counsel's check, starter modules tested | | |
 | Waves 2 to 4 (101 modules) | Modules 14 to 114; a release per wave; a tree expansion per wave | Starter modules in onboarding; kitchen-testing track | Kitchen-tested marks; scullery.cc home page |
@@ -469,27 +506,30 @@ App milestone numbers are assigned when this plan is added to Scullery's roadmap
 
 ## Brief for the library agent
 
-The library agent is an AI agent session with access to both repositories. Its job is to fill the module list one reviewed module at a time, without changing the app. It starts after Gate 1, and only once the setup phase's Scullery work has merged. These are its standing rules.
+The library agent (the writer) is an AI agent session that works only in this repository; it can't reach private Scullery. Its job is to fill the module list one reviewed module at a time, without changing the app. It starts setup-phase work once this roadmap merges, and writes module recipes only after the pinned Tier 2 binary exists and the reviewer has passed the bad-recipe corpus. These are its standing rules.
 
 **Where it works.**
 
-- Recipes, style, tools, and site go in `BITS-Freeware/Scullery-Recipes`, by pull request from a `claude/` branch, with every commit signed off. The squash commit's body holds only the Signed-off-by lines, since the repository's default squash body is blank.
-- Anything in Scullery itself (a tree gap, a check, the format, the installer) goes to Scullery's private repository as its own change with a decision record.
-- The repository is public. Files, pull requests, issues, and branch names carry no internal machine, team, or tool names, no internal links, and no email addresses. `CLAUDE.md` restates this. Other commit trailers drop out at the squash merge.
+- Recipes, style, tools, tests, and site go in `BITS-Freeware/Scullery-Recipes`, by pull request from an `agent/<module>` branch (`agent/<topic>` for setup work). The squash commit's body holds only Signed-off-by lines, since the repository's default squash body is blank.
+- It never merges, approves, or pushes to `main`.
+- Anything that needs Scullery itself (a tree gap, a check bug, the format, the installer) goes under "Needs Scullery" in `STATUS.md`, with the module marked blocked; the maintainer takes it from there.
+- The repository is public. Files, commits, pull requests, issues, and branch names carry no bot, host, model, machine, team, or tool names, no internal links, and no email addresses. `CLAUDE.md` restates this.
+- Its commits carry its own account as author. How project-owned agent commits meet the DCO check is settled in `CONTRIBUTING.md`, pending legal review.
+- `LICENSE`, `CONTRIBUTING.md`, `TRADEMARKS.md`, the issue form, the Legal and safety page, and the disclaimer text come from the maintainer after legal review; the writer doesn't draft or change them.
 
-**Tools.** The pinned `scullery-library-check` binary from the repository's `tools-vN` release, or `recipe-cli` built in the `swift:6.4.2` container. Never a check skipped because a tool is missing: stop and report instead.
+**Tools.** Only the pinned `scullery-library-check` binary from the repository's `tools-vN` release, plus `check.py`. Until the binary exists, it does setup-phase work only: `check.py` with the coherence checks and their unit tests, `tests/bad-recipes/` and `answers.json`, the source schemas, `validate.yml` running Tier 1, `STATUS.md`, and a `STYLE.md` and `REVIEW.md` drawn from this roadmap. Never a check skipped because a tool is missing: stop and report instead.
 
 **How it builds a module.**
 
 1. Mark the module "drafting" in `STATUS.md`, and list its planned recipes (title, course, cuisine, one-line idea) in the module's tracking issue, checked against `overlaps.json` and existing modules.
-2. Confirm every planned ingredient reads in the current tree. If some don't, file the gap in Scullery, mark the module blocked, and take the next module instead of waiting.
+2. Confirm every planned ingredient reads in the current tree. If some don't, list the gap under "Needs Scullery," mark the module blocked, and take the next module instead of waiting.
 3. Write the recipes to `STYLE.md`, with `provenance` for each. Commit to the branch every five recipes, so an interrupted session resumes from the branch and `STATUS.md`.
-4. Run both tiers; fix every failure and clear or explain every warning.
-5. Open one pull request per module, using the template: the recipe list, the Tier 2 summary, `readings.tsv`, and what the reviewer should read first.
-6. Never merge before the review approves. For the pilot, the maintainer approves. After Gate 2, a separate review session approves and the agent squash-merges on green (decision 9).
+4. Run both tiers; fix every failure and clear or explain every warning. Then run the `REVIEW.md` self-check in a fresh pass and fix what it finds.
+5. Open one pull request per module, using the template: the recipe list, the Tier 2 summary, `readings.tsv`, the self-check's changes, and what the reviewer should read first.
+6. Answer every fix and reject, and push the changes to the same branch. The pilot needs the maintainer's approval; after Gate 2, the review session approves and merges (decision 9).
 7. Mark the module "merged" in `STATUS.md` and start the next one in priority order.
 
-**Definition of done for a module.** Both tiers and the DCO check pass; no unread or partly read lines; every recipe has a headnote, times, a yield, timers, doneness cues, and safety numbers where the table requires them; the reviewer has spot-checked originality and read `readings.tsv`; `module.json` and `CHANGELOG.md` are complete; the site artifact shows the module.
+**Definition of done for a module.** Both tiers and the DCO check pass; every recipe has a pass verdict from the recipe review; no unread or partly read lines; every recipe has a headnote, times, a yield, timers, doneness cues, and safety numbers where the table requires them; the reviewer has spot-checked originality and read `readings.tsv`; `module.json` and `CHANGELOG.md` are complete; the site artifact shows the module.
 
 **When to stop and ask.** A name that might be a trademark or a living person; a dish known mainly as one author's recipe; a dish that needs the `rawOrUndercooked` class; sous vide below USDA temperatures, deep-fried whole turkey, or room-temperature fermentation; anything on the hard-stop or deferred lists; a cuisine the tree can't place; anything that would change the app, the format, the license, or this plan. These go to the maintainer with a recommendation.
 
