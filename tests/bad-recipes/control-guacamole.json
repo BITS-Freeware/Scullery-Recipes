@@ -1,0 +1,70 @@
+{
+  "id": "control-guacamole",
+  "title": "Skillet Guacamole",
+  "summary": "A quick guacamole. Mash the avocados chunky, not smooth.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 0,
+    "total": 700
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "3 avocados, halved and pitted",
+          "amount": "3",
+          "item": "avocados",
+          "preparation": "halved and pitted"
+        },
+        {
+          "text": "1 lime, juiced",
+          "amount": "1",
+          "item": "lime",
+          "preparation": "juiced"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Scoop the avocado flesh into a bowl. Mash the avocados with the lime juice and salt until chunky, 2 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Taste and adjust the salt, then serve, 1 minute.",
+          "timers": [
+            60
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": [
+    "appetizer"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-guacamole",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

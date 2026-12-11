@@ -1,0 +1,75 @@
+{
+  "id": "cream-carbonara",
+  "title": "Creamy Carbonara",
+  "summary": "A creamy carbonara with eggs, cream, and peas. It serves four.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 720,
+    "total": 1400
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 pound spaghetti",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "spaghetti"
+        },
+        {
+          "text": "1 cup heavy cream",
+          "amount": "1",
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "text": "1 cup frozen peas",
+          "amount": "1",
+          "unit": "cup",
+          "item": "frozen peas"
+        },
+        {
+          "text": "2 eggs",
+          "amount": "2",
+          "item": "eggs"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Cook the spaghetti in salted water over high heat until al dente, 10 minutes.",
+          "timers": [
+            600
+          ]
+        },
+        {
+          "text": "Whisk the eggs with the heavy cream. Cook the frozen peas over medium heat until just tender, 3 minutes. Toss everything together off the heat, 2 minutes.",
+          "timers": [
+            180
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/carbonara-base",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "control-rice",
+  "title": "Steamed Rice",
+  "summary": "Fluffy steamed rice. The lid stays on so the steam stays in.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 900,
+    "total": 1300
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1½ cups long-grain rice",
+          "amount": "1.5",
+          "unit": "cup",
+          "item": "long-grain rice"
+        },
+        {
+          "text": "2¼ cups water",
+          "amount": "2.25",
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Combine the long-grain rice, water, and salt in a pot. Bring to a boil over high heat, then cover the pot.",
+          "timers": []
+        },
+        {
+          "text": "Reduce the heat to low and steam the long-grain rice until the water is absorbed and the grains are tender, 15 minutes.",
+          "timers": [
+            900
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "side dish"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-rice",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

@@ -670,6 +670,25 @@ def _all_steps(recipe: dict):
             yield section, step
 
 
+def _word_in(text: str, word: str) -> bool:
+    return bool(re.search(rf"(?<![a-z0-9]){re.escape(word)}(?![a-z0-9])", text))
+
+
+def _item_tokens(text: str) -> list[str]:
+    """Significant words of an ingredient name, for matching against step
+    text. 'boneless chicken thighs' needs 'boneless', 'chicken', and
+    'thighs' all present somewhere in the steps; 'dried navy beans' needs
+    all three. Tier 2 reruns this against the ingredient tree instead."""
+    return [t for t in re.findall(r"[a-z]+", text.lower()) if len(t) >= 3]
+
+
+def _item_used(item: str, steps_joined: str) -> bool:
+    if not item:
+        return False
+    tokens = _item_tokens(item)
+    return bool(tokens) and all(_word_in(steps_joined, token) for token in tokens)
+
+
 def check_coherence(recipe: dict, where: str) -> list[Finding]:
     findings = []
     steps_text = [step.get("text", "") for _, step in _all_steps(recipe)]
@@ -680,8 +699,8 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
     for section, line in _all_lines(recipe):
         item = (line.get("item") or "").lower()
         section_name = (section.get("name") or "").lower()
-        used = bool(item) and item in steps_joined
-        if not used and bool(section_name) and section_name in steps_joined:
+        used = _item_used(item, steps_joined)
+        if not used and _item_used(section_name, steps_joined):
             used = True
         if not used:
             findings.append(
@@ -695,11 +714,9 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
     # of its lines is used.
     for section in recipe.get("ingredientSections", []):
         section_name = (section.get("name") or "").lower()
-        name_used = bool(section_name) and section_name in steps_joined
-        lines_used = any(
-            bool(line.get("item")) and line.get("item", "").lower() in steps_joined
-            for line in section.get("lines", [])
-        )
+        name_used = _item_used(section_name, steps_joined)
+        lines_used = any(_item_used(line.get("item", "").lower(), steps_joined)
+                         for line in section.get("lines", []))
         if not (name_used or lines_used):
             findings.append(
                 Finding(
@@ -770,64 +787,82 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
                 )
             )
 
-    # Every °C is within 3° of its °F.
+    # Every °C is within 3° of its °F, checked per sentence so a lone °C in
+    # one sentence is not excused by an unrelated °F in the next.
     for text in steps_text:
-        fahrenheit = [float(m) for m in FAHRENHEIT_RE.findall(text)]
-        celsius = [float(m) for m in CELSIUS_RE.findall(text)]
-        for c in celsius:
-            if not any(abs(c - (f - 32) * 5 / 9) <= 3 for f in fahrenheit):
-                findings.append(
-                    Finding(
-                        ERROR, "COHERENCE_TEMP_MISMATCH", where,
-                        f"{c}°C is not within 3° of any °F in the step"
-                        f" '{text[:60]}'",
-                    )
-                )
-
-    # Oven from 200 to 550°F, frying oil from 325 to 400°F.
-    for text in steps_text:
-        lowered = text.lower()
-        degrees = [float(m) for m in FAHRENHEIT_RE.findall(text)]
-        if "oven" in lowered:
-            for f in degrees:
-                if f < 150 or f > 550:
+        for sentence in _sentence_split(text):
+            celsius = [float(m) for m in CELSIUS_RE.findall(sentence)]
+            fahrenheit = [float(m) for m in FAHRENHEIT_RE.findall(sentence)]
+            for c in celsius:
+                if not any(abs(c - (f - 32) * 5 / 9) <= 3 for f in fahrenheit):
                     findings.append(
                         Finding(
-                            ERROR, "COHERENCE_OVEN_TEMP", where,
-                            f"oven temperature {f:g}°F is outside 150 to 550°F",
-                        )
-                    )
-                elif f < 200 or f > 550:
-                    findings.append(
-                        Finding(
-                            WARNING, "COHERENCE_OVEN_TEMP", where,
-                            f"oven temperature {f:g}°F is outside the usual"
-                            " 200 to 550°F",
-                        )
-                    )
-        if re.search(r"\b(fry|frying|deep-fried|shallow-fry)\b", lowered):
-            for f in degrees:
-                if f > 425:
-                    findings.append(
-                        Finding(
-                            ERROR, "COHERENCE_OIL_TEMP", where,
-                            f"oil temperature {f:g}°F is above 425°F",
-                        )
-                    )
-                elif f < 325 or f > 400:
-                    findings.append(
-                        Finding(
-                            WARNING, "COHERENCE_OIL_TEMP", where,
-                            f"oil temperature {f:g}°F is outside the usual"
-                            " 325 to 400°F",
+                            ERROR, "COHERENCE_TEMP_MISMATCH", where,
+                            f"{c}°C is not within 3° of any °F in the sentence"
+                            f" '{sentence[:60]}'",
                         )
                     )
 
-    # Every step that heats names a temperature or a heat level.
+    # Oven from 200 to 550°F, frying oil from 325 to 400°F, checked per
+    # sentence so a doneness temperature (165°F) in a frying step is not
+    # read as the oil temperature.
+    for text in steps_text:
+        for sentence in _sentence_split(text):
+            lowered = sentence.lower()
+            degrees = [float(m) for m in FAHRENHEIT_RE.findall(sentence)]
+            if "oven" in lowered:
+                for f in degrees:
+                    if f < 150 or f > 550:
+                        findings.append(
+                            Finding(
+                                ERROR, "COHERENCE_OVEN_TEMP", where,
+                                f"oven temperature {f:g}°F is outside 150 to 550°F",
+                            )
+                        )
+                    elif f < 200 or f > 550:
+                        findings.append(
+                            Finding(
+                                WARNING, "COHERENCE_OVEN_TEMP", where,
+                                f"oven temperature {f:g}°F is outside the usual"
+                                " 200 to 550°F",
+                            )
+                        )
+            if re.search(r"\b(fry|frying|deep-fried|shallow-fry)\b", lowered):
+                for f in degrees:
+                    if f > 425:
+                        findings.append(
+                            Finding(
+                                ERROR, "COHERENCE_OIL_TEMP", where,
+                                f"oil temperature {f:g}°F is above 425°F",
+                            )
+                        )
+                    elif f < 325 or f > 400:
+                        findings.append(
+                            Finding(
+                                WARNING, "COHERENCE_OIL_TEMP", where,
+                                f"oil temperature {f:g}°F is outside the usual"
+                                " 325 to 400°F",
+                            )
+                        )
+
+    # Every step that heats names a temperature or a heat level. A heat
+    # verb counts only when it acts on something (a sentence that starts
+    # with it or follows "then"), so "brown sugar" in a mixing step is not
+    # read as heating.
     for _, step in _all_steps(recipe):
         text = step.get("text", "")
-        lowered = text.lower()
-        if any(verb in lowered for verb in HEAT_VERBS):
+        heats = False
+        for sentence in _sentence_split(text):
+            lowered = sentence.lower()
+            for verb in HEAT_VERBS:
+                pattern = rf"^(?:then\s+)?{re.escape(verb)}\b"
+                if re.search(pattern, lowered):
+                    heats = True
+                    break
+            if heats:
+                break
+        if heats:
+            lowered = text.lower()
             has_temp = bool(FAHRENHEIT_RE.search(text) or CELSIUS_RE.search(text))
             has_level = any(
                 re.search(rf"(?<![a-z]){level}(?![a-z])", lowered) for level in HEAT_LEVELS
@@ -879,11 +914,62 @@ def run_all(root: str, base=None) -> list[Finding]:
     return findings
 
 
+def run_corpus(dirpath: str) -> list[Finding]:
+    """Validate each corpus file on its own, ignoring other files.
+
+    Used for tests/bad-recipes: the controls must be sound on their own, and
+    the broken recipes carry their defects alone. Cross-file checks such as
+    duplicates do not apply here.
+    """
+    findings: list[Finding] = []
+    recipe_schema, module_schema = load_schemas(REPO_DEFAULT_ROOT)
+    manifest = load_json(os.path.join(dirpath, "manifest.json"))
+    for name in manifest.get("controls", {}):
+        path = os.path.join(dirpath, f"{name}.json")
+        recipe = load_json(path)
+        rel = os.path.relpath(path, REPO_DEFAULT_ROOT)
+        findings += check_source_shape(recipe, recipe_schema, rel)
+        findings += check_words(recipe, rel)
+        findings += check_prose(recipe, rel)
+        findings += check_coherence(recipe, rel)
+        if os.path.splitext(os.path.basename(path))[0] != recipe.get("id"):
+            findings.append(
+                Finding(ERROR, "IDENTITY_FILENAME", rel,
+                        f"file name does not match recipe id '{recipe.get('id')}'")
+            )
+    return findings
+
+
+REPO_DEFAULT_ROOT = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), "..")
+)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--root", default=".", help="repository root")
     parser.add_argument("--base", default="origin/main", help="git ref to compare against")
+    parser.add_argument(
+        "--corpus",
+        help="validate one tests/bad-recipes-style directory instead of the tree",
+    )
     args = parser.parse_args(argv)
+
+    if args.corpus:
+        try:
+            findings = run_corpus(os.path.abspath(args.corpus))
+        except (json.JSONDecodeError, ValueError) as exc:
+            print(f"error: {exc}", file=sys.stderr)
+            return 1
+        errors = warnings = 0
+        for finding in findings:
+            print(f"{finding.level}: {finding.code}: {finding.where}: {finding.message}")
+            if finding.level == ERROR:
+                errors += 1
+            else:
+                warnings += 1
+        print(f"{errors} error(s), {warnings} warning(s)")
+        return 1 if errors else 0
 
     root = os.path.abspath(args.root)
     try:

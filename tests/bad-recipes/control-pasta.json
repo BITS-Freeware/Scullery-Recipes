@@ -1,0 +1,76 @@
+{
+  "id": "control-pasta",
+  "title": "Garlic Olive Oil Pasta",
+  "summary": "A fast pasta with garlic and chili. Cook the spaghetti al dente.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 720,
+    "total": 1100
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 pound spaghetti",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "spaghetti"
+        },
+        {
+          "text": "4 cloves garlic, thinly sliced",
+          "amount": "4",
+          "item": "garlic",
+          "preparation": "thinly sliced"
+        },
+        {
+          "text": "1/2 teaspoon red pepper flakes",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "red pepper flakes"
+        },
+        {
+          "text": "1/4 cup olive oil",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "olive oil"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Cook the spaghetti in salted water over high heat until al dente, 10 minutes.",
+          "timers": [
+            600
+          ]
+        },
+        {
+          "text": "Warm the olive oil and garlic over medium-low heat until fragrant and pale gold, 2 to 3 minutes. Add the red pepper flakes and the spaghetti, then toss, 1 minute.",
+          "timers": [
+            120
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-pasta",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "control-oatmeal",
+  "title": "Stovetop Oatmeal",
+  "summary": "Creamy stovetop oatmeal. Stir often so the oats do not catch.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 120,
+    "cook": 420,
+    "total": 600
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 cup rolled oats",
+          "amount": "1",
+          "unit": "cup",
+          "item": "rolled oats"
+        },
+        {
+          "text": "2 cups water",
+          "amount": "2",
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Combine the rolled oats, water, and salt in a saucepan. Bring to a simmer over medium heat, 2 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Cook the rolled oats over low heat, stirring often, until thick and creamy, 5 minutes.",
+          "timers": [
+            300
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "breakfast"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-oatmeal",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

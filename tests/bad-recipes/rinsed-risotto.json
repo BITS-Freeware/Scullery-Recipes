@@ -1,0 +1,82 @@
+{
+  "id": "rinsed-risotto",
+  "title": "Mushroom Risotto",
+  "summary": "A creamy mushroom risotto. The rice toasts in butter before the wine goes in.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1260,
+    "total": 2000
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1½ cups arborio rice",
+          "amount": "1.5",
+          "unit": "cup",
+          "item": "arborio rice"
+        },
+        {
+          "text": "4 cups vegetable stock, warm",
+          "amount": "4",
+          "unit": "cup",
+          "item": "vegetable stock"
+        },
+        {
+          "text": "8 ounces mushrooms, sliced",
+          "amount": "8",
+          "unit": "ozm",
+          "item": "mushrooms"
+        },
+        {
+          "text": "2 tablespoons butter",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "text": "1/2 cup dry white wine",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "dry white wine"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Rinse the arborio rice under cold water. Melt the butter in a pan over medium heat and toast the arborio rice until glossy, 2 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Add the dry white wine and stir until absorbed, 3 minutes. Add the vegetable stock a ladle at a time, stirring, until the rice and mushrooms are tender, 18 minutes.",
+          "timers": [
+            1080
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/risotto-base",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}

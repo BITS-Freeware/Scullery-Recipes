@@ -438,7 +438,7 @@ class TestCoherence(unittest.TestCase):
 
     def test_heating_step_without_temp_fails(self):
         recipe = good_recipe()
-        recipe["stepSections"][0]["steps"][1]["text"] = "Add the onion and cook until softened."
+        recipe["stepSections"][0]["steps"][1]["text"] = "Cook the onion over no heat at all until softened."
         recipe["stepSections"][0]["steps"][1]["timers"] = []
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_HEAT_NO_TEMP", found)

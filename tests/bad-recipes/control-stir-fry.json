@@ -1,0 +1,77 @@
+{
+  "id": "control-stir-fry",
+  "title": "Vegetable Stir-Fry",
+  "summary": "A fast vegetable stir-fry. Cut everything small so it cooks evenly.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 300,
+    "total": 1000
+  },
+  "ingredientSections": [
+    {
+      "name": "Main",
+      "lines": [
+        {
+          "text": "1 pound broccoli, cut into florets",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "broccoli",
+          "preparation": "cut into florets"
+        },
+        {
+          "text": "1 carrot, sliced",
+          "amount": "1",
+          "item": "carrot",
+          "preparation": "sliced"
+        },
+        {
+          "text": "2 tablespoons soy sauce",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "soy sauce"
+        },
+        {
+          "text": "1 tablespoon vegetable oil",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "vegetable oil"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the vegetable oil in a wok over high heat until smoking. Add the broccoli and carrot and stir-fry until crisp-tender, 4 to 5 minutes.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Add the soy sauce and toss to coat, 1 minute.",
+          "timers": [
+            60
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Chinese",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "attribution": "Scullery Recipe Library",
+  "sourceURL": "https://scullery.cc/library/test-corpus/control-stir-fry",
+  "provenance": {
+    "written": "2026-12-11",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  }
+}
