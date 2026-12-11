@@ -33,7 +33,7 @@ None yet.
 
 ## Needs Scullery
 
-None yet.
+- The validate workflow failed on `main` itself (runs 48877472019, 48871114467): on a push to `main`, `git fetch origin "main:main"` is refused because the runner has `main` checked out. Pull request #19 fixes the step; until it merges, main's CI stays red.
 
 ## Last activity
 
