@@ -1,0 +1,29 @@
+name: dco
+
+# pull_request_target runs this workflow and tools/dco_check.py as they are
+# on main, never the pull request's copies, so a pull request can't change
+# its own check or the account list. Nothing here checks out or runs the
+# pull request's code; the check reads its commits through the API only.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  dco:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check sign-off on every commit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          OPENER_ID: ${{ github.event.pull_request.user.id }}
+        run: python3 tools/dco_check.py --repo "$REPO" --pr "$PR" --opener-id "$OPENER_ID"
