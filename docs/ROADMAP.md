@@ -65,14 +65,17 @@ modules/<slug>/
   CHANGELOG.md
 tools/
   check.py              prose, identity, version-bump, source-shape, and coherence checks
+  dco_check.py          the dco check: sign-off for outside contributors, the company's accounts exempt
   build_site.py         scullery.cc pages from modules/ and the release report
 tests/
   bad-recipes/          recipes broken on purpose, sound controls, and answers.json listing each defect
   test_check.py         unit tests for every check in check.py
+  test_dco_check.py     unit tests for dco_check.py
 site/                   templates, the Legal and safety page, and the shared footer
 .github/
   workflows/validate.yml    required check: check.py plus the pinned Scullery check binary
   workflows/dco.yml         required check: outside contributors' commits carry a Signed-off-by line
+  dco-accounts.json         the company's accounts the dco check exempts, by account ID
   workflows/site.yml        builds the site as a downloadable artifact; never deploys
   pull_request_template.md  originality pledge checkbox and AI-tool question
   ISSUE_TEMPLATE/recipe-problem.yml   "Report a problem with a recipe"
@@ -151,7 +154,7 @@ Every recipe is written fresh for the library, dedicated to the public domain un
 7. **No certification terms.** No recipe is labeled "kosher" or "halal"; holiday modules describe dishes as traditional for the holiday.
 8. **A match means rework.** If a spot-check sentence matches published text, the whole recipe is rewritten and ten more recipes in the module are spot-checked. Every recipe in the pilot is spot-checked.
 
-**Outside contributions.** DCO 1.1 plus an originality pledge is enough; no contributor agreement. `CONTRIBUTING.md` says that opening a pull request dedicates a recipe contribution under CC0 1.0 and licenses code under MIT, that the Signed-off-by line certifies the DCO for that, that the work is the contributor's own writing and not copied or closely paraphrased from a cookbook, website, video, or package, and that no photos are accepted yet. The pull request template repeats the pledge as a checkbox and asks whether an AI tool was used (allowed if the pledge holds). A DCO check is a required status, and whoever merges writes the squash commit message with every Signed-off-by trailer kept, since the repository's default squash body is blank. Commits from Bristlecone IT Services, LLC's own accounts (the maintainer's and the writer's) carry no sign-off, because the company publishes that work itself under the same CC0 1.0 and MIT terms. The `dco` check exempts a pull request only by the authenticated GitHub account: the account that opened it and every commit's author account must be on an allow-list of the company's own accounts. A pull request from anyone else needs a sign-off on every commit, even if a commit claims a maintainer's name or address. `CONTRIBUTING.md` carries the reviewed "Sign-off" wording.
+**Outside contributions.** DCO 1.1 plus an originality pledge is enough; no contributor agreement. `CONTRIBUTING.md` says that opening a pull request dedicates a recipe contribution under CC0 1.0 and licenses code under MIT, that the Signed-off-by line certifies the DCO for that, that the work is the contributor's own writing and not copied or closely paraphrased from a cookbook, website, video, or package, and that no photos are accepted yet. The pull request template repeats the pledge as a checkbox and asks whether an AI tool was used (allowed if the pledge holds). A DCO check is a required status, and whoever merges writes the squash commit message with every Signed-off-by trailer kept, since the repository's default squash body is blank. Commits from Bristlecone IT Services, LLC's own accounts (the maintainer's and the writer's) carry no sign-off, because the company publishes that work itself under the same CC0 1.0 and MIT terms. The `dco` check exempts a pull request only by the authenticated GitHub account: the account that opened it and every commit's author account must be on an allow-list of the company's own accounts (`.github/dco-accounts.json`, matched by account ID). Commits by the maintainer's coding assistant count as the maintainer's only inside a pull request a company account opened; that account never exempts a pull request it opens itself. A pull request from anyone else needs a sign-off on every commit, even if a commit claims a maintainer's name or address. `CONTRIBUTING.md` carries the reviewed "Sign-off" wording.
 
 **Complaints and corrections** (required before the first public release).
 
@@ -514,7 +517,7 @@ The library agent (the writer) is an AI agent session that works only in this re
 - It never merges, approves, or pushes to `main`.
 - Anything that needs Scullery itself (a tree gap, a check bug, the format, the installer) goes under "Needs Scullery" in `STATUS.md`, with the module marked blocked; the maintainer takes it from there.
 - The repository is public. Files, commits, pull requests, issues, and branch names carry no bot, host, model, machine, team, or tool names, no internal links, and no email addresses. `CLAUDE.md` restates this.
-- It commits under its own account, which Bristlecone IT Services, LLC controls, with the account's GitHub noreply address and a neutral display name ("Scullery Recipe Library"), and adds no Signed-off-by line. The account's profile names no bot, host, or model.
+- It commits under its own account, which Bristlecone IT Services, LLC controls, with the account's GitHub noreply address and a neutral display name ("BITS Freeware"), and adds no Signed-off-by line. The account is `BITS-Freeware-Dev`, a member of the BITS-Freeware organization with Write on this repository, and it is on the `dco` check's allow-list. The account's profile names no bot, host, or model.
 - `LICENSE`, `CONTRIBUTING.md`, `TRADEMARKS.md`, the issue form, the Legal and safety page, and the disclaimer text come from the maintainer after legal review; the writer doesn't draft or change them.
 
 **Tools.** Only the pinned `scullery-library-check` binary from the repository's `tools-vN` release, plus `check.py`. Until the binary exists, it does setup-phase work only: `check.py` with the coherence checks and their unit tests, `tests/bad-recipes/` and `answers.json`, the source schemas, `validate.yml` running Tier 1, `STATUS.md`, and a `STYLE.md` and `REVIEW.md` drawn from this roadmap. Never a check skipped because a tool is missing: stop and report instead.

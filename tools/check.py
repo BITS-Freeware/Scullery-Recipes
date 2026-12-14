@@ -726,9 +726,29 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
     steps_text = [step.get("text", "") for _, step in _all_steps(recipe)]
     steps_joined = " ".join(steps_text).lower()
 
+    # An unused section is reported once, as the section; its lines are
+    # not reported separately.
+    unused_sections = set()
+    for section in recipe.get("ingredientSections", []):
+        section_name = (section.get("name") or "").lower()
+        name_used = _item_used(section_name, steps_joined)
+        lines_used = any(_item_used(line.get("item", "").lower(), steps_joined)
+                         for line in section.get("lines", []))
+        if not (name_used or lines_used):
+            unused_sections.add(id(section))
+            findings.append(
+                Finding(
+                    ERROR, "COHERENCE_SECTION_UNUSED", where,
+                    f"ingredient section '{section.get('name', '')}' is never used",
+                )
+            )
+
     # Every ingredient line is used in some step, by its item or by its
-    # section's name.
+    # section's name. Lines of an unused section are not reported; the
+    # section carries the defect.
     for section, line in _all_lines(recipe):
+        if id(section) in unused_sections:
+            continue
         item = (line.get("item") or "").lower()
         section_name = (section.get("name") or "").lower()
         used = _item_used(item, steps_joined)
@@ -739,21 +759,6 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
                 Finding(
                     ERROR, "COHERENCE_LINE_UNUSED", where,
                     f"ingredient line '{line.get('text', '')}' is never used in a step",
-                )
-            )
-
-    # Every ingredient section is used: its name appears in a step, or one
-    # of its lines is used.
-    for section in recipe.get("ingredientSections", []):
-        section_name = (section.get("name") or "").lower()
-        name_used = _item_used(section_name, steps_joined)
-        lines_used = any(_item_used(line.get("item", "").lower(), steps_joined)
-                         for line in section.get("lines", []))
-        if not (name_used or lines_used):
-            findings.append(
-                Finding(
-                    ERROR, "COHERENCE_SECTION_UNUSED", where,
-                    f"ingredient section '{section.get('name', '')}' is never used",
                 )
             )
 
@@ -803,12 +808,14 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
             )
         )
 
-    # Step durations add up to within 25% of cook (warning).
+    # Step durations add up to within 25% of cook (warning). Each time in
+    # a step counts once, with its lower bound; two steps of "5 minutes"
+    # add up as two steps.
     if None not in (cook,) and cook > 0:
-        durations = set()
+        durations = []
         for text in steps_text:
             for match in TIME_RE.finditer(text):
-                durations.add(_time_seconds(match))
+                durations.append(_time_seconds(match))
         summed = sum(durations)
         if summed < cook * 0.75:
             findings.append(
@@ -837,12 +844,31 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
 
     # Oven from 200 to 550°F, frying oil from 325 to 400°F, checked per
     # sentence so a doneness temperature (165°F) in a frying step is not
-    # read as the oil temperature.
+    # read as the oil temperature. A sentence counts as an oven sentence
+    # when it names the oven or an oven method (bake, roast, broil), so
+    # "Bake at 600°F" is caught without the word "oven".
     for text in steps_text:
         for sentence in _sentence_split(text):
             lowered = sentence.lower()
             degrees = [float(m) for m in FAHRENHEIT_RE.findall(sentence)]
-            if "oven" in lowered:
+            oven_sentence = (
+                "oven" in lowered
+                or re.search(
+                    r"\b(bake[sd]?|baking|roast(?:s|ed|ing)?|broil(?:s|ed|ing)?)\b",
+                    lowered,
+                ) is not None
+            )
+            # A sentence that names the oven keeps the full range check.
+            # A sentence that only names an oven method (bake, roast,
+            # broil) checks the set temperature alone: the number right
+            # after "at", which gets the full range (an error below 150°F
+            # or above 550°F, a warning outside the usual 200 to 550°F).
+            # A doneness temperature ("until 165°F", "to 165°F",
+            # "reaches 165°F", "registers 165°F", "reads 165°F") and any
+            # other number in the sentence are not the set temperature
+            # and pass.
+            names_oven = "oven" in lowered
+            if names_oven:
                 for f in degrees:
                     if f < 150 or f > 550:
                         findings.append(
@@ -852,6 +878,27 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
                             )
                         )
                     elif f < 200 or f > 550:
+                        findings.append(
+                            Finding(
+                                WARNING, "COHERENCE_OVEN_TEMP", where,
+                                f"oven temperature {f:g}°F is outside the usual"
+                                " 200 to 550°F",
+                            )
+                        )
+            elif oven_sentence:
+                for m in FAHRENHEIT_RE.finditer(sentence):
+                    before = sentence[: m.start()].rstrip()
+                    if not re.search(r"\bat$", before, re.IGNORECASE):
+                        continue
+                    f = float(m.group(1))
+                    if f < 150 or f > 550:
+                        findings.append(
+                            Finding(
+                                ERROR, "COHERENCE_OVEN_TEMP", where,
+                                f"oven temperature {f:g}°F is outside 150 to 550°F",
+                            )
+                        )
+                    elif f < 200:
                         findings.append(
                             Finding(
                                 WARNING, "COHERENCE_OVEN_TEMP", where,
@@ -936,10 +983,12 @@ def run_all(root: str, base=None) -> list[Finding]:
         findings += check_versions(slug, manifest, recipes, base)
         for recipe_id, (path, recipe) in sorted(recipes.items()):
             where = os.path.relpath(path, root)
-            findings += check_source_shape(recipe, recipe_schema, where)
-            findings += check_words(recipe, where)
-            findings += check_prose(recipe, where)
-            findings += check_coherence(recipe, where)
+            shape = check_source_shape(recipe, recipe_schema, where)
+            findings += shape
+            if not any(f.level == ERROR for f in shape):
+                findings += check_words(recipe, where)
+                findings += check_prose(recipe, where)
+                findings += check_coherence(recipe, where)
             library[f"{slug}/{recipe_id}"] = recipe
 
     findings += check_duplicates(library, overlaps)

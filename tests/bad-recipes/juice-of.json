@@ -34,7 +34,8 @@
           "preparation": "sliced"
         },
         {
-          "text": "juice of 1 lemon"
+          "text": "juice of 1 lemon",
+          "item": "lemon"
         }
       ]
     }
@@ -50,7 +51,7 @@
           ]
         },
         {
-          "text": "Add the remaining olive oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes.",
+          "text": "Add the remaining olive oil and the onion. Squeeze the lemon over the chicken. Cook over medium heat until the onion softens, 4 to 5 minutes.",
           "timers": [
             240
           ]
