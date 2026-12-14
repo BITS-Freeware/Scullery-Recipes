@@ -354,10 +354,17 @@ class TestCoherence(unittest.TestCase):
         self.assertEqual(check_mod.check_coherence(good_recipe(), "x"), [])
 
     def test_unused_line_fails(self):
+        # The section is used (its olive oil line appears in the steps) and
+        # the section's name never appears, so the mustard line is reported
+        # on its own.
         recipe = good_recipe()
-        recipe["ingredientSections"][0]["lines"].append(
-            {"text": "1 cup quinoa", "amount": "1", "unit": "cup", "item": "quinoa"}
-        )
+        recipe["ingredientSections"].append({
+            "name": "Dressing",
+            "lines": [
+                {"text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil"},
+                {"text": "1 teaspoon Dijon mustard", "amount": "1", "unit": "tsp", "item": "Dijon mustard"},
+            ],
+        })
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_LINE_UNUSED", found)
 
@@ -378,6 +385,25 @@ class TestCoherence(unittest.TestCase):
         recipe["ingredientSections"].append({"name": "Garnish", "lines": [{"text": "1 lemon, wedges"}]})
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_SECTION_UNUSED", found)
+
+    def test_line_used_by_section_name_passes(self):
+        # A step that names the section uses the section's lines, even when
+        # it never names an item in them. The step below mentions the
+        # dressing but not the vinegar or the mustard, so it only passes
+        # while the line check falls back to the section name.
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Dressing",
+            "lines": [
+                {"text": "2 tablespoons red wine vinegar", "amount": "2", "unit": "tbsp", "item": "red wine vinegar"},
+                {"text": "1 teaspoon Dijon mustard", "amount": "1", "unit": "tsp", "item": "Dijon mustard"},
+            ],
+        })
+        recipe["stepSections"][0]["steps"].append(
+            {"text": "Spoon the dressing over the chicken and serve.", "timers": []}
+        )
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
 
     def test_food_without_line_warns(self):
         recipe = good_recipe()

@@ -711,13 +711,18 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
                 )
             )
 
-    # Every ingredient line is used in some step, by its item. Lines of an
-    # unused section are not reported; the section carries the defect.
+    # Every ingredient line is used in some step, by its item or by its
+    # section's name. Lines of an unused section are not reported; the
+    # section carries the defect.
     for section, line in _all_lines(recipe):
         if id(section) in unused_sections:
             continue
         item = (line.get("item") or "").lower()
-        if not _item_used(item, steps_joined):
+        section_name = (section.get("name") or "").lower()
+        used = _item_used(item, steps_joined)
+        if not used and _item_used(section_name, steps_joined):
+            used = True
+        if not used:
             findings.append(
                 Finding(
                     ERROR, "COHERENCE_LINE_UNUSED", where,
