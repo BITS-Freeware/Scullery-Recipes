@@ -368,6 +368,66 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_LINE_UNUSED", found)
 
+    def test_modifier_ingredient_matches_head_noun(self):
+        # 'unsalted butter' is used when a step says 'butter'; the steps
+        # need not repeat the modifier.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 tablespoons unsalted butter", "amount": "2", "unit": "tbsp", "item": "unsalted butter"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the butter and the onion to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_plural_item_matches_singular_step(self):
+        # 'tomatoes' is used when a step says 'tomato'.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 tomatoes, diced", "amount": "2", "item": "tomatoes", "preparation": "diced"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the tomato and the onion to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_y_item_matches_ies_step(self):
+        # 'cherry' is used when a step says 'cherries', and 'anchovy'
+        # when a step says 'anchovies'.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "1 cup cherry, pitted", "amount": "1", "unit": "cup", "item": "cherry"}
+        )
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 ounces anchovy, finely chopped", "amount": "2", "unit": "oz", "item": "anchovy"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the cherries and the anchovies to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_section_name_rule_still_applies(self):
+        # A line is used when its section's name appears in a step, even
+        # when the step never says the item.
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Garnish",
+            "lines": [{"text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon"}],
+        })
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Scatter the garnish over the chicken. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+        self.assertNotIn("COHERENCE_SECTION_UNUSED", found)
+
     def test_unused_section_reports_only_the_section(self):
         # An unused section is reported once, as the section; its lines are
         # not reported separately (the corpus README: exactly one defect).
