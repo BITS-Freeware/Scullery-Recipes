@@ -486,6 +486,66 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_OIL_TEMP", found)
 
+    def test_bake_without_oven_word_errors(self):
+        # "Bake at 600°F" is an oven sentence even without the word oven.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = "Bake at 600°F until golden, 10 minutes."
+        recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_OVEN_TEMP", found)
+
+    def test_roast_and_broil_sentences_count(self):
+        for verb in ("Roast", "Broil"):
+            with self.subTest(verb=verb):
+                recipe = good_recipe()
+                recipe["stepSections"][0]["steps"][0]["text"] = (
+                    f"{verb} at 600°F until golden, 10 minutes."
+                )
+                recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+                found = codes(check_mod.check_coherence(recipe, "x"))
+                self.assertIn("COHERENCE_OVEN_TEMP", found)
+
+    def test_bake_below_150_errors(self):
+        # A method-only oven sentence gets the full range on the set
+        # temperature: 125°F is below 150°F and an error.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = (
+            "Bake at 125°F until golden, 10 minutes."
+        )
+        recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+        found = codes(check_mod.check_coherence(recipe, "x"), level=check_mod.ERROR)
+        self.assertIn("COHERENCE_OVEN_TEMP", found)
+
+    def test_roast_below_200_warns(self):
+        # 180°F is inside the full range but outside the usual 200 to
+        # 550°F: a warning, not an error.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = (
+            "Roast at 180°F until golden, 10 minutes."
+        )
+        recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+        all_found = check_mod.check_coherence(recipe, "x")
+        warnings = codes(all_found, level=check_mod.WARNING)
+        errors = codes(all_found, level=check_mod.ERROR)
+        self.assertIn("COHERENCE_OVEN_TEMP", warnings)
+        self.assertNotIn("COHERENCE_OVEN_TEMP", errors)
+
+    def test_roast_doneness_temperature_passes(self):
+        # "Roast at 425°F until the thickest part reaches 165°F" sets the
+        # oven at 425°F and reads 165°F as the doneness temperature: the
+        # recipe stays sound.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = (
+            "Roast at 425°F until the thickest part reaches 165°F, 1 hour."
+        )
+        recipe["stepSections"][0]["steps"][0]["timers"] = [3600]
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the remaining olive oil and the onion to the skillet. "
+            "Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertEqual(found, set())
+
     def test_heating_step_without_temp_fails(self):
         recipe = good_recipe()
         recipe["stepSections"][0]["steps"][1]["text"] = "Cook the onion over no heat at all until softened."
