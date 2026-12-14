@@ -815,15 +815,19 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
             oven_sentence = (
                 "oven" in lowered
                 or re.search(
-                    r"\b(bake[sd]?|baking|roast[sed]?|roasting|broil[sed]?|broiling)\b",
+                    r"\b(bake[sd]?|baking|roast(?:s|ed|ing)?|broil(?:s|ed|ing)?)\b",
                     lowered,
                 ) is not None
             )
             # A sentence that names the oven keeps the full range check.
             # A sentence that only names an oven method (bake, roast,
-            # broil) flags a set temperature above 550°F; a doneness
-            # temperature such as 165°F in "roast until 165°F" is not a
-            # set temperature and passes.
+            # broil) checks the set temperature alone: the number right
+            # after "at", which gets the full range (an error below 150°F
+            # or above 550°F, a warning outside the usual 200 to 550°F).
+            # A doneness temperature ("until 165°F", "to 165°F",
+            # "reaches 165°F", "registers 165°F", "reads 165°F") and any
+            # other number in the sentence are not the set temperature
+            # and pass.
             names_oven = "oven" in lowered
             if names_oven:
                 for f in degrees:
@@ -843,12 +847,24 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
                             )
                         )
             elif oven_sentence:
-                for f in degrees:
-                    if f > 550:
+                for m in FAHRENHEIT_RE.finditer(sentence):
+                    before = sentence[: m.start()].rstrip()
+                    if not re.search(r"\bat$", before, re.IGNORECASE):
+                        continue
+                    f = float(m.group(1))
+                    if f < 150 or f > 550:
                         findings.append(
                             Finding(
                                 ERROR, "COHERENCE_OVEN_TEMP", where,
-                                f"oven temperature {f:g}°F is above 550°F",
+                                f"oven temperature {f:g}°F is outside 150 to 550°F",
+                            )
+                        )
+                    elif f < 200:
+                        findings.append(
+                            Finding(
+                                WARNING, "COHERENCE_OVEN_TEMP", where,
+                                f"oven temperature {f:g}°F is outside the usual"
+                                " 200 to 550°F",
                             )
                         )
             if re.search(r"\b(fry|frying|deep-fried|shallow-fry)\b", lowered):
