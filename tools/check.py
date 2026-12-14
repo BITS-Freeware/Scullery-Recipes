@@ -689,7 +689,8 @@ def _item_tokens(text: str) -> list[str]:
 
 def _head_noun_forms(head: str) -> list[str]:
     """Singular and plural forms of a head noun: 'tomato' matches
-    'tomatoes', 'thighs' matches 'thigh'."""
+    'tomatoes', 'thighs' matches 'thigh', and 'cherry' matches
+    'cherries'."""
     forms = {head, head + "s", head + "es"}
     if head.endswith("s") and len(head) > 3:
         base = head[:-1]
@@ -697,6 +698,12 @@ def _head_noun_forms(head: str) -> list[str]:
     if head.endswith("es") and len(head) > 4:
         base = head[:-2]
         forms |= {base, base + "s", base + "es"}
+    if head.endswith("y") and len(head) > 2 and head[-2] not in "aeiou":
+        base = head[:-1]
+        forms |= {base + "ies", base + "y"}
+    if head.endswith("ies") and len(head) > 4 and head[-4] not in "aeiou":
+        base = head[:-3]
+        forms |= {base + "y", base + "ies"}
     return sorted(forms, key=len, reverse=True)
 
 
