@@ -1,6 +1,6 @@
 # Scullery Recipe Library: status
 
-Last updated 2026-12-11. This file records the library's current state: what is done, what is in progress, and what is blocked.
+Last updated 2026-12-14. This file records the library's current state: what is done, what is in progress, and what is blocked.
 
 ## Setup phase
 
@@ -33,8 +33,9 @@ None yet.
 
 ## Needs Scullery
 
-- The validate workflow failed on `main` itself (runs 48877472019, 48871114467): on a push to `main`, `git fetch origin "main:main"` is refused because the runner has `main` checked out. Pull request #19 fixes the step; until it merges, main's CI stays red.
+None yet.
 
 ## Last activity
 
 - 2026-12-11: Setup pull requests #4 to #9 merged; the setup table now marks them done. Issue #10's fixes are in flight: pull requests #12 to #17 cover items 1 to 6, and this pull request covers items 7 to 9. No modules start until Gate 2.
+- 2026-12-14: Pull request #19 (the validate workflow fetch fix) merged; main's CI is green again. The review on pull requests #12 to #18 is answered: every blocking item is fixed on its branch and all six wait on re-review.
