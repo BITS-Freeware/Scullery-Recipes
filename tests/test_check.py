@@ -40,11 +40,11 @@ def good_recipe(recipe_id="test-recipe"):
                 "name": "Cook",
                 "steps": [
                     {
-                        "text": "Heat 1 tablespoon of the oil in a large skillet over medium-high heat. Add the chicken and cook until deep golden and 165°F in the center, 8 to 10 minutes per side.",
+                        "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add the boneless chicken thighs and cook until deep golden and 165°F in the center, 8 to 10 minutes per side.",
                         "timers": [480],
                     },
                     {
-                        "text": "Add the remaining oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes.",
+                        "text": "Add the remaining olive oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes.",
                         "timers": [240],
                     },
                 ],
@@ -354,19 +354,56 @@ class TestCoherence(unittest.TestCase):
         self.assertEqual(check_mod.check_coherence(good_recipe(), "x"), [])
 
     def test_unused_line_fails(self):
+        # The section is used (its olive oil line appears in the steps) and
+        # the section's name never appears, so the mustard line is reported
+        # on its own.
         recipe = good_recipe()
         recipe["ingredientSections"].append({
-            "name": "Rice Pilaf",
-            "lines": [{"text": "1 cup basmati rice", "amount": "1", "unit": "cup", "item": "basmati rice"}],
+            "name": "Dressing",
+            "lines": [
+                {"text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil"},
+                {"text": "1 teaspoon Dijon mustard", "amount": "1", "unit": "tsp", "item": "Dijon mustard"},
+            ],
         })
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_unused_section_reports_only_the_section(self):
+        # An unused section is reported once, as the section; its lines are
+        # not reported separately (the corpus README: exactly one defect).
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Garnish",
+            "lines": [{"text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon"}],
+        })
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_SECTION_UNUSED", found)
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
 
     def test_unused_section_fails(self):
         recipe = good_recipe()
         recipe["ingredientSections"].append({"name": "Garnish", "lines": [{"text": "1 lemon, wedges"}]})
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_SECTION_UNUSED", found)
+
+    def test_line_used_by_section_name_passes(self):
+        # A step that names the section uses the section's lines, even when
+        # it never names an item in them. The step below mentions the
+        # dressing but not the vinegar or the mustard, so it only passes
+        # while the line check falls back to the section name.
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Dressing",
+            "lines": [
+                {"text": "2 tablespoons red wine vinegar", "amount": "2", "unit": "tbsp", "item": "red wine vinegar"},
+                {"text": "1 teaspoon Dijon mustard", "amount": "1", "unit": "tsp", "item": "Dijon mustard"},
+            ],
+        })
+        recipe["stepSections"][0]["steps"].append(
+            {"text": "Spoon the dressing over the chicken and serve.", "timers": []}
+        )
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
 
     def test_food_without_line_warns(self):
         recipe = good_recipe()
