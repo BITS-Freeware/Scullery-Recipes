@@ -499,6 +499,49 @@ class TestCoherence(unittest.TestCase):
                 found = codes(check_mod.check_coherence(recipe, "x"))
                 self.assertIn("COHERENCE_HEAT_NO_TEMP", found)
 
+    def test_warm_water_is_not_heating(self):
+        # "warm" here is an adjective on "water", a pantry exception, not
+        # a heating step.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Whisk the yeast and warm water in a bowl until foamy, 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = []
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_HEAT_NO_TEMP", found)
+
+    def test_brown_rice_is_not_heating(self):
+        # "brown rice" is a food phrase, not rice being browned.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Stir in the beans and brown rice, 1 minute."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = []
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_HEAT_NO_TEMP", found)
+
+    def test_toast_at_the_end_of_a_clause_is_a_food(self):
+        # "toast" after "and" with nothing after it is the dish on the
+        # plate, not the pan.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Serve the eggs with the bacon and toast."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = []
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_HEAT_NO_TEMP", found)
+
+    def test_bring_without_a_boil_is_not_heating(self):
+        # "bring" only heats when the clause brings something to a boil or
+        # a simmer; bringing dough together is not heating.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Bring the dough together into a ball, 2 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = []
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_HEAT_NO_TEMP", found)
+
 
 class TestRunAll(unittest.TestCase):
     """End-to-end over a temporary repository tree."""

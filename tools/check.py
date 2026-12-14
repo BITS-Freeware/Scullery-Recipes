@@ -128,6 +128,13 @@ COMMON_FOODS = [
     "coconut milk", "peanuts", "walnuts", "almonds", "chocolate",
 ]
 
+# Verb+next-word pairs that name a food rather than an action: a heat verb
+# followed by one of these is an adjective on the food ("warm water",
+# "brown rice"), not heating. The recipe's own ingredient lines and the
+# pantry exceptions cover most pairs; this short list covers the rest that
+# Tier 1 has to know by heart.
+FOOD_PHRASES = {"warm water", "brown rice", "brown sugar"}
+
 # Words that mark a heat level, an acceptable stand-in for a temperature.
 HEAT_LEVELS = ["low", "medium", "high", "hot"]
 
@@ -690,6 +697,34 @@ def _item_used(item: str, steps_joined: str) -> bool:
     return bool(tokens) and all(_word_in(steps_joined, token) for token in tokens)
 
 
+def _verb_counts_as_heating(verb: str, after: str, line_items: set[str]) -> bool:
+    """Whether a heat verb at the start of a clause really heats something.
+
+    `after` is the text following the verb, up to the next comma,
+    semicolon, "and", "then", or the end of the sentence. Three clause
+    shapes are not heating: "bring" counts only when its clause brings
+    something to a boil or a simmer; "toast" and "stew" standing alone at
+    the end of a clause are the dish, not the action; and a verb whose next
+    word names a food — an ingredient line of this recipe, a pantry
+    exception, or a FOOD_PHRASES entry — is an adjective on that food
+    ("warm water", "brown rice").
+    """
+    clause = re.split(r"[,;]|\band\b|\bthen\b", after, maxsplit=1)[0]
+    words = re.sub(r"[^\w\s]", " ", clause).split()
+    if verb == "bring":
+        return bool(re.search(r"\bto a (?:boil|simmer)\b", clause))
+    if verb in ("toast", "stew") and not words:
+        return False
+    pair = f"{verb} {words[0]}" if words else verb
+    if pair in FOOD_PHRASES:
+        return False
+    if words and words[0] in PANTRY_EXCEPTIONS:
+        return False
+    if any(item == pair or item.startswith(pair + " ") for item in line_items):
+        return False
+    return True
+
+
 def check_coherence(recipe: dict, where: str) -> list[Finding]:
     findings = []
     steps_text = [step.get("text", "") for _, step in _all_steps(recipe)]
@@ -847,23 +882,31 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
                         )
 
     # Every step that heats names a temperature or a heat level. A heat
-    # verb counts anywhere in an imperative clause — at the start of a
+    # verb counts at the start of an imperative clause — at the start of a
     # sentence or after a comma, "and", or "then" — so "Heat the oil in a
-    # skillet" and "Add the onions and cook until soft" both count. A
-    # listed verb followed by "sugar" ("brown sugar" in a mixing step) is
-    # an ingredient, not heating.
+    # skillet" and "Add the onions and cook until soft" both count. What
+    # does not count is in _verb_counts_as_heating: "bring" without a boil
+    # or a simmer, "toast" or "stew" alone at the end of a clause, and a
+    # verb whose next word names a food ("warm water", "brown rice").
+    line_items = {
+        (line.get("item") or "").lower()
+        for _, line in _all_lines(recipe)
+    }
+    line_items.discard("")
     for _, step in _all_steps(recipe):
         text = step.get("text", "")
         heats = False
         for sentence in _sentence_split(text):
             lowered = sentence.lower()
             for verb in HEAT_VERBS:
-                pattern = (
-                    rf"(?:^|[,;]|\band\b|\bthen\b)"
-                    rf"\s*{re.escape(verb)}\b(?!\s+sugar\b)"
-                )
-                if re.search(pattern, lowered):
-                    heats = True
+                for m in re.finditer(
+                    rf"(?:^|[,;]|\band\b|\bthen\b)\s*{re.escape(verb)}\b",
+                    lowered,
+                ):
+                    if _verb_counts_as_heating(verb, lowered[m.end():], line_items):
+                        heats = True
+                        break
+                if heats:
                     break
             if heats:
                 break
