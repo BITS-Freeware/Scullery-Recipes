@@ -4,9 +4,9 @@
 The reviewer must not see which file carries which defect, so every recipe
 in `broken`, `controls`, and `reviewer-defects` is copied into a target
 directory as `recipe-01.json`, `recipe-02.json`, and so on, in a shuffled
-order, with each recipe's `id` replaced to match its new file name. The
-name mapping is written to a separate file *outside* the target directory;
-`answers.json` and `manifest.json` are never copied.
+order, with each recipe's `id` and `sourceURL` replaced to match its new
+file name. The name mapping is written to a separate file *outside* the
+target directory; `answers.json` and `manifest.json` are never copied.
 
 Usage:
     python3 tools/blind_corpus.py --corpus tests/bad-recipes --out /tmp/blind
@@ -25,7 +25,7 @@ import sys
 GROUPS = ("broken", "controls", "reviewer-defects")
 
 
-def build_mapping(corpus_dir: str) -> list[tuple[str, str]]:
+def build_mapping(corpus_dir: str, rng: random.Random) -> list[tuple[str, str]]:
     """Return [(source file name, neutral name)] in shuffled order."""
     with open(os.path.join(corpus_dir, "manifest.json"), encoding="utf-8") as handle:
         manifest = json.load(handle)
@@ -40,7 +40,7 @@ def build_mapping(corpus_dir: str) -> list[tuple[str, str]]:
             file_name = answers[group][name]["file"]
             sources.append(os.path.splitext(file_name)[0])
 
-    random.shuffle(sources)
+    rng.shuffle(sources)
     mapping = []
     for index, source in enumerate(sources, start=1):
         neutral = f"recipe-{index:02d}"
@@ -56,16 +56,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--seed", type=int, help="shuffle seed for a reproducible mapping")
     args = parser.parse_args(argv)
 
-    if args.seed is not None:
-        random.seed(args.seed)
-
     corpus_dir = os.path.abspath(args.corpus)
     if not os.path.isdir(corpus_dir):
         print(f"error: no such directory: {corpus_dir}", file=sys.stderr)
         return 1
 
-    mapping = build_mapping(corpus_dir)
+    rng = random.Random(args.seed)
+    mapping = build_mapping(corpus_dir, rng)
+
     out_dir = os.path.abspath(args.out)
+    if os.path.isdir(out_dir) and os.listdir(out_dir):
+        print(
+            f"error: the output directory is not empty: {out_dir}; "
+            "stale files from an earlier run would mix into the blind copy",
+            file=sys.stderr,
+        )
+        return 1
     os.makedirs(out_dir, exist_ok=True)
 
     mapping_path = os.path.abspath(args.mapping) if args.mapping else out_dir + "-mapping.json"
@@ -82,6 +88,10 @@ def main(argv: list[str] | None = None) -> int:
         with open(src_path, encoding="utf-8") as handle:
             recipe = json.load(handle)
         recipe["id"] = neutral
+        if "sourceURL" in recipe:
+            # The source URL ends in the file's original name, which would
+            # give every recipe away; replace it with the neutral name.
+            recipe["sourceURL"] = f"https://scullery.cc/library/test-corpus/{neutral}"
         dst_path = os.path.join(out_dir, f"{neutral}.json")
         with open(dst_path, "w", encoding="utf-8") as handle:
             json.dump(recipe, handle, indent=2, ensure_ascii=False)
