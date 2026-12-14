@@ -110,6 +110,8 @@ FILLER_WORDS = ["delicious", "easy"]
 CERTIFICATION_TERMS = ["kosher", "halal"]
 
 # Ingredients every kitchen has; a step may mention them with no line.
+# Tier 2 applies this set when it reruns the food check against the
+# ingredient tree.
 PANTRY_EXCEPTIONS = {"water", "ice"}
 
 # Common foods the coherence food-without-a-line check looks for in step
@@ -767,12 +769,9 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
         [line.get("item", "") for _, line in _all_lines(recipe)]
         + [line.get("text", "") for _, line in _all_lines(recipe)]
     ).lower()
-    pantry_lower = {word.lower() for word in PANTRY_EXCEPTIONS}
     for text in steps_text:
         lowered = text.lower()
         for food in COMMON_FOODS:
-            if food in pantry_lower:
-                continue
             if re.search(rf"(?<![a-z]){re.escape(food)}(?![a-z])", lowered) and food not in line_words:
                 findings.append(
                     Finding(
