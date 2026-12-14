@@ -38,4 +38,4 @@ None yet.
 ## Last activity
 
 - 2026-12-11: Setup pull requests #4 to #9 merged; the setup table now marks them done. Issue #10's fixes are in flight: pull requests #12 to #17 cover items 1 to 6, and this pull request covers items 7 to 9. No modules start until Gate 2.
-- 2026-12-14: Pull request #19 (the validate workflow fetch fix) merged; main's CI is green again. The review on pull requests #12 to #18 is answered: every blocking item is fixed on its branch and all six wait on re-review.
+- 2026-12-14: Pull request #19 (the validate workflow fetch fix) merged; main's CI is green again. The review on pull requests #12 to #18 is answered: every blocking item is fixed on its branch and all six wait on re-review. Issue #23 filed: the dco workflow fails to start on every pull request (startup_failure, zero jobs), so the sign-off check enforces nothing; the failure is outside the workflow's contents and needs a repository or organization administrator.
