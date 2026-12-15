@@ -40,11 +40,11 @@ def good_recipe(recipe_id="test-recipe"):
                 "name": "Cook",
                 "steps": [
                     {
-                        "text": "Heat 1 tablespoon of the oil in a large skillet over medium-high heat. Add the chicken and cook until deep golden and 165°F in the center, 8 to 10 minutes per side.",
+                        "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add the boneless chicken thighs and cook until deep golden and 165°F in the center, 8 to 10 minutes per side.",
                         "timers": [480],
                     },
                     {
-                        "text": "Add the remaining oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes.",
+                        "text": "Add the remaining olive oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes.",
                         "timers": [240],
                     },
                 ],
@@ -354,19 +354,116 @@ class TestCoherence(unittest.TestCase):
         self.assertEqual(check_mod.check_coherence(good_recipe(), "x"), [])
 
     def test_unused_line_fails(self):
+        # The section is used (its olive oil line appears in the steps) and
+        # the section's name never appears, so the mustard line is reported
+        # on its own.
         recipe = good_recipe()
         recipe["ingredientSections"].append({
-            "name": "Rice Pilaf",
-            "lines": [{"text": "1 cup basmati rice", "amount": "1", "unit": "cup", "item": "basmati rice"}],
+            "name": "Dressing",
+            "lines": [
+                {"text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil"},
+                {"text": "1 teaspoon Dijon mustard", "amount": "1", "unit": "tsp", "item": "Dijon mustard"},
+            ],
         })
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_modifier_ingredient_matches_head_noun(self):
+        # 'unsalted butter' is used when a step says 'butter'; the steps
+        # need not repeat the modifier.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 tablespoons unsalted butter", "amount": "2", "unit": "tbsp", "item": "unsalted butter"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the butter and the onion to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_plural_item_matches_singular_step(self):
+        # 'tomatoes' is used when a step says 'tomato'.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 tomatoes, diced", "amount": "2", "item": "tomatoes", "preparation": "diced"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the tomato and the onion to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_y_item_matches_ies_step(self):
+        # 'cherry' is used when a step says 'cherries', and 'anchovy'
+        # when a step says 'anchovies'.
+        recipe = good_recipe()
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "1 cup cherry, pitted", "amount": "1", "unit": "cup", "item": "cherry"}
+        )
+        recipe["ingredientSections"][0]["lines"].append(
+            {"text": "2 ounces anchovy, finely chopped", "amount": "2", "unit": "oz", "item": "anchovy"}
+        )
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the cherries and the anchovies to the skillet. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+
+    def test_section_name_rule_still_applies(self):
+        # A line is used when its section's name appears in a step, even
+        # when the step never says the item.
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Garnish",
+            "lines": [{"text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon"}],
+        })
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Scatter the garnish over the chicken. Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = [240]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
+        self.assertNotIn("COHERENCE_SECTION_UNUSED", found)
+
+    def test_unused_section_reports_only_the_section(self):
+        # An unused section is reported once, as the section; its lines are
+        # not reported separately (the corpus README: exactly one defect).
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Garnish",
+            "lines": [{"text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon"}],
+        })
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_SECTION_UNUSED", found)
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
 
     def test_unused_section_fails(self):
         recipe = good_recipe()
         recipe["ingredientSections"].append({"name": "Garnish", "lines": [{"text": "1 lemon, wedges"}]})
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_SECTION_UNUSED", found)
+
+    def test_line_used_by_section_name_passes(self):
+        # A step that names the section uses the section's lines, even when
+        # it never names an item in them. The step below mentions the
+        # dressing but not the vinegar or the mustard, so it only passes
+        # while the line check falls back to the section name.
+        recipe = good_recipe()
+        recipe["ingredientSections"].append({
+            "name": "Dressing",
+            "lines": [
+                {"text": "2 tablespoons red wine vinegar", "amount": "2", "unit": "tbsp", "item": "red wine vinegar"},
+                {"text": "1 teaspoon Dijon mustard", "amount": "1", "unit": "tsp", "item": "Dijon mustard"},
+            ],
+        })
+        recipe["stepSections"][0]["steps"].append(
+            {"text": "Spoon the dressing over the chicken and serve.", "timers": []}
+        )
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertNotIn("COHERENCE_LINE_UNUSED", found)
 
     def test_food_without_line_warns(self):
         recipe = good_recipe()
@@ -394,14 +491,21 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"), level=check_mod.WARNING)
         self.assertIn("COHERENCE_COOK_TIME", found)
 
+    def test_repeated_durations_across_steps_all_count(self):
+        # Two steps of "5 minutes" add up as two steps, not one: the sum
+        # must reach within 25% of a 600-second cook time.
+        recipe = good_recipe()
+        recipe["times"]["cook"] = 600
+        recipe["times"]["total"] = 1300
+        recipe["stepSections"][0]["steps"] = [
+            {"text": "Cook the onion over medium heat until soft, 5 minutes.", "timers": [300]},
+            {"text": "Add the garlic and cook until fragrant, 5 minutes.", "timers": [300]},
+        ]
+        found = codes(check_mod.check_coherence(recipe, "x"), level=check_mod.WARNING)
+        self.assertNotIn("COHERENCE_COOK_TIME", found)
+
     def test_celsius_mismatch_fails(self):
         recipe = good_recipe()
-        recipe["stepSections"][0]["steps"][0]["text"] = (
-            "Heat the oven to 375°F (190°C). Cook the chicken until 165°F, 10 minutes."
-        )
-        recipe["stepSections"][0]["steps"][0]["text"] = (
-            "Bake until golden, 10 to 12 minutes."
-        )
         recipe["stepSections"][0]["steps"][0]["timers"] = [600]
         recipe["stepSections"][0]["steps"][0]["text"] = (
             "Bake at 375°F (220°C) until golden, 10 to 12 minutes."
@@ -435,6 +539,66 @@ class TestCoherence(unittest.TestCase):
         recipe["stepSections"][0]["steps"][0]["timers"] = [600]
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertIn("COHERENCE_OIL_TEMP", found)
+
+    def test_bake_without_oven_word_errors(self):
+        # "Bake at 600°F" is an oven sentence even without the word oven.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = "Bake at 600°F until golden, 10 minutes."
+        recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_OVEN_TEMP", found)
+
+    def test_roast_and_broil_sentences_count(self):
+        for verb in ("Roast", "Broil"):
+            with self.subTest(verb=verb):
+                recipe = good_recipe()
+                recipe["stepSections"][0]["steps"][0]["text"] = (
+                    f"{verb} at 600°F until golden, 10 minutes."
+                )
+                recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+                found = codes(check_mod.check_coherence(recipe, "x"))
+                self.assertIn("COHERENCE_OVEN_TEMP", found)
+
+    def test_bake_below_150_errors(self):
+        # A method-only oven sentence gets the full range on the set
+        # temperature: 125°F is below 150°F and an error.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = (
+            "Bake at 125°F until golden, 10 minutes."
+        )
+        recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+        found = codes(check_mod.check_coherence(recipe, "x"), level=check_mod.ERROR)
+        self.assertIn("COHERENCE_OVEN_TEMP", found)
+
+    def test_roast_below_200_warns(self):
+        # 180°F is inside the full range but outside the usual 200 to
+        # 550°F: a warning, not an error.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = (
+            "Roast at 180°F until golden, 10 minutes."
+        )
+        recipe["stepSections"][0]["steps"][0]["timers"] = [600]
+        all_found = check_mod.check_coherence(recipe, "x")
+        warnings = codes(all_found, level=check_mod.WARNING)
+        errors = codes(all_found, level=check_mod.ERROR)
+        self.assertIn("COHERENCE_OVEN_TEMP", warnings)
+        self.assertNotIn("COHERENCE_OVEN_TEMP", errors)
+
+    def test_roast_doneness_temperature_passes(self):
+        # "Roast at 425°F until the thickest part reaches 165°F" sets the
+        # oven at 425°F and reads 165°F as the doneness temperature: the
+        # recipe stays sound.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][0]["text"] = (
+            "Roast at 425°F until the thickest part reaches 165°F, 1 hour."
+        )
+        recipe["stepSections"][0]["steps"][0]["timers"] = [3600]
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Add the remaining olive oil and the onion to the skillet. "
+            "Cook over medium heat until the onion softens, 4 to 5 minutes."
+        )
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertEqual(found, set())
 
     def test_heating_step_without_temp_fails(self):
         recipe = good_recipe()
