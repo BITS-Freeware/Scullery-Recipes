@@ -9,7 +9,7 @@
   "times": {
     "prep": 900,
     "cook": 3000,
-    "total": 4000
+    "total": 32700
   },
   "ingredientSections": [
     {
@@ -32,6 +32,18 @@
           "amount": "2",
           "item": "carrots",
           "preparation": "chopped"
+        },
+        {
+          "text": "4 cups water",
+          "amount": "4",
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
         }
       ]
     }
@@ -41,7 +53,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Soak the dried navy beans overnight, then drain them. Cook the dried navy beans over medium heat with the onion and carrots until tender, 45 to 60 minutes.",
+          "text": "Soak the dried navy beans overnight, then drain them. Cook the dried navy beans over medium heat with the onion, carrots, and water until tender, 45 to 60 minutes.",
           "timers": [
             2700
           ]

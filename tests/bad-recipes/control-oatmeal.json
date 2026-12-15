@@ -16,14 +16,14 @@
       "name": "Main",
       "lines": [
         {
-          "text": "1 cup rolled oats",
-          "amount": "1",
+          "text": "2 cups rolled oats",
+          "amount": "2",
           "unit": "cup",
           "item": "rolled oats"
         },
         {
-          "text": "2 cups water",
-          "amount": "2",
+          "text": "4 cups water",
+          "amount": "4",
           "unit": "cup",
           "item": "water"
         },

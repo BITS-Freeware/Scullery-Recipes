@@ -36,6 +36,18 @@
         {
           "text": "juice of 1 lemon",
           "item": "lemon"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
         }
       ]
     }
@@ -45,7 +57,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add the boneless chicken thighs and cook until deep golden and 165°F in the center, 8 to 10 minutes per side.",
+          "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Season the chicken with the salt and black pepper. Add the boneless chicken thighs and cook until deep golden and 165°F in the center, 8 to 10 minutes, flipping once.",
           "timers": [
             480
           ]

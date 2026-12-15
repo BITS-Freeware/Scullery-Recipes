@@ -8,8 +8,8 @@
   },
   "times": {
     "prep": 600,
-    "cook": 300,
-    "total": 1000
+    "cook": 720,
+    "total": 1320
   },
   "ingredientSections": [
     {
@@ -37,6 +37,18 @@
           "amount": "1",
           "unit": "tbsp",
           "item": "baking powder"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1 tablespoon sugar",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "sugar"
         }
       ]
     }
@@ -46,19 +58,19 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Whisk the flour and baking powder in a bowl. Whisk in the buttermilk and eggs until smooth.",
+          "text": "Whisk the flour, baking powder, salt, and sugar in a bowl. Whisk in the buttermilk and eggs until smooth.",
           "timers": []
+        },
+        {
+          "text": "Rest the batter, 10 minutes.",
+          "timers": [
+            600
+          ]
         },
         {
           "text": "Cook ladles of the batter on a griddle over medium heat until bubbles break on top, then flip and brown, 2 to 3 minutes per side.",
           "timers": [
             120
-          ]
-        },
-        {
-          "text": "Rest the cooked pancakes on a rack while the next batch cooks, 3 minutes.",
-          "timers": [
-            180
           ]
         }
       ]

@@ -32,7 +32,7 @@
       "defects": [
         {
           "id": "total-less-than-sum-1",
-          "description": "total time (900 seconds) is less than prep plus cook (1500 seconds)"
+          "description": "total time (900 seconds) is less than prep plus cook (1320 seconds)"
         }
       ]
     },

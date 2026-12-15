@@ -8,8 +8,8 @@
   },
   "times": {
     "prep": 300,
-    "cook": 900,
-    "total": 1300
+    "cook": 1200,
+    "total": 1500
   },
   "ingredientSections": [
     {
@@ -41,8 +41,10 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Combine the long-grain rice, water, and salt in a pot. Bring to a boil over high heat, then cover the pot.",
-          "timers": []
+          "text": "Combine the long-grain rice, water, and salt in a pot. Bring to a boil over high heat, about 5 minutes, then cover the pot.",
+          "timers": [
+            300
+          ]
         },
         {
           "text": "Reduce the heat to low and steam the long-grain rice until the water is absorbed and the grains are tender, 15 minutes.",

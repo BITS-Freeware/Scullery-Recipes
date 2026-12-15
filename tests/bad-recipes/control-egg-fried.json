@@ -1,15 +1,15 @@
 {
   "id": "control-egg-fried",
   "title": "Skillet Fried Eggs",
-  "summary": "Crisp-edged fried eggs. The white sets while the yolk stays jammy.",
+  "summary": "Crisp-edged fried eggs. The white sets while the yolks cook firm.",
   "yield": {
     "amount": "4",
     "unit": "servings"
   },
   "times": {
     "prep": 300,
-    "cook": 180,
-    "total": 500
+    "cook": 240,
+    "total": 600
   },
   "ingredientSections": [
     {
@@ -34,9 +34,9 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Heat the olive oil in a small skillet over medium-high heat until shimmering. Crack in the eggs and cook until the whites are set and the edges crisp, 3 to 4 minutes.",
+          "text": "Heat the olive oil in a large skillet over medium-high heat until shimmering. Crack in the eggs and cook until the whites are set, the edges crisp, and the yolks firm, 4 to 5 minutes.",
           "timers": [
-            180
+            240
           ]
         }
       ]
