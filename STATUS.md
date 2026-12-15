@@ -1,6 +1,6 @@
 # Scullery Recipe Library: status
 
-Last updated 2026-12-14. This file records the library's current state: what is done, what is in progress, and what is blocked.
+Last updated 2026-12-15. This file records the library's current state: what is done, what is in progress, and what is blocked.
 
 ## Setup phase
 
@@ -39,4 +39,5 @@ None yet.
 
 - 2026-12-11: Setup pull requests #4 to #9 merged; the setup table now marks them done. Issue #10's fixes are in flight: pull requests #12 to #17 cover items 1 to 6, and this pull request covers items 7 to 9. No modules start until Gate 2.
 - 2026-12-14: Pull request #19 (the validate workflow fetch fix) merged; main's CI is green again. The review on pull requests #12 to #18 is answered: every blocking item is fixed on its branch and all six wait on re-review. Issue #23 filed: the dco workflow fails to start on every pull request (startup_failure, zero jobs), so the sign-off check enforces nothing; the failure is outside the workflow's contents and needs a repository or organization administrator.
-- 2026-12-15: Pull requests #12, #13, #16, #17, and #18 merged. The second review on pull request #15 (heat verbs) is answered: the food skip now applies only to "warm", "brown", and "toast", and the "bring" search crosses "and"; both of the review's sentences are failing tests, the suite and corpus are green, and the branch waits on re-review.
+- 2026-12-15: Pull requests #12, #13, #16, #17, and #18 merged. The second review on pull request #15 (heat verbs) is answered: the food skip now applies only to "warm", "brown", and "toast", and the "bring" search crosses "and"; both of the review's sentences are failing tests, the suite and corpus are green.
+- 2026-12-15: Pull request #15 merged with a pass verdict. All six review-fix pull requests (#12, #13, #15, #16, #17, and #18) are now merged, and no open pull requests carry an unanswered review. The reviewer left one non-blocking note for a later pull request: "Whisk the eggs, milk, and warm melted butter." still fails because "warm" after a comma reads as a verb; counting "warm" and "brown" only before a determiner or pronoun would clear it. The setup phase still waits on the Tier 2 binary and Gate 2; no modules start until then.
