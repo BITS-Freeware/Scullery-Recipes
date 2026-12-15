@@ -706,6 +706,28 @@ class TestCoherence(unittest.TestCase):
         found = codes(check_mod.check_coherence(recipe, "x"))
         self.assertNotIn("COHERENCE_HEAT_NO_TEMP", found)
 
+    def test_boil_water_counts_as_heating(self):
+        # "boil water" heats: the food skip applies only to verbs that
+        # double as adjectives ("warm", "brown", "toast"), so "water"
+        # after "boil" does not excuse the missing temperature.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = "Boil water in a kettle."
+        recipe["stepSections"][0]["steps"][1]["timers"] = []
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_HEAT_NO_TEMP", found)
+
+    def test_bring_across_and_to_a_boil_counts(self):
+        # The "to a boil" search for "bring" crosses "and": "Bring the
+        # broth and water to a boil." heats, like "Bring the broth to a
+        # boil." does.
+        recipe = good_recipe()
+        recipe["stepSections"][0]["steps"][1]["text"] = (
+            "Bring the broth and water to a boil."
+        )
+        recipe["stepSections"][0]["steps"][1]["timers"] = []
+        found = codes(check_mod.check_coherence(recipe, "x"))
+        self.assertIn("COHERENCE_HEAT_NO_TEMP", found)
+
 
 class TestRunAll(unittest.TestCase):
     """End-to-end over a temporary repository tree."""

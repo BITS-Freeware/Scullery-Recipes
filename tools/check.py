@@ -734,28 +734,32 @@ def _item_used(item: str, steps_joined: str) -> bool:
 def _verb_counts_as_heating(verb: str, after: str, line_items: set[str]) -> bool:
     """Whether a heat verb at the start of a clause really heats something.
 
-    `after` is the text following the verb, up to the next comma,
-    semicolon, "and", "then", or the end of the sentence. Three clause
-    shapes are not heating: "bring" counts only when its clause brings
-    something to a boil or a simmer; "toast" and "stew" standing alone at
-    the end of a clause are the dish, not the action; and a verb whose next
-    word names a food — an ingredient line of this recipe, a pantry
-    exception, or a FOOD_PHRASES entry — is an adjective on that food
-    ("warm water", "brown rice").
+    `after` is the text following the verb, up to the end of the sentence.
+    Three shapes are not heating: "bring" counts only when the rest of the
+    sentence, up to a comma, semicolon, or "then", brings something to a
+    boil or a simmer — the search crosses "and", so "bring the broth and
+    water to a boil" counts; "toast" and "stew" standing alone at the end
+    of a clause are the dish, not the action; and "warm", "brown", or
+    "toast" before a food — a FOOD_PHRASES entry, a pantry exception, or
+    an ingredient line of this recipe — is an adjective on that food
+    ("warm water", "brown rice"). The food skip applies only to those
+    three verbs, which double as adjectives; "boil water" still heats.
     """
+    if verb == "bring":
+        scope = re.split(r"[,;]|\bthen\b", after, maxsplit=1)[0]
+        return bool(re.search(r"\bto a (?:boil|simmer)\b", scope))
     clause = re.split(r"[,;]|\band\b|\bthen\b", after, maxsplit=1)[0]
     words = re.sub(r"[^\w\s]", " ", clause).split()
-    if verb == "bring":
-        return bool(re.search(r"\bto a (?:boil|simmer)\b", clause))
     if verb in ("toast", "stew") and not words:
         return False
-    pair = f"{verb} {words[0]}" if words else verb
-    if pair in FOOD_PHRASES:
-        return False
-    if words and words[0] in PANTRY_EXCEPTIONS:
-        return False
-    if any(item == pair or item.startswith(pair + " ") for item in line_items):
-        return False
+    if verb in ("warm", "brown", "toast"):
+        pair = f"{verb} {words[0]}" if words else verb
+        if pair in FOOD_PHRASES:
+            return False
+        if words and words[0] in PANTRY_EXCEPTIONS:
+            return False
+        if any(item == pair or item.startswith(pair + " ") for item in line_items):
+            return False
     return True
 
 
@@ -964,8 +968,10 @@ def check_coherence(recipe: dict, where: str) -> list[Finding]:
     # sentence or after a comma, "and", or "then" — so "Heat the oil in a
     # skillet" and "Add the onions and cook until soft" both count. What
     # does not count is in _verb_counts_as_heating: "bring" without a boil
-    # or a simmer, "toast" or "stew" alone at the end of a clause, and a
-    # verb whose next word names a food ("warm water", "brown rice").
+    # or a simmer, "toast" or "stew" alone at the end of a clause, and
+    # "warm", "brown", or "toast" before a food ("warm water", "brown
+    # rice"). "Boil water" counts: the food skip is only for verbs that
+    # double as adjectives.
     line_items = {
         (line.get("item") or "").lower()
         for _, line in _all_lines(recipe)
