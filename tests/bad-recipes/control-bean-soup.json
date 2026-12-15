@@ -8,8 +8,8 @@
   },
   "times": {
     "prep": 900,
-    "cook": 3000,
-    "total": 32700
+    "cook": 3600,
+    "total": 33300
   },
   "ingredientSections": [
     {
@@ -34,14 +34,14 @@
           "preparation": "chopped"
         },
         {
-          "text": "4 cups water",
-          "amount": "4",
+          "text": "8 cups water",
+          "amount": "8",
           "unit": "cup",
           "item": "water"
         },
         {
-          "text": "1 teaspoon salt",
-          "amount": "1",
+          "text": "2 teaspoons salt",
+          "amount": "2",
           "unit": "tsp",
           "item": "salt"
         }
@@ -53,16 +53,14 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Soak the dried navy beans overnight, then drain them. Cook the dried navy beans over medium heat with the onion, carrots, and water until tender, 45 to 60 minutes.",
+          "text": "Soak the dried navy beans overnight, then drain them. Bring the dried navy beans, onion, carrots, and water to a boil over high heat, then simmer over low heat until tender, 60 to 90 minutes.",
           "timers": [
-            2700
+            3600
           ]
         },
         {
-          "text": "Season with salt and serve the soup hot, 5 minutes.",
-          "timers": [
-            300
-          ]
+          "text": "Stir in the salt and serve the soup hot.",
+          "timers": []
         }
       ]
     }

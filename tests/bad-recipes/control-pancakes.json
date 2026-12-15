@@ -8,8 +8,8 @@
   },
   "times": {
     "prep": 600,
-    "cook": 720,
-    "total": 1320
+    "cook": 1500,
+    "total": 2700
   },
   "ingredientSections": [
     {
@@ -31,6 +31,18 @@
           "text": "2 eggs",
           "amount": "2",
           "item": "eggs"
+        },
+        {
+          "text": "2 tablespoons melted butter",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "melted butter"
+        },
+        {
+          "text": "2 tablespoons vegetable oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "vegetable oil"
         },
         {
           "text": "1 tablespoon baking powder",
@@ -58,17 +70,23 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Whisk the flour, baking powder, salt, and sugar in a bowl. Whisk in the buttermilk and eggs until smooth.",
+          "text": "Whisk the flour, baking powder, salt, and sugar in a bowl. Whisk the eggs, the buttermilk, and the melted butter in a second bowl, then stir into the dry ingredients until just combined.",
           "timers": []
         },
         {
-          "text": "Rest the batter, 10 minutes.",
+          "text": "Rest the batter, 10 minutes, until it thickens slightly.",
           "timers": [
             600
           ]
         },
         {
-          "text": "Cook ladles of the batter on a griddle over medium heat until bubbles break on top, then flip and brown, 2 to 3 minutes per side.",
+          "text": "Warm 2 tablespoons of the vegetable oil in the griddle over medium heat until shimmering, 1 minute. Scoop about 1/4 cup of batter per pancake.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Cook the batches on the griddle over medium heat until the tops are bubbly, 2 to 3 minutes, then flip and brown the second side, 2 to 3 minutes. Five batches, about 18 pancakes in all, take 20 to 30 minutes.",
           "timers": [
             120
           ]
