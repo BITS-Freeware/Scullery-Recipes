@@ -8,8 +8,8 @@
   },
   "times": {
     "prep": 900,
-    "cook": 3600,
-    "total": 33300
+    "cook": 4500,
+    "total": 34200
   },
   "ingredientSections": [
     {
@@ -53,7 +53,11 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Soak the dried navy beans overnight, then drain them. Bring the dried navy beans, onion, carrots, and water to a boil over high heat, then simmer over low heat until tender, 60 to 90 minutes.",
+          "text": "Cover the dried navy beans with water by about 2 inches and soak at least 8 hours or overnight. Drain the beans.",
+          "timers": []
+        },
+        {
+          "text": "Bring the soaked beans, onion, carrots, and water to a boil over high heat, about 15 minutes. Simmer over low heat until the beans are tender, 60 to 90 minutes.",
           "timers": [
             3600
           ]

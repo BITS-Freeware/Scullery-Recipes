@@ -33,10 +33,11 @@
           "item": "eggs"
         },
         {
-          "text": "2 tablespoons melted butter",
+          "text": "2 tablespoons butter, melted",
           "amount": "2",
           "unit": "tbsp",
-          "item": "melted butter"
+          "item": "butter",
+          "preparation": "melted"
         },
         {
           "text": "2 tablespoons vegetable oil",
@@ -70,7 +71,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Whisk the flour, baking powder, salt, and sugar in a bowl. Whisk the eggs, the buttermilk, and the melted butter in a second bowl, then stir into the dry ingredients until just combined.",
+          "text": "Whisk the flour, baking powder, salt, and sugar in a bowl. Whisk the eggs, the buttermilk, and the butter in a second bowl, then stir into the dry ingredients until just combined.",
           "timers": []
         },
         {
@@ -80,7 +81,7 @@
           ]
         },
         {
-          "text": "Warm 2 tablespoons of the vegetable oil in the griddle over medium heat until shimmering, 1 minute. Scoop about 1/4 cup of batter per pancake.",
+          "text": "Heat the griddle over medium heat, 1 minute. Brush the griddle with some of the vegetable oil before each batch, and scoop about 1/4 cup of batter per pancake.",
           "timers": [
             60
           ]
