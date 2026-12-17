@@ -53,6 +53,7 @@ Preparation words come from the parser's own list.
 - Every step that heats or waits gives a cue a cook can see, smell, or measure, plus a time ("until deep golden, 8 to 10 minutes"). The timer uses the lower bound, so the cook checks early.
 - When a step uses part of a line, it repeats the line's unit ("add 1 cup of the stock"), because the app scales an amount in a step only when it matches a line's unit.
 - Every step that heats names a temperature or a heat level.
+- Deep-frying oil runs 325 to 375°F; cooler oil gives a greasy crust, and above 400°F it smokes.
 - Every timer equals the lower bound of the time in its step's text.
 
 ## Times

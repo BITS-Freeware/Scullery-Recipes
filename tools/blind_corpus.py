@@ -8,10 +8,16 @@ order, with each recipe's `id` and `sourceURL` replaced to match its new
 file name. The name mapping is written to a separate file *outside* the
 target directory; `answers.json` and `manifest.json` are never copied.
 
+Along with the copies, `check-report.txt` lists the Tier 1 findings for
+every copy under its neutral name, run with the repository's own
+`tools/check.py`: every real review starts after the checks, so the
+reviewer must give every recipe with an error a fix or a reject, and
+must clear or uphold each warning with a reason.
+
 Usage:
     python3 tools/blind_corpus.py --corpus tests/bad-recipes --out /tmp/blind
 
-Requires the Python standard library only.
+Requires the repository's `tools/check.py` and its pinned jsonschema.
 """
 
 from __future__ import annotations
@@ -22,7 +28,10 @@ import os
 import random
 import sys
 
+import check  # the repository's Tier 1 checks, in the same directory
+
 GROUPS = ("broken", "controls", "reviewer-defects")
+REPORT_NAME = "check-report.txt"
 
 
 def build_mapping(corpus_dir: str, rng: random.Random) -> list[tuple[str, str]]:
@@ -46,6 +55,58 @@ def build_mapping(corpus_dir: str, rng: random.Random) -> list[tuple[str, str]]:
         neutral = f"recipe-{index:02d}"
         mapping.append((source, neutral))
     return mapping
+
+
+def findings_for(recipe: dict, schema, neutral: str) -> list:
+    """The Tier 1 findings for one copied recipe, under its neutral name.
+
+    Same rule as the whole-library run: a shape error is the recipe's
+    defect, and the content checks read a recipe the schema already
+    rejected.
+    """
+    found = check.check_source_shape(recipe, schema, neutral)
+    if any(f.level == check.ERROR for f in found):
+        return found
+    found += check.check_words(recipe, neutral)
+    found += check.check_prose(recipe, neutral)
+    found += check.check_coherence(recipe, neutral)
+    return found
+
+
+def write_check_report(out_dir: str, copies: list[tuple[str, dict]], schema) -> str:
+    """Write check-report.txt over the copies and return its path.
+
+    `copies` is a list of (neutral_name, copied_recipe) pairs, in the
+    order the copies were written. The report names nothing but the
+    neutral names, codes, and messages, so it gives nothing away.
+    """
+    lines = [
+        "Tier 1 findings for the blind copies, under each copy's neutral name.",
+        "tools/blind_corpus.py ran the Tier 1 checks over every copy in this",
+        "directory. Every real review starts after the checks: give every",
+        "recipe with an error a fix or a reject, and clear or uphold each",
+        "warning with a reason.",
+        "",
+    ]
+    for neutral, recipe in copies:
+        found = findings_for(recipe, schema, neutral)
+        errors = [f for f in found if f.level == check.ERROR]
+        warnings = [f for f in found if f.level == check.WARNING]
+        if not found:
+            lines.append(f"{neutral}.json: no findings")
+        else:
+            lines.append(
+                f"{neutral}.json: {len(errors)} error"
+                f"{'' if len(errors) == 1 else 's'}, "
+                f"{len(warnings)} warning"
+                f"{'' if len(warnings) == 1 else 's'}"
+            )
+            for finding in found:
+                lines.append(f"  {finding.level} {finding.code}: {finding.message}")
+    report_path = os.path.join(out_dir, REPORT_NAME)
+    with open(report_path, "w", encoding="utf-8") as handle:
+        handle.write("\n".join(lines) + "\n")
+    return report_path
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -80,6 +141,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     written = {}
+    copies = []
     for source, neutral in mapping:
         src_path = os.path.join(corpus_dir, f"{source}.json")
         if not os.path.exists(src_path):
@@ -97,12 +159,17 @@ def main(argv: list[str] | None = None) -> int:
             json.dump(recipe, handle, indent=2, ensure_ascii=False)
             handle.write("\n")
         written[neutral] = source
+        copies.append((neutral, recipe))
 
     with open(mapping_path, "w", encoding="utf-8") as handle:
         json.dump(written, handle, indent=2, sort_keys=True)
         handle.write("\n")
 
+    schema, _ = check.load_schemas(check.REPO_DEFAULT_ROOT)
+    report_path = write_check_report(out_dir, copies, schema)
+
     print(f"wrote {len(written)} recipes to {out_dir}")
+    print(f"check report written to {report_path}")
     print(f"mapping written to {mapping_path}")
     return 0
 
