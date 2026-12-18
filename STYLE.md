@@ -20,6 +20,7 @@ Scullery's parser is a heuristic, so the library writes one fixed grammar it rea
 - Item in lowercase. One ingredient per line, in the order used.
 - Amounts are plain strings ("2", "1.5", "14.5"). A range puts the low end in `amount` and the high end in `amountHigh` ("1 to 2 jalapeños").
 - `toTaste` marks a line with no amount ("flaky salt, to taste").
+- Salt for cooking water needs no ingredient line; "salted water" in the step is the usual convention.
 
 | `text` | `amount` | `unit` | `item` | `preparation` |
 | --- | --- | --- | --- | --- |
@@ -68,6 +69,7 @@ Scullery keeps a safety table keyed by ingredient-tree nodes: poultry 165°F, gr
 - **Which dishes.** Tartare, carpaccio, ceviche, gravlax, crudo and poke, carbonara, Caesar dressing, mayonnaise, tiramisù, mousse, and duck breast or burgers served below the USDA minimum. Without the class, such a dish is left out.
 - **The advisory**, shown above the steps in the app and on the site: "This dish uses raw or undercooked eggs, meat, or fish. Eating raw or undercooked eggs, meat, poultry, or seafood may increase your risk of foodborne illness, especially for young children, older adults, pregnant people, and anyone with a weakened immune system." The first sentence is adapted to the dish. Egg dishes add "Pasteurized eggs lower the risk."
 - **Raw or cured fish** also says to "use fish sold for eating raw (previously frozen to kill parasites)," because acid (ceviche) and salt curing (gravlax) don't make raw fish safe.
+- **Fried eggs.** A firm yolk is the standard doneness cue, so a fried-egg recipe gives no 160°F figure.
 
 Hard stops the checks reject outright: water-bath or pressure canning; nitrite curing; raw milk; foraged wild mushrooms; garlic, herbs, or chiles kept in oil at room temperature; stuffing cooked inside whole poultry below 165°F; bitter cassava without the soaking and cooking it needs.
 

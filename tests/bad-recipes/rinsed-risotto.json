@@ -25,13 +25,15 @@
           "text": "4 cups vegetable stock, warm",
           "amount": "4",
           "unit": "cup",
-          "item": "vegetable stock"
+          "item": "vegetable stock",
+          "preparation": "warm"
         },
         {
           "text": "8 ounces mushrooms, sliced",
           "amount": "8",
           "unit": "ozm",
-          "item": "mushrooms"
+          "item": "mushrooms",
+          "preparation": "sliced"
         },
         {
           "text": "2 tablespoons butter",
@@ -53,8 +55,9 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Rinse the arborio rice under cold water. Melt the butter in a pan over medium heat and toast the arborio rice until glossy, 2 minutes.",
+          "text": "Rinse the arborio rice under cold water. Melt the butter in a pan over medium heat and cook the mushrooms until golden, 4 minutes. Stir in the arborio rice and toast it until glossy, 2 minutes.",
           "timers": [
+            240,
             120
           ]
         },

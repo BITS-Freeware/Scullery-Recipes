@@ -22,6 +22,18 @@
           "item": "beef chuck"
         },
         {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
           "text": "2 carrots, chopped",
           "amount": "2",
           "item": "carrots",
@@ -41,13 +53,13 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Brown the beef chuck over high heat in a heavy pot, 8 to 10 minutes.",
+          "text": "Season the beef chuck with the salt and brown it over high heat in a heavy pot, 8 to 10 minutes.",
           "timers": [
             480
           ]
         },
         {
-          "text": "Add the carrots and beef stock. Simmer uncovered over low heat until the beef is tender, 10 minutes.",
+          "text": "Add the onion, carrots, and beef stock. Simmer uncovered over low heat until the beef is tender, 10 minutes.",
           "timers": [
             600
           ]

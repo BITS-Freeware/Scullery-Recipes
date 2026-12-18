@@ -1,25 +1,24 @@
 {
   "id": "celsius-only",
-  "title": "Skillet Chicken",
-  "summary": "A simple skillet dinner for four. The chicken sears over medium-high heat.",
+  "title": "Roast Chicken",
+  "summary": "A whole roast chicken.",
   "yield": {
     "amount": "4",
     "unit": "servings"
   },
   "times": {
-    "prep": 600,
-    "cook": 720,
-    "total": 1500
+    "prep": 900,
+    "cook": 3900,
+    "total": 5000
   },
   "ingredientSections": [
     {
       "name": "Main",
       "lines": [
         {
-          "text": "1 pound boneless chicken thighs",
+          "text": "1 whole chicken, about 3½ pounds",
           "amount": "1",
-          "unit": "lbm",
-          "item": "boneless chicken thighs"
+          "item": "whole chicken"
         },
         {
           "text": "2 tablespoons olive oil",
@@ -28,22 +27,10 @@
           "item": "olive oil"
         },
         {
-          "text": "1 onion, sliced",
-          "amount": "1",
-          "item": "onion",
-          "preparation": "sliced"
-        },
-        {
           "text": "1 teaspoon salt",
           "amount": "1",
           "unit": "tsp",
           "item": "salt"
-        },
-        {
-          "text": "1/2 teaspoon black pepper",
-          "amount": "0.5",
-          "unit": "tsp",
-          "item": "black pepper"
         }
       ]
     }
@@ -53,15 +40,13 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat and heat the oven to 190°C. Season the chicken with the salt and black pepper. Add the boneless chicken thighs and cook until deep golden and 165°F in the center, 8 to 10 minutes, flipping once, then transfer the chicken to a plate.",
-          "timers": [
-            480
-          ]
+          "text": "Heat the oven to 190°C. Rub the whole chicken with the olive oil and salt.",
+          "timers": []
         },
         {
-          "text": "Add the remaining olive oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes, then return the chicken to the pan and serve with the onion.",
+          "text": "Roast the whole chicken until the thickest part reads 165°F, 1 hour to 1 hour 15 minutes.",
           "timers": [
-            240
+            3600
           ]
         }
       ]
