@@ -44,6 +44,13 @@
           "amount": "0.5",
           "unit": "tsp",
           "item": "black pepper"
+        },
+        {
+          "text": "1/2 cup pickles, sliced",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "pickles",
+          "preparation": "sliced"
         }
       ]
     }
@@ -59,7 +66,7 @@
           ]
         },
         {
-          "text": "Return the chicken to the pan, then serve with the kosher pickles and the onion, 4 to 5 minutes.",
+          "text": "Add the remaining olive oil and the onion. Cook over medium heat until the onion softens, 4 to 5 minutes, then return the chicken to the pan and serve with the kosher pickles and the onion.",
           "timers": [
             240
           ]

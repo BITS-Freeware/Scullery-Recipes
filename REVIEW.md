@@ -38,3 +38,5 @@ The same pass reads every headnote and `readings.tsv`, spot-checks five recipes 
 ## Proving the gate
 
 `tests/bad-recipes/` holds recipes broken on purpose, sound controls, and `answers.json` listing each defect separately. The reviewer gets the recipes without `answers.json`, and must flag every broken recipe and pass every control before it reviews the pilot, and again after any change to this rubric. A miss changes the rubric or the checks before any real module is reviewed.
+
+The blind copy also gets the Tier 1 findings for every copy under its neutral name, in `check-report.txt`, which `tools/blind_corpus.py` writes with the copies: every real review starts after the checks. The reviewer must give every recipe with an error a fix or a reject, and must clear or uphold each warning with a reason.

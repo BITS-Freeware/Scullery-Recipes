@@ -13,6 +13,7 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "tools"))
 
 import blind_corpus  # noqa: E402
+import check as check_mod  # noqa: E402
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 CORPUS = os.path.join(REPO_ROOT, "tests", "bad-recipes")
@@ -49,8 +50,10 @@ class TestBlindCorpus(unittest.TestCase):
             )
             self.assertEqual(status, 0)
             names = sorted(os.listdir(out))
-            self.assertEqual(len(names), expected_count())
-            for name in names:
+            self.assertIn(blind_corpus.REPORT_NAME, names)
+            recipe_names = [n for n in names if n != blind_corpus.REPORT_NAME]
+            self.assertEqual(len(recipe_names), expected_count())
+            for name in recipe_names:
                 self.assertRegex(name, r"^recipe-\d{2}\.json$")
 
     def test_replaces_ids_and_keeps_mapping_outside(self):
@@ -106,7 +109,8 @@ class TestBlindCorpus(unittest.TestCase):
                 ["--corpus", CORPUS, "--out", out, "--mapping", mapping_path, "--seed", "5"]
             )
             self.assertEqual(status, 0)
-            self.assertEqual(len(os.listdir(out)), expected_count())
+            # the copies plus the check report
+            self.assertEqual(len(os.listdir(out)), expected_count() + 1)
 
     def test_never_copies_answers_or_manifest(self):
         with tempfile.TemporaryDirectory() as out, tempfile.TemporaryDirectory() as mapdir:
@@ -134,6 +138,42 @@ class TestBlindCorpus(unittest.TestCase):
                 json.load(open(os.path.join(mapdir, "a.json"), encoding="utf-8")),
                 json.load(open(os.path.join(mapdir, "b.json"), encoding="utf-8")),
             )
+
+    def test_check_report_lists_each_copies_findings(self):
+        """The report must mirror what tools/check.py finds in each copy,
+        under the neutral name, so the blind review starts after the
+        checks."""
+        with tempfile.TemporaryDirectory() as out, tempfile.TemporaryDirectory() as mapdir:
+            mapping_path = os.path.join(mapdir, "mapping.json")
+            blind_corpus.main(
+                ["--corpus", CORPUS, "--out", out, "--mapping", mapping_path, "--seed", "11"]
+            )
+            report_path = os.path.join(out, blind_corpus.REPORT_NAME)
+            self.assertTrue(os.path.exists(report_path))
+            with open(report_path, encoding="utf-8") as handle:
+                report = handle.read()
+            mapping = json.load(open(mapping_path, encoding="utf-8"))
+            schema, _ = check_mod.load_schemas(REPO_ROOT)
+            sections = {}
+            current = None
+            for line in report.splitlines():
+                if line.startswith("recipe-"):
+                    current = line.split(":")[0]
+                    sections[current] = []
+                elif current is not None and line.startswith("  "):
+                    sections[current].append(line.strip())
+            self.assertEqual(sorted(sections), sorted(f"{n}.json" for n in mapping))
+            for neutral in mapping:
+                recipe = json.load(open(os.path.join(out, f"{neutral}.json"), encoding="utf-8"))
+                expected = [
+                    f"{f.level} {f.code}: {f.message}"
+                    for f in blind_corpus.findings_for(recipe, schema, neutral)
+                ]
+                self.assertEqual(
+                    sections[f"{neutral}.json"],
+                    expected,
+                    f"{neutral}: report section does not match the checks",
+                )
 
 
 if __name__ == "__main__":
