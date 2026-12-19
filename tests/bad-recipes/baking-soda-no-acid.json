@@ -1,7 +1,7 @@
 {
   "id": "baking-soda-no-acid",
   "title": "Quick Soda Bread Muffins",
-  "summary": "Quick muffins leavened with baking soda. The batter rests briefly before baking.",
+  "summary": "Quick muffins leavened with baking soda.",
   "yield": {
     "amount": "4",
     "unit": "servings"
@@ -9,29 +9,41 @@
   "times": {
     "prep": 600,
     "cook": 1200,
-    "total": 1900
+    "total": 1800
   },
   "ingredientSections": [
     {
       "name": "Main",
       "lines": [
         {
-          "text": "2 cups flour",
-          "amount": "2",
-          "unit": "cup",
+          "text": "250 g flour",
+          "amount": "250",
+          "unit": "g",
           "item": "flour"
         },
         {
-          "text": "1 tablespoon baking soda",
+          "text": "1 teaspoon baking soda",
           "amount": "1",
-          "unit": "tbsp",
+          "unit": "tsp",
           "item": "baking soda"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
         },
         {
           "text": "1 cup water",
           "amount": "1",
           "unit": "cup",
           "item": "water"
+        },
+        {
+          "text": "2 tablespoons vegetable oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "vegetable oil"
         }
       ]
     }
@@ -41,11 +53,15 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Heat the oven to 375°F (190°C). Mix the flour and baking soda in a bowl.",
+          "text": "Heat the oven to 375°F (190°C). Mix the flour, baking soda, and salt in a bowl.",
           "timers": []
         },
         {
-          "text": "Stir in the water until just combined. Divide among a greased muffin tin and bake at 375°F until golden, 18 to 20 minutes.",
+          "text": "Stir in the water and the vegetable oil until just combined.",
+          "timers": []
+        },
+        {
+          "text": "Divide among a greased muffin tin and bake at 375°F until golden, 18 to 20 minutes.",
           "timers": [
             1080
           ]
