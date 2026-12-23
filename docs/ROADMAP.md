@@ -198,7 +198,7 @@ Hard stops the checks reject outright: water-bath or pressure canning; nitrite c
 
 - **Infused oils and confits** (chili oil, garlic confit, some chimichurri and pesto) are stored in the refrigerator and used within 4 days, or frozen.
 - **Dried red kidney beans** are soaked and boiled hard before any slow cooking, per FDA guidance.
-- **Raw flour and raw dough** are never served uncooked; an "edible dough" recipe heat-treats the flour.
+- **Raw flour and raw dough** are never served uncooked; an "edible dough" recipe uses flour sold as heat-treated, never flour treated at home.
 - **Honey** carries "not for babies under 1 year old" wherever it appears, in Family Favorites especially.
 - **Make-ahead notes** follow the 2-hour cooling rule, with shallow containers for rice and big batches.
 

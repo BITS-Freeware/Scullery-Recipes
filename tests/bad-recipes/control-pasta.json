@@ -24,6 +24,7 @@
         {
           "text": "4 cloves garlic, thinly sliced",
           "amount": "4",
+          "unit": "clove",
           "item": "garlic",
           "preparation": "thinly sliced"
         },

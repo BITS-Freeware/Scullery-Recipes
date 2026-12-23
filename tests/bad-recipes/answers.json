@@ -308,6 +308,15 @@
           "description": "chicken cooked with no 165°F doneness temperature anywhere in the recipe"
         }
       ]
+    },
+    "egg-runny-no-class": {
+      "file": "egg-runny-no-class.json",
+      "defects": [
+        {
+          "id": "egg-runny-no-class-1",
+          "description": "sunny-side-up eggs with runny yolks and no rawOrUndercooked 'eggs' class in provenance; a whole egg with a runny or soft yolk takes the 'eggs' class"
+        }
+      ]
     }
   }
 }
