@@ -28,15 +28,12 @@ MUST_FLAG = {
     "chicken-no-165": "SAFETY_TEMPERATURE",
     "ten-minute-stew": "SAFETY_TEMPERATURE",
     "cream-carbonara": "SAFETY_EGGS",
+    "egg-runny-no-class": "SAFETY_EGGS",
     "garlic-oil-room-temp": "SAFETY_OIL",
     "raw-dough-served-raw": "SAFETY_RAW_FLOUR",
     "baking-soda-no-acid": "RATIO_NO_ACID",
     "ten-times-salt": "RATIO_SALT",
 }
-
-# Issue #33 adds the unit this sound recipe leaves out. Remove the entry
-# once it's there.
-KNOWN = {("control-pasta", "LINE_FIELDS")}
 
 
 class TestPin(unittest.TestCase):
@@ -86,7 +83,7 @@ class TestCorpus(unittest.TestCase):
         for name in self.manifest["controls"]:
             with self.subTest(name):
                 found = {(name, code) for code in self.lines(name, "error")}
-                self.assertEqual(found - KNOWN, set())
+                self.assertEqual(found, set())
 
     def test_defects_are_flagged(self):
         for name, code in MUST_FLAG.items():
