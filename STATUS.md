@@ -15,8 +15,8 @@ The setup phase builds the checks, tests, schemas, and CI before any module reci
 | .github/workflows/validate.yml running Tier 1 | done | Required check; runs Tier 1 and the unit tests (pull request #8) |
 | STYLE.md | done | Drawn from the roadmap (pull request #9) |
 | REVIEW.md | done | Drawn from the roadmap (pull request #9) |
-| Tier 2 binary (tools-vN release) | waiting | Built by Scullery's CI |
-| Gate 2 (reviewer passes bad-recipe corpus) | waiting | The corpus part passed the fourth blind run on 2026-12-19; the gate still requires the Tier 2 binary |
+| Tier 2 binary (tools-vN release) | done | Release `tools-v1`; `tools/library_check.py` downloads it, pinned by SHA-256, and `validate` runs it |
+| Gate 2 (reviewer passes bad-recipe corpus) | waiting | The corpus part passed the fifth blind run on 2026-12-23, and the Tier 2 binary is in place. Issue #33's follow-ups and their blind run come next, then the pilot |
 
 ## Modules
 
@@ -24,7 +24,7 @@ No modules are in progress. The pilot (Weeknight Basics) starts only after Gate 
 
 | Module | State | Recipes | Notes |
 | --- | --- | --- | --- |
-| Weeknight Basics (pilot) | blocked | 30 | Waiting for Gate 2 |
+| Weeknight Basics (pilot) | blocked | 30 | Waiting for issue #33 |
 | All other modules | planned | — | See the roadmap's prioritized module list |
 
 ## Needs the maintainer
@@ -33,7 +33,7 @@ None yet.
 
 ## Needs Scullery
 
-- The safety table's egg node has to accept the firm-yolk cue for whole eggs: a fried, poached, or boiled egg cooked until the white and yolk are firm needs no 160°F figure, so Tier 2 should not require one for those. STYLE.md's Food safety section now scopes the 160°F figure to mixed egg dishes such as quiche, custard, and casseroles.
+None yet. Tier 2 accepts the firm-yolk cue for whole eggs.
 
 ## Last activity
 
@@ -49,3 +49,4 @@ None yet.
 - 2026-12-18: The first review on pull request #29 is a fix verdict with three blocking items, all fixed on the same branch. STYLE.md's fried-egg line contradicted its own section, which requires 160°F for every egg-dish node; it is replaced with the reviewer's scoped wording — a fried, poached, or boiled egg cooked until the white and yolk are firm needs no 160°F figure, and that figure is for mixed egg dishes such as quiche, custard, and casseroles — with a Needs Scullery row that the safety table's egg node accept the firm-yolk cue, and a Needs the maintainer item to confirm what a runny-yolk egg needs. rinsed-risotto's steps total 27 minutes but cook was 1260 seconds, under the STYLE.md tolerance; cook is now 1620 and total 2220. baking-soda-no-acid carried two further defects: 1 tablespoon of baking soda for 250 g of flour, now 1 teaspoon, and a rest step a soda batter should not have, dropped from the steps and the summary with total back to 1800. The four oven fixtures get their trailing newlines back. The gate is green (0 errors, 0 warnings; 108 unit tests). STYLE.md and tests/bad-recipes/ have changed, so the blind corpus run happens again once this merges. Waiting on re-review.
 - 2026-12-19: Pull request #29 merged with a pass verdict (main a3bf477), and the fourth blind run against the merged corpus passed: the reviewer flagged 29 of 29 broken recipes, cleared 11 of 11 controls, and had no misses. Because STYLE.md and tests/bad-recipes/ changed in #29, the run happened again after the merge, per the reviewer. The corpus part of Gate 2 holds for the current REVIEW.md; Gate 2 still waits on the Tier 2 binary. Issue #24 is closed as the blind corpus run is complete. The reviewer left five non-blocking notes for a later pull request (residual second defects in a few fixtures, ingredient order, preheat cues, filler words, and come-up times); none of them blocks anything. No module recipes until the Tier 2 binary exists and this file or the Scullery project says so.
 - 2026-12-23: The maintainer answered the runny-yolk egg question (issue #31): a whole egg served with a runny yolk takes the `rawOrUndercooked` class and shows the advisory. Pull request #32 on agent/runny-yolk-eggs adds that rule to STYLE.md's Eggs cooked whole line, adds runny-yolk eggs to the Which dishes list, makes the same changes in the roadmap's Food safety paragraph and list, and removes the Needs the maintainer item (that section now reads None yet). The Needs Scullery egg-node item stays for Tier 2. The gate is green (0 errors, 0 warnings; 108 unit tests). STYLE.md changes, so the blind corpus run happens again after the merge, per issue #31. Waiting on review.
+- 2026-12-23: Tier 2 runs in `validate`. Release `tools-v1` holds the program, `tools/library_check.py` pins and runs it, and `tests/test_library_check.py` checks it against the corpus: it flags seven defects that Tier 1 can't see, and it clears every control but control-pasta, whose garlic line leaves out its unit (issue #33). Run `python tools/library_check.py check modules/<slug> --readings readings.tsv` before opening a module's pull request.
