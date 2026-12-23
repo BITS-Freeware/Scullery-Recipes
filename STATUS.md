@@ -10,21 +10,21 @@ The setup phase builds the checks, tests, schemas, and CI before any module reci
 | --- | --- | --- |
 | STATUS.md | done | This file (pull request #4) |
 | tools/check.py with Tier 1 and coherence checks | done | Python script with unit tests (pull request #6) |
-| tests/bad-recipes/ with answers.json | done | 21 broken recipes, 11 controls, 8 reviewer-judgment fixtures, answers.json (pull request #7) |
+| tests/bad-recipes/ with answers.json | done | 21 broken recipes, 11 controls, 9 reviewer-judgment fixtures, answers.json (pull request #7) |
 | Strict recipe-source and module-source schemas | done | In schemas/, validated with jsonschema 4.26.0 (pull request #5) |
 | .github/workflows/validate.yml running Tier 1 | done | Required check; runs Tier 1 and the unit tests (pull request #8) |
 | STYLE.md | done | Drawn from the roadmap (pull request #9) |
 | REVIEW.md | done | Drawn from the roadmap (pull request #9) |
 | Tier 2 binary (tools-vN release) | done | Release `tools-v1`; `tools/library_check.py` downloads it, pinned by SHA-256, and `validate` runs it |
-| Gate 2 (reviewer passes bad-recipe corpus) | waiting | The corpus part passed the fifth blind run on 2026-12-23, and the Tier 2 binary is in place. Issue #33's follow-ups and their blind run come next, then the pilot |
+| Gate 2 (reviewer passes bad-recipe corpus) | done | The corpus part passed the sixth blind run on 2026-12-23 (main d52d6fc), and the Tier 2 binary is in place. Issue #33's follow-ups are merged |
 
 ## Modules
 
-No modules are in progress. The pilot (Weeknight Basics) starts only after Gate 2.
+No modules are in progress. Gate 2 is met, so the pilot (Weeknight Basics) is cleared to start; the maintainer approves the pilot before it merges.
 
 | Module | State | Recipes | Notes |
 | --- | --- | --- | --- |
-| Weeknight Basics (pilot) | blocked | 30 | Waiting for issue #33 |
+| Weeknight Basics (pilot) | ready | 30 | Cleared to start; the maintainer approves the pilot before it merges |
 | All other modules | planned | — | See the roadmap's prioritized module list |
 
 ## Needs the maintainer
@@ -50,3 +50,4 @@ None yet. Tier 2 accepts the firm-yolk cue for whole eggs.
 - 2026-12-19: Pull request #29 merged with a pass verdict (main a3bf477), and the fourth blind run against the merged corpus passed: the reviewer flagged 29 of 29 broken recipes, cleared 11 of 11 controls, and had no misses. Because STYLE.md and tests/bad-recipes/ changed in #29, the run happened again after the merge, per the reviewer. The corpus part of Gate 2 holds for the current REVIEW.md; Gate 2 still waits on the Tier 2 binary. Issue #24 is closed as the blind corpus run is complete. The reviewer left five non-blocking notes for a later pull request (residual second defects in a few fixtures, ingredient order, preheat cues, filler words, and come-up times); none of them blocks anything. No module recipes until the Tier 2 binary exists and this file or the Scullery project says so.
 - 2026-12-23: The maintainer answered the runny-yolk egg question (issue #31): a whole egg served with a runny yolk takes the `rawOrUndercooked` class and shows the advisory. Pull request #32 on agent/runny-yolk-eggs adds that rule to STYLE.md's Eggs cooked whole line, adds runny-yolk eggs to the Which dishes list, makes the same changes in the roadmap's Food safety paragraph and list, and removes the Needs the maintainer item (that section now reads None yet). The Needs Scullery egg-node item stays for Tier 2. The gate is green (0 errors, 0 warnings; 108 unit tests). STYLE.md changes, so the blind corpus run happens again after the merge, per issue #31. Waiting on review.
 - 2026-12-23: Tier 2 runs in `validate`. Release `tools-v1` holds the program, `tools/library_check.py` pins and runs it, and `tests/test_library_check.py` checks it against the corpus: it flags seven defects that Tier 1 can't see, and it clears every control but control-pasta, whose garlic line leaves out its unit (issue #33). Run `python tools/library_check.py check modules/<slug> --readings readings.tsv` before opening a module's pull request.
+- 2026-12-23: Pull request #34 (the corpus follow-ups) merged (main d52d6fc), and the sixth blind run against the merged corpus passed: the reviewer flagged 30 of 30 broken recipes (21 check-level and 9 reviewer-judgment, including the new runny-yolk fixture), cleared 11 of 11 controls, and had no misses. All three follow-ups are in, and the Tier 2 program is in place, so Gate 2 is met and the pilot (Weeknight Basics) is cleared to start; the maintainer approves the pilot before it merges. This pull request does the cleanup issue #33 asks for: tests/test_library_check.py drops the control-pasta KNOWN entry (control-pasta's garlic line now carries its unit) and adds egg-runny-no-class to MUST_FLAG, and this file records the run, raises the corpus row to 9 reviewer-judgment fixtures, and unblocks the pilot row.
