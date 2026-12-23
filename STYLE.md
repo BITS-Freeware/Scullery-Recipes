@@ -66,10 +66,10 @@ Preparation words come from the parser's own list.
 
 Scullery keeps a safety table keyed by ingredient-tree nodes: poultry 165°F, ground meat 160°F, whole cuts of beef, pork, and lamb 145°F with a 3-minute rest, fish 145°F, egg dishes 160°F. Tier 2 requires the matching number in a step for every recipe with one of those nodes. The one way around it is the `rawOrUndercooked` class, which the reviewer confirms for each recipe.
 
-- **Which dishes.** Tartare, carpaccio, ceviche, gravlax, crudo and poke, carbonara, Caesar dressing, mayonnaise, tiramisù, mousse, and duck breast or burgers served below the USDA minimum. Without the class, such a dish is left out.
+- **Which dishes.** Tartare, carpaccio, ceviche, gravlax, crudo and poke, carbonara, Caesar dressing, mayonnaise, tiramisù, mousse, runny-yolk eggs, and duck breast or burgers served below the USDA minimum. Without the class, such a dish is left out.
 - **The advisory**, shown above the steps in the app and on the site: "This dish uses raw or undercooked eggs, meat, or fish. Eating raw or undercooked eggs, meat, poultry, or seafood may increase your risk of foodborne illness, especially for young children, older adults, pregnant people, and anyone with a weakened immune system." The first sentence is adapted to the dish. Egg dishes add "Pasteurized eggs lower the risk."
 - **Raw or cured fish** also says to "use fish sold for eating raw (previously frozen to kill parasites)," because acid (ceviche) and salt curing (gravlax) don't make raw fish safe.
-- **Eggs cooked whole.** A fried, poached, or boiled egg cooked until the white and yolk are firm needs no 160°F figure; that cue is the USDA's own. The 160°F figure is for mixed egg dishes such as quiche, custard, and casseroles.
+- **Eggs cooked whole.** A fried, poached, or boiled egg cooked until the white and yolk are firm needs no 160°F figure; that cue is the USDA's own. A whole egg served with a runny or soft yolk (sunny-side up, over easy, soft-boiled, or soft-poached) takes the `rawOrUndercooked` class, and its advisory adds "Pasteurized eggs lower the risk." The 160°F figure is for mixed egg dishes such as quiche, custard, and casseroles.
 
 Hard stops the checks reject outright: water-bath or pressure canning; nitrite curing; raw milk; foraged wild mushrooms; garlic, herbs, or chiles kept in oil at room temperature; stuffing cooked inside whole poultry below 165°F; bitter cassava without the soaking and cooking it needs.
 
