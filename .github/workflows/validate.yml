@@ -31,7 +31,14 @@ jobs:
       - name: Run the unit tests
         run: python -m unittest discover -s tests -v
 
-      # Tier 2 (the pinned scullery-library-check binary from the tools-vN
-      # release) is added here when the binary exists. Until then, only
-      # Tier 1 runs, and the roadmap's brief says so: never a check skipped
-      # because a tool is missing; stop and report instead.
+      # Tier 2: the pinned program from the tools-vN release, which checks
+      # recipes the way the app reads them. The unit tests above already ran
+      # it on the corpus. A path with no recipes is an error to the program,
+      # so until the first module exists there is nothing to give it.
+      - name: Run the Tier 2 checks
+        run: |
+          if [ -d modules ]; then
+            python tools/library_check.py check modules
+          else
+            echo "No modules yet, so Tier 2 has nothing to check."
+          fi
