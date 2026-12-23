@@ -29,7 +29,7 @@ No modules are in progress. The pilot (Weeknight Basics) starts only after Gate 
 
 ## Needs the maintainer
 
-- Confirm what a runny-yolk egg needs under the Food safety rules. Under the current wording in STYLE.md, an egg not cooked until firm (a runny yolk) would take the rawOrUndercooked class; see the egg-node item under Needs Scullery.
+None yet.
 
 ## Needs Scullery
 
