@@ -1,0 +1,13 @@
+{
+  "id": "cc.scullery.library.weeknight-basics",
+  "version": "0.1.0",
+  "title": "Weeknight Basics",
+  "description": "Thirty 30-minute dinners built from ordinary pantry staples. All thirty recipes are AI-drafted for the library, and none has been kitchen-tested.",
+  "languages": ["en"],
+  "authors": ["Scullery Recipe Library"],
+  "publisher": "Scullery Recipe Library",
+  "license": "CC0-1.0",
+  "attribution": "Attribution is welcome but not required.",
+  "homepage": "https://scullery.cc/library/weeknight-basics",
+  "minTaxonomyVersion": 1
+}

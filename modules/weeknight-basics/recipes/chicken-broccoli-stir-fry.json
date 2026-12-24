@@ -1,0 +1,39 @@
+{
+  "id": "chicken-broccoli-stir-fry",
+  "title": "Chicken and Broccoli Stir-Fry",
+  "summary": "Chicken breast tossed in cornstarch sears fast over high heat, and a ginger-soy sauce thickens in the same pan.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 900, "cook": 600, "total": 1500 },
+  "ingredientSections": [
+    {
+      "name": "Stir-fry",
+      "lines": [
+        { "text": "1.5 pounds chicken breast", "amount": "1.5", "unit": "lbm", "item": "chicken breast" },
+        { "text": "1 pound broccoli", "amount": "1", "unit": "lbm", "item": "broccoli" },
+        { "text": "2 tablespoons fresh ginger, minced", "amount": "2", "unit": "tbsp", "item": "fresh ginger", "preparation": "minced" },
+        { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "3 tablespoons soy sauce", "amount": "3", "unit": "tbsp", "item": "soy sauce" },
+        { "text": "4 scallions, sliced", "amount": "4", "item": "scallions", "preparation": "sliced" },
+        { "text": "2 tablespoons vegetable oil", "amount": "2", "unit": "tbsp", "item": "vegetable oil" },
+        { "text": "1 tablespoon cornstarch", "amount": "1", "unit": "tbsp", "item": "cornstarch" },
+        { "text": "1 teaspoon sugar", "amount": "1", "unit": "tsp", "item": "sugar" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        { "text": "Slice the chicken breast into thin strips. Toss it with the cornstarch in a bowl. Heat 1 tablespoon of the vegetable oil in a large skillet over high heat.", "timers": [] },
+        { "text": "Add the chicken and cook over high heat until deep golden and 165°F in the center, 3 to 4 minutes, then transfer to a plate.", "timers": [180] },
+        { "text": "Add the remaining vegetable oil to the pan. Stir in the garlic cloves and ginger and cook over high heat until fragrant, 1 minute.", "timers": [60] },
+        { "text": "Cut the broccoli into florets. Add it to the pan with 1/4 cup of water and cover. Steam over high heat until tender-crisp, 3 to 4 minutes.", "timers": [180] },
+        { "text": "Return the chicken and cook over high heat with the soy sauce and sugar until the sauce thickens, 2 to 3 minutes. Scatter the scallions over the top and serve.", "timers": [120] }
+      ]
+    }
+  ],
+  "cuisine": "Chinese",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": { "written": "2026-12-24", "writer": "Scullery Recipe Library", "kitchenTested": false }
+}
