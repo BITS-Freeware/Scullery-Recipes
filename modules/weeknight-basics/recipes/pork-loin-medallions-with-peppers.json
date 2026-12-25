@@ -1,9 +1,9 @@
 {
   "id": "pork-loin-medallions-with-peppers",
   "title": "Pork Loin Medallions with Peppers",
-  "summary": "Pork loin medallions seared with bell peppers and onion until they read 145°F.",
+  "summary": "Lean pork loin dries out if it cooks while the vegetables soften, so the medallions sear first, wait on a plate, and come back at the end.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 660, "total": 1260 },
+  "times": { "prep": 600, "cook": 600, "total": 1380 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -32,12 +32,16 @@
           "timers": []
         },
         {
-          "text": "Add the pork loin medallions and cook over medium-high heat until browned on both sides, 3 to 4 minutes per side.",
+          "text": "Add the pork loin medallions and cook over medium-high heat until browned on both sides, 3 to 4 minutes per side, then transfer them to a plate.",
           "timers": [180]
         },
         {
-          "text": "Add the bell peppers, onion, and garlic and cook over medium heat, covered, until the medallions read 145°F and the peppers soften, 5 to 7 minutes.",
+          "text": "Add the bell peppers, onion, and garlic to the skillet. Cook over medium heat, covered, until the onion softens and the peppers are tender, 5 to 7 minutes.",
           "timers": [300]
+        },
+        {
+          "text": "Return the medallions to the skillet and cook over medium heat until they read 145°F, 1 to 2 minutes.",
+          "timers": [60]
         },
         {
           "text": "Let the pork loin rest for 3 minutes before serving.",

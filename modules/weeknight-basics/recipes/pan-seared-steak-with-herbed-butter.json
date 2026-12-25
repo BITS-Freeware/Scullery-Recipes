@@ -1,14 +1,14 @@
 {
   "id": "pan-seared-steak-with-herbed-butter",
   "title": "Pan-Seared Steak with Herbed Butter",
-  "summary": "Beef steaks seared and basted with herbed butter until they read 145°F.",
+  "summary": "High heat browns the outside of the steak fast so the center stays tender, and spooning herbed butter over it seasons the crust without extra cooking.",
   "yield": { "amount": "2", "unit": "servings" },
-  "times": { "prep": 300, "cook": 600, "total": 900 },
+  "times": { "prep": 300, "cook": 300, "total": 900 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "2 beef steaks, 1 inch thick", "amount": "2", "item": "steak" },
+        { "text": "2 ribeye steaks, 1 inch thick", "amount": "2", "item": "steak" },
         { "text": "2 tablespoons butter", "amount": "2", "unit": "tbsp", "item": "butter" },
         { "text": "1 tablespoon rosemary, chopped", "amount": "1", "unit": "tbsp", "item": "rosemary", "preparation": "chopped" },
         { "text": "2 garlic cloves, minced", "amount": "2", "item": "garlic cloves", "preparation": "minced" },

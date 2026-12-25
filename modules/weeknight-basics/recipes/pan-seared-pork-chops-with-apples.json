@@ -1,9 +1,9 @@
 {
   "id": "pan-seared-pork-chops-with-apples",
   "title": "Pan-Seared Pork Chops with Apples",
-  "summary": "Pork chops seared with apples and onion until they read 145°F.",
+  "summary": "Pork chops brown fast in a hot skillet, and taking them out while the apples and onion soften keeps the lean meat from overcooking.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 720, "total": 1320 },
+  "times": { "prep": 600, "cook": 660, "total": 1440 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -32,16 +32,16 @@
           "timers": []
         },
         {
-          "text": "Add the pork chops and cook over medium-high heat until browned on both sides, 3 to 4 minutes per side.",
+          "text": "Add the pork chops and cook over medium-high heat until browned on both sides, 3 to 4 minutes per side, then transfer them to a plate.",
           "timers": [180]
         },
         {
-          "text": "Add the onion, apples, garlic cloves, and thyme around the pork chops.",
-          "timers": []
+          "text": "Add the onion, apples, garlic cloves, and thyme to the skillet. Cook over medium heat, covered, until the onion softens and the apples are tender, 6 to 8 minutes.",
+          "timers": [360]
         },
         {
-          "text": "Cook over medium heat, covered, until the pork chops read 145°F and the apples soften, 6 to 8 minutes.",
-          "timers": [360]
+          "text": "Return the chops to the skillet and cook over medium heat until they read 145°F, 1 to 2 minutes.",
+          "timers": [60]
         },
         {
           "text": "Let the pork chops rest for 3 minutes before serving.",
