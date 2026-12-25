@@ -1,0 +1,63 @@
+{
+  "id": "baked-fish-tacos",
+  "title": "Baked Fish Tacos",
+  "summary": "White fish fillets baked with cumin, served in warm corn tortillas with cabbage slaw.",
+  "yield": { "amount": "3", "unit": "servings" },
+  "times": { "prep": 600, "cook": 660, "total": 1260 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound white fish fillets", "amount": "1", "unit": "lbm", "item": "white fish fillets" },
+        { "text": "6 corn tortillas", "amount": "6", "item": "corn tortillas" },
+        { "text": "4 cups cabbage, shredded", "amount": "4", "unit": "cup", "item": "cabbage", "preparation": "shredded" },
+        { "text": "1 lime, juiced", "amount": "1", "item": "lime", "preparation": "juiced" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon cumin", "amount": "1", "unit": "tsp", "item": "cumin" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 425°F (218°C). Season the fish fillets with the cumin, salt, and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Place the fish fillets on a rimmed baking sheet and drizzle with the olive oil.",
+          "timers": []
+        },
+        {
+          "text": "Bake until the fish reads 145°F and flakes with a fork, 10 to 12 minutes.",
+          "timers": [600]
+        },
+        {
+          "text": "Meanwhile, toss the cabbage with the lime juice and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Warm the corn tortillas in a dry skillet over medium heat, 1 minute per side.",
+          "timers": [60]
+        },
+        {
+          "text": "Serve the fish in the tortillas with the cabbage slaw.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/baked-fish-tacos",
+  "attribution": "Scullery Recipe Library"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "pork-loin-medallions-with-peppers",
+  "title": "Pork Loin Medallions with Peppers",
+  "summary": "Pork loin medallions seared with bell peppers and onion until they read 145°F.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 660, "total": 1260 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound pork loin, cut into medallions", "amount": "1", "unit": "lbm", "item": "pork loin", "preparation": "cut into medallions" },
+        { "text": "2 bell peppers, sliced", "amount": "2", "item": "bell peppers", "preparation": "sliced" },
+        { "text": "1 onion, sliced", "amount": "1", "item": "onion", "preparation": "sliced" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "1 teaspoon paprika", "amount": "1", "unit": "tsp", "item": "paprika" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Pat the pork loin medallions dry and season them with the salt, black pepper, and paprika.",
+          "timers": []
+        },
+        {
+          "text": "Heat the olive oil in a large skillet over medium-high heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the pork loin medallions and cook over medium-high heat until browned on both sides, 3 to 4 minutes per side.",
+          "timers": [180]
+        },
+        {
+          "text": "Add the bell peppers, onion, and garlic and cook over medium heat, covered, until the medallions read 145°F and the peppers soften, 5 to 7 minutes.",
+          "timers": [300]
+        },
+        {
+          "text": "Let the pork loin rest for 3 minutes before serving.",
+          "timers": [180]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/pork-loin-medallions-with-peppers",
+  "attribution": "Scullery Recipe Library"
+}

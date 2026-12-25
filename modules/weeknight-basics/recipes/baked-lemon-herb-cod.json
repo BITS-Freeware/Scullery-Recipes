@@ -1,0 +1,53 @@
+{
+  "id": "baked-lemon-herb-cod",
+  "title": "Baked Lemon-Herb Cod",
+  "summary": "Cod fillets baked with lemon, thyme, and olive oil until they read 145°F.",
+  "yield": { "amount": "2", "unit": "servings" },
+  "times": { "prep": 300, "cook": 720, "total": 1020 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound cod fillets", "amount": "1", "unit": "lbm", "item": "cod fillets" },
+        { "text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon", "preparation": "cut into wedges" },
+        { "text": "1 teaspoon thyme", "amount": "1", "unit": "tsp", "item": "thyme" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 400°F (204°C). Pat the cod fillets dry and place them in a baking dish.",
+          "timers": []
+        },
+        {
+          "text": "Season the cod with the salt, black pepper, and thyme, and scatter the lemon wedges over them.",
+          "timers": []
+        },
+        {
+          "text": "Drizzle the olive oil over the cod and bake until it reads 145°F and flakes with a fork, 12 to 15 minutes.",
+          "timers": [720]
+        },
+        {
+          "text": "Serve the cod with the pan juices and lemon wedges.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mediterranean",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/baked-lemon-herb-cod",
+  "attribution": "Scullery Recipe Library"
+}
