@@ -1,0 +1,60 @@
+{
+  "id": "chickpea-coconut-curry",
+  "title": "Chickpea Coconut Curry",
+  "summary": "Chickpeas simmered in coconut milk with curry powder, spinach, and olive oil.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 540, "total": 840 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "3 cups chickpeas, drained and rinsed", "amount": "3", "unit": "cup", "item": "chickpeas" },
+        { "text": "1 1/2 cups coconut milk", "amount": "1.5", "unit": "cup", "item": "coconut milk" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "1 tablespoon curry powder", "amount": "1", "unit": "tbsp", "item": "curry powder" },
+        { "text": "2 cups spinach", "amount": "2", "unit": "cup", "item": "spinach" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the olive oil in a large saucepan over medium heat. Add the onion and garlic and cook until the onion softens, 4 to 5 minutes.",
+          "timers": [240]
+        },
+        {
+          "text": "Stir in the curry powder and cook over medium heat, stirring, until fragrant, 1 minute.",
+          "timers": [60]
+        },
+        {
+          "text": "Pour in the coconut milk and the chickpeas and bring to a simmer over medium-low heat, 3 to 4 minutes.",
+          "timers": [180]
+        },
+        {
+          "text": "Stir in the spinach and cook over low heat, stirring, until the spinach wilts, 1 to 2 minutes.",
+          "timers": [60]
+        },
+        {
+          "text": "Season with the salt and black pepper and serve.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Indian",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/chickpea-coconut-curry",
+  "attribution": "Scullery Recipe Library"
+}

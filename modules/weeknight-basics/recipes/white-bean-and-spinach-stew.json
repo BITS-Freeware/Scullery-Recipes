@@ -1,0 +1,55 @@
+{
+  "id": "white-bean-and-spinach-stew",
+  "title": "White Bean and Spinach Stew",
+  "summary": "White beans simmered with spinach, garlic, thyme, and chicken stock.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 600, "total": 900 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "3 cups white beans, drained and rinsed", "amount": "3", "unit": "cup", "item": "white beans" },
+        { "text": "2 cups spinach", "amount": "2", "unit": "cup", "item": "spinach" },
+        { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "1 teaspoon thyme", "amount": "1", "unit": "tsp", "item": "thyme" },
+        { "text": "2 cups chicken stock", "amount": "2", "unit": "cup", "item": "chicken stock" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the olive oil in a large saucepan over medium heat. Add the garlic and thyme and cook until fragrant, 1 minute.",
+          "timers": [60]
+        },
+        {
+          "text": "Add the white beans and spinach, pour in the chicken stock, and bring to a simmer over medium heat, 5 to 6 minutes.",
+          "timers": [300]
+        },
+        {
+          "text": "Simmer over low heat, stirring occasionally, until the beans are tender, 4 to 5 minutes.",
+          "timers": [240]
+        },
+        {
+          "text": "Season with the salt and black pepper and serve.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mediterranean",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/white-bean-and-spinach-stew",
+  "attribution": "Scullery Recipe Library"
+}
