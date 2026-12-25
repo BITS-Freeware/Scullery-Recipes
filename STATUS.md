@@ -24,12 +24,12 @@ The pilot (Weeknight Basics) is in progress. Drafting has started on the agent/w
 
 | Module | State | Recipes | Notes |
 | --- | --- | --- | --- |
-| Weeknight Basics (pilot) | drafting | 30 | Batch 2 of 6 drafted: 10 of 30 recipes on agent/weeknight-basics; the maintainer approves the pilot before it merges |
+| Weeknight Basics (pilot) | drafting | 30 | Batch 3 of 6 drafted: 15 of 30 recipes on agent/weeknight-basics; the maintainer approves the pilot before it merges |
 | All other modules | planned | — | See the roadmap's prioritized module list |
 
 ## Needs the maintainer
 
-None yet.
+- 2026-12-24: The roadmap describes Weeknight Basics as "30-minute dinners from a normal pantry," but honest totals run 15 to 56 minutes (the stuffed bell peppers bake 35 to 40 minutes with raw rice, and three-bean chili simmers). Recommendation: relax the roadmap's wording to quick weeknight dinners and keep honest times, rather than compressing recipes to fit the label. The branch keeps honest times until this is answered.
 
 ## Needs Scullery
 
@@ -55,3 +55,4 @@ None yet. Tier 2 accepts the firm-yolk cue for whole eggs.
 - 2026-12-24: The pilot (Weeknight Basics) starts drafting. A tracking issue lists the 30 planned recipes, and the agent/weeknight-basics branch is cut from the current main (cd72299). Pull request #38 merged and issue #37 is closed. The setup follow-up issue (#10) and the blind-run issue (#33) are verified addressed in main and stay open for a later pass. Next: the module manifest and the first recipes, committed in batches of five.
 - 2026-12-24: The first batch of the pilot is drafted on agent/weeknight-basics: the module manifest and the first five recipes (sheet-pan chicken thighs and carrots, chicken and broccoli stir-fry, chicken fajitas, baked crispy chicken tenders, and chicken and rice skillet). Tier 1 is green (0 errors, 0 warnings), and a negative probe on a scratch copy confirms the checker reads the new files. The five recipes stay under 57% pairwise ingredient overlap, and every chicken dish names 165°F. Branch pushes do not trigger CI, and Tier 2 needs Linux on x86-64, so Tier 2 runs in validate when the module PR opens. Next: batch 2, the turkey, soup, taco, chili, and spaghetti recipes.
 - 2026-12-24: Batch 2 of the pilot is drafted on agent/weeknight-basics: turkey and sweet potato hash, chicken tortilla soup, weeknight beef tacos, three-bean chili, and spaghetti with meat sauce. Ten of thirty recipes are now on the branch. Tier 1 is green (0 errors, 0 warnings; 112 unit tests), the serial-comma script passes, and the widest pairwise ingredient overlap is 67% (spaghetti with meat sauce and three-bean chili), under the 80% limit. The ground turkey names 165°F (poultry) and the ground beef names 160°F. Next: batch 3, the meatball, stuffed pepper, sausage, pork chop, and steak recipes.
+- 2026-12-24: Batch 3 of the pilot is drafted on agent/weeknight-basics: beef meatballs with marinara, stuffed bell peppers, sausage and peppers with potatoes, pan-seared pork chops with apples, and pan-seared steak with herbed butter. Fifteen of thirty recipes are now on the branch. Tier 1 is green (0 errors, 0 warnings; 112 unit tests), the serial-comma script passes, and the widest pairwise ingredient overlap stays 67% (batch 2), under the 80% limit. The ground beef and pork sausage name 160°F, and the pork chops and steaks name 145°F. Next: batch 4, the pork loin, cod, salmon, fish taco, and salmon burger recipes.
