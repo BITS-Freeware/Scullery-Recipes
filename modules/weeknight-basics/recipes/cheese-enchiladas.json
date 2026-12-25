@@ -13,7 +13,7 @@
         { "text": "300 grams crushed tomatoes", "amount": "300", "unit": "g", "item": "crushed tomatoes" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon chili powder", "amount": "1", "unit": "tsp", "item": "chili powder" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" }
       ]

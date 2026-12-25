@@ -11,7 +11,7 @@
         { "text": "3 cups white beans, drained and rinsed", "amount": "3", "unit": "cup", "item": "white beans" },
         { "text": "2 cups spinach", "amount": "2", "unit": "cup", "item": "spinach" },
         { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon thyme", "amount": "1", "unit": "tsp", "item": "thyme" },
         { "text": "2 cups chicken stock", "amount": "2", "unit": "cup", "item": "chicken stock" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },

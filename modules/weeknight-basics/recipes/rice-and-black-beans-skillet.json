@@ -12,7 +12,7 @@
         { "text": "1½ cups water", "amount": "1.5", "unit": "cup", "item": "water" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon cumin", "amount": "1", "unit": "tsp", "item": "cumin" },
         { "text": "2 cups black beans, drained and rinsed", "amount": "2", "unit": "cup", "item": "black beans" },
         { "text": "3/4 cup cheese, shredded", "amount": "0.75", "unit": "cup", "item": "cheese", "preparation": "shredded" },

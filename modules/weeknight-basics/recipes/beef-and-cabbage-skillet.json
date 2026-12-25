@@ -13,7 +13,7 @@
         { "text": "2 carrots, sliced", "amount": "2", "item": "carrot", "preparation": "sliced" },
         { "text": "2 tablespoons vegetable oil", "amount": "2", "unit": "tbsp", "item": "vegetable oil" },
         { "text": "1 tablespoon fresh ginger, minced", "amount": "1", "unit": "tbsp", "item": "fresh ginger", "preparation": "minced" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "3 tablespoons soy sauce", "amount": "3", "unit": "tbsp", "item": "soy sauce" }
       ]
     }

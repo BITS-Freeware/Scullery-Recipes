@@ -9,10 +9,10 @@
       "name": "Ingredients",
       "lines": [
         { "text": "1 pound shrimp, peeled and deveined", "amount": "1", "unit": "lbm", "item": "shrimp", "preparation": "peeled and deveined" },
-        { "text": "1 cup stone-ground grits", "amount": "1", "unit": "cup", "item": "stone-ground grits" },
+        { "text": "1 cup grits, stone-ground", "amount": "1", "unit": "cup", "item": "grits", "preparation": "stone-ground" },
         { "text": "2 cups milk", "amount": "2", "unit": "cup", "item": "milk" },
         { "text": "2 tablespoons butter", "amount": "2", "unit": "tbsp", "item": "butter" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
         { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
       ]

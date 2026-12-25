@@ -12,7 +12,7 @@
         { "text": "2 eggs", "amount": "2", "item": "eggs" },
         { "text": "1 carrot, diced", "amount": "1", "item": "carrot", "preparation": "diced" },
         { "text": "1 bell pepper, diced", "amount": "1", "item": "bell pepper", "preparation": "diced" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "2 tablespoons soy sauce", "amount": "2", "unit": "tbsp", "item": "soy sauce" },
         { "text": "2 tablespoons vegetable oil", "amount": "2", "unit": "tbsp", "item": "vegetable oil" }
       ]
@@ -31,7 +31,7 @@
           "timers": [120]
         },
         {
-          "text": "Push the vegetables to one side of the skillet, add the eggs to the clear side, and cook over high heat until scrambled, 1 minute.",
+          "text": "Push the vegetables to one side, add the eggs to the clear side, and cook over high heat until scrambled and the whites and yolks are firm, 1 minute.",
           "timers": [60]
         },
         {

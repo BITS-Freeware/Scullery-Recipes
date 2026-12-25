@@ -10,7 +10,7 @@
       "lines": [
         { "text": "1 pound spaghetti", "amount": "1", "unit": "lbm", "item": "spaghetti" },
         { "text": "1/4 cup olive oil", "amount": "0.25", "unit": "cup", "item": "olive oil" },
-        { "text": "4 cloves garlic, minced", "amount": "4", "item": "garlic", "preparation": "minced" },
+        { "text": "4 cloves garlic, minced", "amount": "4", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1/2 cup Parmesan cheese, grated", "amount": "0.5", "unit": "cup", "item": "Parmesan cheese", "preparation": "grated" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" }
       ]

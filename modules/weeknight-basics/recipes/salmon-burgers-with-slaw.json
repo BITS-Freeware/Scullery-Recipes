@@ -1,7 +1,7 @@
 {
   "id": "salmon-burgers-with-slaw",
   "title": "Salmon Burgers with Slaw",
-  "summary": "Salmon patties pan-fried until they read 145°F, served with a cabbage slaw.",
+  "summary": "Salmon patties pan-fried until they read 160°F, served with a cabbage slaw.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 900, "cook": 240, "total": 1140 },
   "ingredientSections": [
@@ -12,7 +12,7 @@
         { "text": "1/2 cup breadcrumbs", "amount": "0.5", "unit": "cup", "item": "breadcrumbs" },
         { "text": "1 egg", "amount": "1", "item": "egg" },
         { "text": "1/2 onion, minced", "amount": "0.5", "item": "onion", "preparation": "minced" },
-        { "text": "1 clove garlic, minced", "amount": "1", "item": "garlic", "preparation": "minced" },
+        { "text": "1 clove garlic, minced", "amount": "1", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 tablespoon vegetable oil", "amount": "1", "unit": "tbsp", "item": "vegetable oil" },
         { "text": "4 cups cabbage, shredded", "amount": "4", "unit": "cup", "item": "cabbage", "preparation": "shredded" },
         { "text": "2 tablespoons mayonnaise", "amount": "2", "unit": "tbsp", "item": "mayonnaise" },
@@ -39,7 +39,7 @@
           "timers": []
         },
         {
-          "text": "Cook the patties over medium-high heat, turning, until they read 145°F in the center, 4 to 5 minutes per side.",
+          "text": "Cook the patties over medium-high heat, turning, until they read 160°F in the center, 4 to 5 minutes per side.",
           "timers": [240]
         },
         {

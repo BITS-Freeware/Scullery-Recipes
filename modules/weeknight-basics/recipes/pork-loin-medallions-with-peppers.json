@@ -8,11 +8,11 @@
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "1 pound pork loin, cut into medallions", "amount": "1", "unit": "lbm", "item": "pork loin", "preparation": "cut into medallions" },
+        { "text": "1 pound pork loin", "amount": "1", "unit": "lbm", "item": "pork loin" },
         { "text": "2 bell peppers, sliced", "amount": "2", "item": "bell peppers", "preparation": "sliced" },
         { "text": "1 onion, sliced", "amount": "1", "item": "onion", "preparation": "sliced" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon paprika", "amount": "1", "unit": "tsp", "item": "paprika" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
         { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
@@ -24,7 +24,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Pat the pork loin medallions dry and season them with the salt, black pepper, and paprika.",
+          "text": "Cut the pork loin crosswise into 1-inch medallions, pat them dry, and season them with the salt, black pepper, and paprika.",
           "timers": []
         },
         {

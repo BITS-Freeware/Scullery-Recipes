@@ -12,7 +12,7 @@
         { "text": "1 1/2 cups coconut milk", "amount": "1.5", "unit": "cup", "item": "coconut milk" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
-        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 tablespoon curry powder", "amount": "1", "unit": "tbsp", "item": "curry powder" },
         { "text": "2 cups spinach", "amount": "2", "unit": "cup", "item": "spinach" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
