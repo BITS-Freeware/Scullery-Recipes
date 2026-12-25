@@ -1,0 +1,55 @@
+{
+  "id": "turkey-and-sweet-potato-hash",
+  "title": "Turkey and Sweet Potato Hash",
+  "summary": "Cubes of sweet potato and ground turkey browned together in one skillet with bell pepper and smoked paprika.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1080, "total": 1680 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound ground turkey", "amount": "1", "unit": "lbm", "item": "ground turkey" },
+        { "text": "2 pounds sweet potatoes", "amount": "2", "unit": "lbm", "item": "sweet potatoes" },
+        { "text": "1 bell pepper, diced", "amount": "1", "item": "bell pepper", "preparation": "diced" },
+        { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon smoked paprika", "amount": "1", "unit": "tsp", "item": "smoked paprika" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Cut the sweet potatoes into 1/2-inch cubes. Heat the olive oil in a large skillet over medium-high heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the sweet potatoes and cook over medium-high heat until the cubes are tender when pierced with a fork, 8 to 10 minutes, then transfer them to a plate.",
+          "timers": [480]
+        },
+        {
+          "text": "Add the ground turkey, bell pepper, and garlic cloves to the same pan. Cook over medium-high heat, breaking the turkey apart, until it is browned and reads 165°F, 6 to 8 minutes.",
+          "timers": [360]
+        },
+        {
+          "text": "Return the sweet potatoes to the pan with the smoked paprika, salt, and black pepper. Cook over medium heat until the edges are crisp, 3 to 4 minutes, and serve.",
+          "timers": [180]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/turkey-and-sweet-potato-hash",
+  "attribution": "Scullery Recipe Library"
+}

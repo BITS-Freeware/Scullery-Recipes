@@ -1,0 +1,67 @@
+{
+  "id": "three-bean-chili",
+  "title": "Three-Bean Chili",
+  "summary": "Ground beef simmered with three beans, tomatoes, and chili spices until thick and tender.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1620, "total": 2220 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "400 grams diced tomatoes", "amount": "400", "unit": "g", "item": "diced tomatoes" },
+        { "text": "1 cup kidney beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "kidney beans" },
+        { "text": "1 cup pinto beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "pinto beans" },
+        { "text": "1 cup black beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "black beans" },
+        { "text": "2 teaspoons cumin", "amount": "2", "unit": "tsp", "item": "cumin" },
+        { "text": "1 tablespoon chili powder", "amount": "1", "unit": "tbsp", "item": "chili powder" },
+        { "text": "1 teaspoon oregano", "amount": "1", "unit": "tsp", "item": "oregano" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat a large pot over medium-high heat. Add the ground beef, onion, and garlic cloves.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium-high heat, breaking the beef apart, until it is browned and reads 160°F, 6 to 8 minutes. Drain off any fat.",
+          "timers": [360]
+        },
+        {
+          "text": "Stir in the cumin, chili powder, oregano, salt, and black pepper. Cook over medium heat until fragrant, 1 minute.",
+          "timers": [60]
+        },
+        {
+          "text": "Add the kidney beans, pinto beans, black beans, and diced tomatoes. Bring to a boil over high heat, then reduce the heat to low.",
+          "timers": []
+        },
+        {
+          "text": "Simmer over low heat, uncovered, until the chili is thick and the beans are tender, 15 to 20 minutes.",
+          "timers": [900]
+        },
+        {
+          "text": "Let the chili stand for 5 minutes, then serve.",
+          "timers": [300]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/three-bean-chili",
+  "attribution": "Scullery Recipe Library"
+}

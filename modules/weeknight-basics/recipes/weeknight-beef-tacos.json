@@ -1,0 +1,60 @@
+{
+  "id": "weeknight-beef-tacos",
+  "title": "Weeknight Beef Tacos",
+  "summary": "Seasoned ground beef in warm corn tortillas with shredded lettuce and cheese.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 600, "total": 1200 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
+        { "text": "8 corn tortillas", "amount": "8", "item": "corn tortillas" },
+        { "text": "2 cups lettuce, shredded", "amount": "2", "unit": "cup", "item": "lettuce", "preparation": "shredded" },
+        { "text": "1 cup cheese, shredded", "amount": "1", "unit": "cup", "item": "cheese", "preparation": "shredded" },
+        { "text": "1 teaspoon cumin", "amount": "1", "unit": "tsp", "item": "cumin" },
+        { "text": "1 teaspoon chili powder", "amount": "1", "unit": "tsp", "item": "chili powder" },
+        { "text": "1 teaspoon garlic powder", "amount": "1", "unit": "tsp", "item": "garlic powder" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat a large skillet over medium-high heat. Add the ground beef.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium-high heat, breaking the beef apart, until it is browned and reads 160°F, 6 to 8 minutes. Drain off any fat.",
+          "timers": [360]
+        },
+        {
+          "text": "Add the cumin, chili powder, garlic powder, salt, and black pepper and cook over medium heat until fragrant, 1 minute.",
+          "timers": [60]
+        },
+        {
+          "text": "Warm the corn tortillas in a dry skillet over medium heat, 30 seconds per side.",
+          "timers": [30]
+        },
+        {
+          "text": "Serve the beef in the warm tortillas, topped with the shredded lettuce and the cheese.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/weeknight-beef-tacos",
+  "attribution": "Scullery Recipe Library"
+}
