@@ -1,0 +1,63 @@
+{
+  "id": "pan-seared-pork-chops-with-apples",
+  "title": "Pan-Seared Pork Chops with Apples",
+  "summary": "Pork chops seared with apples and onion until they read 145°F.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 720, "total": 1320 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "4 bone-in pork chops, 1 inch thick", "amount": "4", "item": "pork chops" },
+        { "text": "2 apples, sliced", "amount": "2", "item": "apples", "preparation": "sliced" },
+        { "text": "1 onion, sliced", "amount": "1", "item": "onion", "preparation": "sliced" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "2 garlic cloves, minced", "amount": "2", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "1 teaspoon thyme", "amount": "1", "unit": "tsp", "item": "thyme" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Pat the pork chops dry and season both sides with the salt and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Heat the olive oil in a large skillet over medium-high heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the pork chops and cook over medium-high heat until browned on both sides, 3 to 4 minutes per side.",
+          "timers": [180]
+        },
+        {
+          "text": "Add the onion, apples, garlic cloves, and thyme around the pork chops.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium heat, covered, until the pork chops read 145°F and the apples soften, 6 to 8 minutes.",
+          "timers": [360]
+        },
+        {
+          "text": "Let the pork chops rest for 3 minutes before serving.",
+          "timers": [180]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/pan-seared-pork-chops-with-apples",
+  "attribution": "Scullery Recipe Library"
+}

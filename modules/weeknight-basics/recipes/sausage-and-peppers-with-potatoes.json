@@ -1,0 +1,63 @@
+{
+  "id": "sausage-and-peppers-with-potatoes",
+  "title": "Sausage and Peppers with Potatoes",
+  "summary": "Pork sausage links browned with bell peppers, onion, and potatoes in one skillet.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1380, "total": 1980 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound pork sausage links", "amount": "1", "unit": "lbm", "item": "pork sausage" },
+        { "text": "2 bell peppers, sliced", "amount": "2", "item": "bell peppers", "preparation": "sliced" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "1 pound potatoes, halved", "amount": "1", "unit": "lbm", "item": "potatoes" },
+        { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "1 teaspoon smoked paprika", "amount": "1", "unit": "tsp", "item": "smoked paprika" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat a large skillet over medium-high heat. Add the pork sausage links.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium-high heat, turning, until the sausage is browned and reads 160°F, 8 to 10 minutes.",
+          "timers": [480]
+        },
+        {
+          "text": "Add the potatoes, bell peppers, onion, garlic cloves, smoked paprika, salt, and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium heat, covered, until the potatoes are tender, 12 to 15 minutes.",
+          "timers": [720]
+        },
+        {
+          "text": "Increase the heat to medium-high and cook, uncovered, until the peppers char at the edges, 3 to 4 minutes.",
+          "timers": [180]
+        },
+        {
+          "text": "Serve the sausage with the potatoes and peppers.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/sausage-and-peppers-with-potatoes",
+  "attribution": "Scullery Recipe Library"
+}
