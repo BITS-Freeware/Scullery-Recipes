@@ -1,7 +1,7 @@
 {
   "id": "baked-fish-tacos",
   "title": "Baked Fish Tacos",
-  "summary": "White fish fillets baked with cumin, served in warm corn tortillas with cabbage slaw.",
+  "summary": "Baking white fish fillets at 425°F cooks them fast, so they turn tender and flaky instead of drying out. Serve them in warm corn tortillas with a crisp cabbage-lime slaw.",
   "yield": { "amount": "3", "unit": "servings" },
   "times": { "prep": 600, "cook": 660, "total": 1260 },
   "ingredientSections": [
@@ -24,7 +24,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Heat the oven to 425°F (218°C). Season the fish fillets with the cumin, salt, and black pepper.",
+          "text": "Heat the oven to 425°F (218°C). Season the fish fillets with the cumin, half the salt, and half the black pepper.",
           "timers": []
         },
         {
@@ -36,11 +36,11 @@
           "timers": [600]
         },
         {
-          "text": "Meanwhile, toss the cabbage with the lime juice and black pepper.",
+          "text": "Meanwhile, toss the cabbage with the lime juice, the remaining salt, and the remaining black pepper.",
           "timers": []
         },
         {
-          "text": "Warm the corn tortillas in a dry skillet over medium heat, 1 minute per side.",
+          "text": "Warm the corn tortillas in a dry skillet over medium heat until pliable, about 1 minute per side.",
           "timers": [60]
         },
         {

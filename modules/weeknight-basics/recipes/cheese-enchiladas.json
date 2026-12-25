@@ -1,20 +1,20 @@
 {
   "id": "cheese-enchiladas",
   "title": "Cheese Enchiladas",
-  "summary": "Flour tortillas filled with cheese, baked under a simmered tomato and chili powder sauce.",
+  "summary": "Cheese enchiladas: tortillas rolled around cheese, baked under a tomato-chili sauce. Simmering the sauce first thickens it, so the tortillas stay tender instead of turning mushy.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 600, "cook": 1920, "total": 2520 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "6 flour tortillas", "amount": "6", "item": "flour tortillas" },
-        { "text": "2 cups cheese, shredded", "amount": "2", "unit": "cup", "item": "cheese", "preparation": "shredded" },
-        { "text": "300 grams crushed tomatoes", "amount": "300", "unit": "g", "item": "crushed tomatoes" },
+        { "text": "8 flour tortillas", "amount": "8", "item": "flour tortillas" },
+        { "text": "2 cups Monterey Jack cheese, shredded", "amount": "2", "unit": "cup", "item": "Monterey Jack cheese", "preparation": "shredded" },
+        { "text": "2 cups crushed tomatoes", "amount": "2", "unit": "cup", "item": "crushed tomatoes" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
         { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
-        { "text": "1 teaspoon chili powder", "amount": "1", "unit": "tsp", "item": "chili powder" },
+        { "text": "1 tablespoon chili powder", "amount": "1", "unit": "tbsp", "item": "chili powder" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" }
       ]
     }
@@ -40,7 +40,7 @@
           "timers": []
         },
         {
-          "text": "Wrap the cheese in the flour tortillas, seam-side down in the dish, and spoon the rest of the sauce over them.",
+          "text": "Divide the cheese among the flour tortillas, about 1/4 cup each. Roll each tortilla up tightly and set it seam-side down in the dish. Spoon the rest of the sauce over the tortillas.",
           "timers": []
         },
         {

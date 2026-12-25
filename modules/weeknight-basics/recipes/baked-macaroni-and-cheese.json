@@ -1,18 +1,18 @@
 {
   "id": "baked-macaroni-and-cheese",
   "title": "Baked Macaroni and Cheese",
-  "summary": "Elbow macaroni baked in a cheddar cheese sauce with a breadcrumb top.",
+  "summary": "Butter and flour thicken milk into a sauce, and the cheddar melts in until smooth. Baked in a small dish, the macaroni turns creamy inside under a toasted breadcrumb top.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 300, "cook": 1980, "total": 2280 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "1 pound elbow macaroni", "amount": "1", "unit": "lbm", "item": "elbow macaroni" },
+        { "text": "8 ounces elbow macaroni", "amount": "8", "unit": "ozm", "item": "elbow macaroni" },
         { "text": "1/4 cup butter", "amount": "0.25", "unit": "cup", "item": "butter" },
         { "text": "2 tablespoons flour", "amount": "2", "unit": "tbsp", "item": "flour" },
         { "text": "2 cups milk", "amount": "2", "unit": "cup", "item": "milk" },
-        { "text": "1 1/2 cups cheddar cheese, shredded", "amount": "1.5", "unit": "cup", "item": "cheddar cheese", "preparation": "shredded" },
+        { "text": "2 cups cheddar cheese, shredded", "amount": "2", "unit": "cup", "item": "cheddar cheese", "preparation": "shredded" },
         { "text": "1/2 cup breadcrumbs", "amount": "0.5", "unit": "cup", "item": "breadcrumbs" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" }
       ]
@@ -43,11 +43,11 @@
           "timers": [60]
         },
         {
-          "text": "Stir the elbow macaroni and half of the breadcrumbs into the sauce.",
+          "text": "Stir the elbow macaroni into the sauce.",
           "timers": []
         },
         {
-          "text": "Spread the mixture into a 9-by-13-inch baking dish and top with the rest of the breadcrumbs.",
+          "text": "Spread the mixture into an 8-inch square baking dish and top with the breadcrumbs.",
           "timers": []
         },
         {
