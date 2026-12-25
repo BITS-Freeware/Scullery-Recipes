@@ -2,7 +2,7 @@
   "id": "cc.scullery.library.weeknight-basics",
   "version": "0.1.0",
   "title": "Weeknight Basics",
-  "description": "Thirty weeknight dinners built from ordinary pantry staples. All thirty recipes are AI-drafted for the library, and none has been kitchen-tested.",
+  "description": "Thirty weeknight dinners built from ordinary pantry staples. Every recipe is written for the Scullery Recipe Library with help from AI tools and reviewed by people. None of the recipes has been kitchen-tested.",
   "languages": ["en"],
   "authors": ["Scullery Recipe Library"],
   "publisher": "Bristlecone IT Services",
