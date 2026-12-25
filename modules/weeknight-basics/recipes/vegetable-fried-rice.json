@@ -1,0 +1,54 @@
+{
+  "id": "vegetable-fried-rice",
+  "title": "Vegetable Fried Rice",
+  "summary": "Day-old rice stir-fried with carrot, bell pepper, egg, and soy sauce until steaming hot.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 300, "total": 600 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "4 cups cold cooked rice", "amount": "4", "unit": "cup", "item": "cold cooked rice" },
+        { "text": "2 eggs", "amount": "2", "item": "eggs" },
+        { "text": "1 carrot, diced", "amount": "1", "item": "carrot", "preparation": "diced" },
+        { "text": "1 bell pepper, diced", "amount": "1", "item": "bell pepper", "preparation": "diced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "item": "garlic", "preparation": "minced" },
+        { "text": "2 tablespoons soy sauce", "amount": "2", "unit": "tbsp", "item": "soy sauce" },
+        { "text": "2 tablespoons vegetable oil", "amount": "2", "unit": "tbsp", "item": "vegetable oil" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the vegetable oil in a large skillet over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the carrot, bell pepper, and garlic and cook over high heat, stirring, until the carrot softens, 2 to 3 minutes.",
+          "timers": [120]
+        },
+        {
+          "text": "Push the vegetables to one side of the skillet, add the eggs to the clear side, and cook over high heat until scrambled, 1 minute.",
+          "timers": [60]
+        },
+        {
+          "text": "Add the cold cooked rice and the soy sauce and toss over high heat until steaming hot, 2 to 3 minutes.",
+          "timers": [120]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Chinese",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "AI",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/vegetable-fried-rice",
+  "attribution": "Scullery Recipe Library"
+}
