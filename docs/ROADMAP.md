@@ -406,7 +406,7 @@ App milestone numbers are assigned when this plan is added to Scullery's roadmap
 
 | # | Module | Recipes | Covers |
 | --- | --- | --- | --- |
-| 1 | Weeknight Basics | 30 | The pilot: 30-minute dinners from a normal pantry |
+| 1 | Weeknight Basics | 30 | The pilot: weeknight dinners from a normal pantry |
 | 2 | Kitchen Foundations | 30 | Stocks, mother sauces, vinaigrettes, rice, beans, eggs every way |
 | 3 | German Classics | 35 | Sauerbraten, Rouladen, Spätzle, Kartoffelsalat, Königsberger Klopse, Apfelkuchen |
 | 4 | Italian Home Cooking | 35 | Sugo, ragù, risotto, minestrone, carbonara, cacciatore, tiramisù |
