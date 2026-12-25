@@ -1,6 +1,6 @@
 # Scullery Recipe Library: status
 
-Last updated 2026-12-24. This file records the library's current state: what is done, what is in progress, and what is blocked.
+Last updated 2026-12-25. This file records the library's current state: what is done, what is in progress, and what is blocked.
 
 ## Setup phase
 
@@ -24,7 +24,7 @@ The pilot (Weeknight Basics) is in progress. Drafting has started on the agent/w
 
 | Module | State | Recipes | Notes |
 | --- | --- | --- | --- |
-| Weeknight Basics (pilot) | drafting | 30 | Batch 4 of 6 drafted: 20 of 30 recipes on agent/weeknight-basics; the maintainer approves the pilot before it merges |
+| Weeknight Basics (pilot) | drafting | 30 | Batch 5 of 6 drafted: 25 of 30 recipes on agent/weeknight-basics; the maintainer approves the pilot before it merges |
 | All other modules | planned | — | See the roadmap's prioritized module list |
 
 ## Needs the maintainer
@@ -57,3 +57,4 @@ None yet. Tier 2 accepts the firm-yolk cue for whole eggs.
 - 2026-12-24: Batch 2 of the pilot is drafted on agent/weeknight-basics: turkey and sweet potato hash, chicken tortilla soup, weeknight beef tacos, three-bean chili, and spaghetti with meat sauce. Ten of thirty recipes are now on the branch. Tier 1 is green (0 errors, 0 warnings; 112 unit tests), the serial-comma script passes, and the widest pairwise ingredient overlap is 67% (spaghetti with meat sauce and three-bean chili), under the 80% limit. The ground turkey names 165°F (poultry) and the ground beef names 160°F. Next: batch 3, the meatball, stuffed pepper, sausage, pork chop, and steak recipes.
 - 2026-12-24: Batch 3 of the pilot is drafted on agent/weeknight-basics: beef meatballs with marinara, stuffed bell peppers, sausage and peppers with potatoes, pan-seared pork chops with apples, and pan-seared steak with herbed butter. Fifteen of thirty recipes are now on the branch. Tier 1 is green (0 errors, 0 warnings; 112 unit tests), the serial-comma script passes, and the widest pairwise ingredient overlap stays 67% (batch 2), under the 80% limit. The ground beef and pork sausage name 160°F, and the pork chops and steaks name 145°F. Next: batch 4, the pork loin, cod, salmon, fish taco, and salmon burger recipes.
 - 2026-12-24: Batch 4 of the pilot is drafted on agent/weeknight-basics: pork loin medallions with peppers, baked lemon-herb cod, pan-seared salmon with green beans, baked fish tacos, and salmon burgers with slaw. Twenty of thirty recipes are now on the branch. Tier 1 is green (0 errors, 0 warnings; 112 unit tests), the serial-comma script passes, and the widest pairwise ingredient overlap stays 67%, under the 80% limit. Every fish dish names 145°F. The ingredient lines follow the control corpus format ("N cloves garlic" with item "garlic", preparations after the comma). Tier 2 open questions carried to the PR run: "Mediterranean" and "white fish fillets" node resolution. Next: batch 5, the remaining ten recipes in two fives.
+- 2026-12-25: Batch 5 of the pilot is drafted on agent/weeknight-basics: shrimp and grits, vegetable frittata, spaghetti with garlic and olive oil, vegetable fried rice, and rice and black beans skillet. Twenty-five of thirty recipes are now on the branch. Tier 1 is green (0 errors, 0 warnings; 112 unit tests), the bad-recipe corpus gate passes, the serial-comma script passes, and the widest pairwise ingredient overlap stays 67%, under the 80% limit. The frittata names 160°F (egg dishes) and the shrimp name 145°F. Next: batch 6, the last five recipes, then the REVIEW.md pass and the module pull request.
