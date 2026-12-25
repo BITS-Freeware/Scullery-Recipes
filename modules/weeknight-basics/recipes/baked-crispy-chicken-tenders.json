@@ -32,5 +32,11 @@
   "cuisine": "American",
   "categories": ["dinner"],
   "tags": [],
-  "provenance": { "written": "2026-12-24", "writer": "Scullery Recipe Library", "kitchenTested": false }
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/baked-crispy-chicken-tenders",
+  "attribution": "Scullery Recipe Library"
 }

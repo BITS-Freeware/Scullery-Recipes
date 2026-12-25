@@ -5,9 +5,9 @@
   "description": "Thirty weeknight dinners built from ordinary pantry staples. All thirty recipes are AI-drafted for the library, and none has been kitchen-tested.",
   "languages": ["en"],
   "authors": ["Scullery Recipe Library"],
-  "publisher": "Scullery Recipe Library",
+  "publisher": "Bristlecone IT Services",
   "license": "CC0-1.0",
-  "attribution": "Attribution is welcome but not required.",
+  "attribution": "Scullery Recipe Library (scullery.cc)",
   "homepage": "https://scullery.cc/library/weeknight-basics",
   "minTaxonomyVersion": 1
 }
