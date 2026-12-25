@@ -24,11 +24,12 @@
     {
       "name": "Cook",
       "steps": [
-        { "text": "Slice the chicken breast into thin strips. Toss it with the cornstarch in a bowl. Heat 1 tablespoon of the vegetable oil in a large skillet over high heat.", "timers": [] },
-        { "text": "Add the chicken and cook over high heat until deep golden and 165°F in the center, 3 to 4 minutes, then transfer to a plate.", "timers": [180] },
+        { "text": "Slice the chicken breast into thin strips and cut the broccoli into florets. Toss the chicken with the cornstarch in a bowl. Heat 1 tablespoon of the vegetable oil in a large skillet over high heat.", "timers": [] },
+        { "text": "Add half the chicken to the skillet and cook over high heat, stirring often, until deep golden, 2 to 3 minutes, then transfer to a plate.", "timers": [120] },
+        { "text": "Add the remaining chicken to the skillet and cook over high heat, stirring often, until deep golden, 2 to 3 minutes, then return it to the plate.", "timers": [120] },
         { "text": "Add the remaining vegetable oil to the pan. Stir in the garlic cloves and ginger and cook over high heat until fragrant, 1 minute.", "timers": [60] },
-        { "text": "Cut the broccoli into florets. Add it to the pan with 1/4 cup of water and cover. Steam over high heat until tender-crisp, 3 to 4 minutes.", "timers": [180] },
-        { "text": "Return the chicken and cook over high heat with the soy sauce and sugar until the sauce thickens, 2 to 3 minutes. Scatter the scallions over the top and serve.", "timers": [120] }
+        { "text": "Add the broccoli to the pan with 1/4 cup of water and cover. Steam over high heat until tender-crisp, 3 to 4 minutes.", "timers": [180] },
+        { "text": "Return the chicken and cook over high heat with the soy sauce and sugar until the sauce thickens and the chicken reads 165°F, 2 to 3 minutes. Scatter the scallions over the top and serve.", "timers": [120] }
       ]
     }
   ],

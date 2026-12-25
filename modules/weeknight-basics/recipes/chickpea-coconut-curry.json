@@ -1,9 +1,9 @@
 {
   "id": "chickpea-coconut-curry",
   "title": "Chickpea Coconut Curry",
-  "summary": "Chickpeas simmered in coconut milk with curry powder, spinach, and olive oil.",
+  "summary": "Curry powder toasts in oil, then chickpeas simmer in coconut milk until the sauce thickens. Spinach goes in last, so it wilts bright instead of turning dull.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 300, "cook": 540, "total": 840 },
+  "times": { "prep": 300, "cook": 1020, "total": 1320 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -35,6 +35,10 @@
         {
           "text": "Pour in the coconut milk and the chickpeas and bring to a simmer over medium-low heat, 3 to 4 minutes.",
           "timers": [180]
+        },
+        {
+          "text": "Simmer over low heat, stirring occasionally, until the chickpeas are tender and the sauce thickens, 8 to 10 minutes.",
+          "timers": [480]
         },
         {
           "text": "Stir in the spinach and cook over low heat, stirring, until the spinach wilts, 1 to 2 minutes.",
