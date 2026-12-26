@@ -1,17 +1,19 @@
 {
   "id": "sausage-and-peppers-with-potatoes",
   "title": "Sausage and Peppers with Potatoes",
-  "summary": "Pork sausage links browned with bell peppers, onion, and potatoes in one skillet.",
+  "summary": "Sausage renders its fat as it browns, and the potatoes steam in that fat under a lid before the peppers char beside them.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 1380, "total": 1980 },
+  "times": { "prep": 600, "cook": 1500, "total": 2100 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
         { "text": "1 pound pork sausage links", "amount": "1", "unit": "lbm", "item": "pork sausage" },
+        { "text": "1 pound potatoes", "amount": "1", "unit": "lbm", "item": "potatoes" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1/4 cup water", "amount": "0.25", "unit": "cup", "item": "water" },
         { "text": "2 bell peppers, sliced", "amount": "2", "item": "bell peppers", "preparation": "sliced" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
-        { "text": "1 pound potatoes, halved", "amount": "1", "unit": "lbm", "item": "potatoes" },
         { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
         { "text": "1 teaspoon smoked paprika", "amount": "1", "unit": "tsp", "item": "smoked paprika" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
@@ -24,7 +26,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Heat a large skillet over medium-high heat. Add the pork sausage links.",
+          "text": "Heat a large skillet over medium-high heat. Cut the potatoes into 3/4-inch pieces and add the pork sausage links.",
           "timers": []
         },
         {
@@ -32,12 +34,12 @@
           "timers": [480]
         },
         {
-          "text": "Add the potatoes, bell peppers, onion, garlic cloves, smoked paprika, salt, and black pepper.",
-          "timers": []
+          "text": "Add the olive oil, potatoes, and water to the skillet. Cook over medium heat, covered, until the potatoes start to soften, 8 to 10 minutes.",
+          "timers": [480]
         },
         {
-          "text": "Cook over medium heat, covered, until the potatoes are tender, 12 to 15 minutes.",
-          "timers": [720]
+          "text": "Add the bell peppers, onion, garlic cloves, smoked paprika, salt, and black pepper. Cook over medium heat, covered, until the peppers are tender, 6 to 8 minutes.",
+          "timers": [360]
         },
         {
           "text": "Increase the heat to medium-high and cook, uncovered, until the peppers char at the edges, 3 to 4 minutes.",

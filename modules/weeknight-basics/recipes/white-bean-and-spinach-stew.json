@@ -1,15 +1,17 @@
 {
   "id": "white-bean-and-spinach-stew",
   "title": "White Bean and Spinach Stew",
-  "summary": "White beans simmered with spinach, garlic, thyme, and chicken stock.",
+  "summary": "Simmering white beans with onion, garlic, and thyme deepens the broth, and mashing some of the beans thickens it around wilted spinach.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 300, "cook": 600, "total": 900 },
+  "times": { "prep": 300, "cook": 1140, "total": 1440 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "3 cups white beans, drained and rinsed", "amount": "3", "unit": "cup", "item": "white beans" },
+        { "text": "3 cups canned white beans, drained and rinsed", "amount": "3", "unit": "cup", "item": "canned white beans" },
         { "text": "2 cups spinach", "amount": "2", "unit": "cup", "item": "spinach" },
+        { "text": "5 ounces baby spinach", "amount": "5", "unit": "oz", "item": "baby spinach" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
         { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
         { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon thyme", "amount": "1", "unit": "tsp", "item": "thyme" },
@@ -24,16 +26,24 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Heat the olive oil in a large saucepan over medium heat. Add the garlic and thyme and cook until fragrant, 1 minute.",
+          "text": "Heat the olive oil in a large saucepan over medium heat. Add the chopped onion, garlic, and thyme and cook until the onion is soft and the garlic is fragrant, 3 to 4 minutes.",
+          "timers": [180]
+        },
+        {
+          "text": "Add the white beans, the spinach, and the chicken stock and bring to a simmer over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Reduce the heat to low and simmer, uncovered, until the beans are tender and the liquid thickens, 15 minutes.",
+          "timers": [900]
+        },
+        {
+          "text": "Using the back of a spoon, mash about 1 cup of the beans against the side of the pot to thicken the stew.",
+          "timers": []
+        },
+        {
+          "text": "Stir in the baby spinach and cook over medium heat until it wilts, 1 to 2 minutes.",
           "timers": [60]
-        },
-        {
-          "text": "Add the white beans and spinach, pour in the chicken stock, and bring to a simmer over medium heat, 5 to 6 minutes.",
-          "timers": [300]
-        },
-        {
-          "text": "Simmer over low heat, stirring occasionally, until the beans are tender, 4 to 5 minutes.",
-          "timers": [240]
         },
         {
           "text": "Season with the salt and black pepper and serve.",

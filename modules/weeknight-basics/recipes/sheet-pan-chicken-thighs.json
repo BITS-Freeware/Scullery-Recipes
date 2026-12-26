@@ -1,15 +1,15 @@
 {
   "id": "sheet-pan-chicken-thighs",
-  "title": "Sheet-Pan Chicken Thighs and Carrots",
-  "summary": "Chicken thighs and carrots roast together on one sheet pan, with the potatoes absorbing the rendered fat.",
+  "title": "Sheet Pan Chicken Thighs, Carrots, and Potatoes",
+  "summary": "The chicken thighs roast until browned at the edges while the potatoes and carrots roast in the rendered fat.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 1500, "total": 2100 },
+  "times": { "prep": 600, "cook": 1200, "total": 2100 },
   "ingredientSections": [
     {
       "name": "Sheet pan",
       "lines": [
         { "text": "1.5 pounds boneless chicken thighs", "amount": "1.5", "unit": "lbm", "item": "boneless chicken thighs" },
-        { "text": "2 pounds potatoes", "amount": "2", "unit": "lbm", "item": "potatoes" },
+        { "text": "1 pound potatoes", "amount": "1", "unit": "lbm", "item": "potatoes" },
         { "text": "4 carrots", "amount": "4", "item": "carrots" },
         { "text": "3 tablespoons olive oil", "amount": "3", "unit": "tbsp", "item": "olive oil" },
         { "text": "4 garlic cloves, minced", "amount": "4", "item": "garlic cloves", "preparation": "minced" },
@@ -25,7 +25,7 @@
       "steps": [
         { "text": "Heat the oven to 425°F (218°C).", "timers": [] },
         { "text": "Cut the potatoes and carrots into 1/2-inch pieces. Toss them with the chicken thighs, olive oil, garlic cloves, paprika, salt, and black pepper on a rimmed baking sheet.", "timers": [] },
-        { "text": "Roast for 20 to 25 minutes, until the thighs read 165°F in the center and the carrots are tender.", "timers": [1200] },
+        { "text": "Roast for 20 to 25 minutes, until the thighs read 165°F in the center and the potatoes and carrots are tender.", "timers": [1200] },
         { "text": "Let the chicken rest for 5 minutes before serving.", "timers": [300] }
       ]
     }

@@ -1,15 +1,15 @@
 {
   "id": "turkey-and-sweet-potato-hash",
   "title": "Turkey and Sweet Potato Hash",
-  "summary": "Cubes of sweet potato and ground turkey browned together in one skillet with bell pepper and smoked paprika.",
+  "summary": "The sweet potatoes steam under a lid until tender, then crisp in the same skillet as the browned turkey.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 1080, "total": 1680 },
+  "times": { "prep": 600, "cook": 1260, "total": 1860 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
         { "text": "1 pound ground turkey", "amount": "1", "unit": "lbm", "item": "ground turkey" },
-        { "text": "2 pounds sweet potatoes", "amount": "2", "unit": "lbm", "item": "sweet potatoes" },
+        { "text": "1.5 pounds sweet potatoes", "amount": "1.5", "unit": "lbm", "item": "sweet potatoes" },
         { "text": "1 bell pepper, diced", "amount": "1", "item": "bell pepper", "preparation": "diced" },
         { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
         { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
@@ -28,8 +28,12 @@
           "timers": []
         },
         {
-          "text": "Add the sweet potatoes and cook over medium-high heat until the cubes are tender when pierced with a fork, 8 to 10 minutes, then transfer them to a plate.",
-          "timers": [480]
+          "text": "Add the sweet potatoes in an even layer and cook over medium heat, covered, 6 to 8 minutes.",
+          "timers": [360]
+        },
+        {
+          "text": "Uncover, stir, and cook over medium-high heat until the cubes are tender when pierced with a fork, 6 to 7 minutes, then transfer them to a plate.",
+          "timers": [360]
         },
         {
           "text": "Add the ground turkey, bell pepper, and garlic cloves to the same pan. Cook over medium-high heat, breaking the turkey apart, until it is browned and reads 165°F, 6 to 8 minutes.",

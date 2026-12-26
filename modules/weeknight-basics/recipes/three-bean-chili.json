@@ -1,9 +1,9 @@
 {
   "id": "three-bean-chili",
-  "title": "Three-Bean Chili",
-  "summary": "Ground beef simmered with three beans, tomatoes, and chili spices until thick and tender.",
+  "title": "Beef and Three-Bean Chili",
+  "summary": "Browned beef and three beans simmer until the beans thicken the chili into a hearty, well-spiced dinner.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 1620, "total": 2220 },
+  "times": { "prep": 600, "cook": 1320, "total": 2220 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -11,10 +11,11 @@
         { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
         { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
-        { "text": "400 grams diced tomatoes", "amount": "400", "unit": "g", "item": "diced tomatoes" },
-        { "text": "1 cup kidney beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "kidney beans" },
-        { "text": "1 cup pinto beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "pinto beans" },
-        { "text": "1 cup black beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "black beans" },
+        { "text": "14.5 ounces canned diced tomatoes", "amount": "14.5", "unit": "oz", "item": "canned diced tomatoes" },
+        { "text": "1 cup canned kidney beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "canned kidney beans" },
+        { "text": "1 cup canned pinto beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "canned pinto beans" },
+        { "text": "1 cup canned black beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "canned black beans" },
+        { "text": "1 cup water", "amount": "1", "unit": "cup", "item": "water" },
         { "text": "2 teaspoons cumin", "amount": "2", "unit": "tsp", "item": "cumin" },
         { "text": "1 tablespoon chili powder", "amount": "1", "unit": "tbsp", "item": "chili powder" },
         { "text": "1 teaspoon oregano", "amount": "1", "unit": "tsp", "item": "oregano" },
@@ -40,7 +41,7 @@
           "timers": [60]
         },
         {
-          "text": "Add the kidney beans, pinto beans, black beans, and diced tomatoes. Bring to a boil over high heat, then reduce the heat to low.",
+          "text": "Add the kidney beans, pinto beans, black beans, diced tomatoes, and water. Bring to a boil over high heat, then reduce the heat to low.",
           "timers": []
         },
         {
