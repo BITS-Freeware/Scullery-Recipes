@@ -1,7 +1,7 @@
 {
   "id": "spaghetti-with-garlic-and-olive-oil",
   "title": "Spaghetti with Garlic and Olive Oil",
-  "summary": "Spaghetti tossed with fragrant garlic and olive oil, finished with Parmesan cheese.",
+  "summary": "The spaghetti's starchy cooking water loosens the garlic oil into a light sauce that coats every strand, and the Parmesan thickens it.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 300, "cook": 600, "total": 900 },
   "ingredientSections": [
@@ -21,19 +21,23 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Bring a large pot of salted water to a boil over high heat. Cook the spaghetti until al dente, 8 to 10 minutes, then drain.",
+          "text": "Bring a large pot of water to a boil over high heat, season it with the salt, and cook the spaghetti until al dente, 8 to 10 minutes.",
           "timers": [480]
+        },
+        {
+          "text": "Reserve 1 cup of the cooking water, then drain the spaghetti.",
+          "timers": []
         },
         {
           "text": "Meanwhile, heat the olive oil and garlic in a large skillet over medium-low heat until fragrant, 1 to 2 minutes.",
           "timers": [60]
         },
         {
-          "text": "Add the spaghetti to the skillet and toss to coat over low heat, 1 to 2 minutes.",
+          "text": "Add the spaghetti to the skillet and toss over low heat with enough of the reserved water to coat, 1 to 2 minutes.",
           "timers": [60]
         },
         {
-          "text": "Stir the Parmesan cheese and the salt into the spaghetti and serve.",
+          "text": "Stir the Parmesan cheese into the spaghetti and season to taste.",
           "timers": []
         }
       ]

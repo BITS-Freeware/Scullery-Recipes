@@ -1,7 +1,7 @@
 {
   "id": "rice-and-black-beans-skillet",
   "title": "Rice and Black Beans Skillet",
-  "summary": "Rice cooked with cumin and black beans, folded with cheese until the rice is tender.",
+  "summary": "Rice steams up with cumin and black beans folded in, and shredded cheese melts through it into a creamy binding.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 300, "cook": 1140, "total": 1440 },
   "ingredientSections": [
@@ -14,7 +14,7 @@
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
         { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon cumin", "amount": "1", "unit": "tsp", "item": "cumin" },
-        { "text": "2 cups black beans, drained and rinsed", "amount": "2", "unit": "cup", "item": "black beans" },
+        { "text": "2 cups canned black beans, drained and rinsed", "amount": "2", "unit": "cup", "item": "black beans" },
         { "text": "3/4 cup cheese, shredded", "amount": "0.75", "unit": "cup", "item": "cheese", "preparation": "shredded" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
         { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
@@ -34,7 +34,7 @@
           "timers": [60]
         },
         {
-          "text": "Pour in the water and bring to a boil over high heat, 2 to 3 minutes.",
+          "text": "Pour in the water and the black beans and bring to a boil over high heat, 2 to 3 minutes.",
           "timers": [120]
         },
         {
@@ -42,7 +42,7 @@
           "timers": [720]
         },
         {
-          "text": "Stir in the black beans and the cheese, and season with the salt and black pepper.",
+          "text": "Stir in the cheese and season with the salt and black pepper.",
           "timers": []
         }
       ]
