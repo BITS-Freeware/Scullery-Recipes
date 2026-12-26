@@ -1,0 +1,64 @@
+{
+  "id": "vegetable-frittata",
+  "title": "Vegetable Frittata",
+  "summary": "The filled skillet goes from stovetop to oven, so the eggs set gently into thick, even slices instead of scrambling.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1320, "total": 2220 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "6 eggs", "amount": "6", "item": "eggs" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 bell pepper, sliced", "amount": "1", "item": "bell pepper", "preparation": "sliced" },
+        { "text": "1/2 onion, chopped", "amount": "0.5", "item": "onion", "preparation": "chopped" },
+        { "text": "2 cups spinach", "amount": "2", "unit": "cup", "item": "spinach" },
+        { "text": "3/4 cup cheddar cheese, shredded", "amount": "0.75", "unit": "cup", "item": "cheddar cheese", "preparation": "shredded" },
+        { "text": "1 tablespoon parsley, chopped", "amount": "1", "unit": "tbsp", "item": "parsley", "preparation": "chopped" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 350°F (177°C). Whisk the eggs with the salt and black pepper in a bowl.",
+          "timers": []
+        },
+        {
+          "text": "Heat the olive oil in a 10-inch ovenproof skillet over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the onion and bell pepper and cook over medium heat, stirring, until they soften, 3 to 4 minutes.",
+          "timers": [180]
+        },
+        {
+          "text": "Stir in the spinach and cook over medium heat until it wilts, 1 minute.",
+          "timers": [60]
+        },
+        {
+          "text": "Pour the eggs over the vegetables, sprinkle with the cheddar cheese and parsley, and bake until the center reads 160°F, 18 to 22 minutes.",
+          "timers": [1080]
+        },
+        {
+          "text": "Let the frittata rest for 5 minutes before serving.",
+          "timers": [300]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/vegetable-frittata",
+  "attribution": "Scullery Recipe Library"
+}

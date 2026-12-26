@@ -1,0 +1,70 @@
+{
+  "id": "baked-macaroni-and-cheese",
+  "title": "Baked Macaroni and Cheese",
+  "summary": "Butter and flour thicken milk into a sauce, and the cheddar melts in until smooth. Baked in a small dish, the macaroni turns creamy inside under a toasted breadcrumb top.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 1980, "total": 2280 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "8 ounces elbow macaroni", "amount": "8", "unit": "ozm", "item": "elbow macaroni" },
+        { "text": "1/4 cup butter", "amount": "0.25", "unit": "cup", "item": "butter" },
+        { "text": "2 tablespoons flour", "amount": "2", "unit": "tbsp", "item": "flour" },
+        { "text": "2 cups milk", "amount": "2", "unit": "cup", "item": "milk" },
+        { "text": "2 cups cheddar cheese, shredded", "amount": "2", "unit": "cup", "item": "cheddar cheese", "preparation": "shredded" },
+        { "text": "1/2 cup breadcrumbs", "amount": "0.5", "unit": "cup", "item": "breadcrumbs" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 375°F (190°C).",
+          "timers": []
+        },
+        {
+          "text": "Bring a large pot of salted water to a boil over high heat. Cook the elbow macaroni until tender, 8 to 10 minutes, then drain.",
+          "timers": [480]
+        },
+        {
+          "text": "Melt the butter in a large saucepan over medium heat, stir in the flour, and cook over medium heat, stirring, until smooth and fragrant, 1 to 2 minutes.",
+          "timers": [60]
+        },
+        {
+          "text": "Pour in the milk a little at a time, whisking, until the sauce is smooth, 3 to 4 minutes.",
+          "timers": [180]
+        },
+        {
+          "text": "Remove the saucepan from the heat, add the cheddar cheese and the salt, and stir until smooth and melted, 1 to 2 minutes.",
+          "timers": [60]
+        },
+        {
+          "text": "Stir the elbow macaroni into the sauce.",
+          "timers": []
+        },
+        {
+          "text": "Spread the mixture into an 8-inch square baking dish and top with the breadcrumbs.",
+          "timers": []
+        },
+        {
+          "text": "Bake at 375°F until the top is golden and the sauce bubbles, 20 to 25 minutes.",
+          "timers": [1200]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/baked-macaroni-and-cheese",
+  "attribution": "Scullery Recipe Library"
+}

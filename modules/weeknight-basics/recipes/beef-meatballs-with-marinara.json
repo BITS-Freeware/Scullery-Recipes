@@ -1,0 +1,62 @@
+{
+  "id": "beef-meatballs-with-marinara",
+  "title": "Beef Meatballs with Marinara",
+  "summary": "The marinara shields the meatballs from the dry oven heat as they bake, so the beef stays tender.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 900, "cook": 1500, "total": 2400 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
+        { "text": "3/4 cup breadcrumbs", "amount": "0.75", "unit": "cup", "item": "breadcrumbs" },
+        { "text": "1/4 cup milk", "amount": "0.25", "unit": "cup", "item": "milk" },
+        { "text": "1 egg", "amount": "1", "item": "egg" },
+        { "text": "2 garlic cloves, minced", "amount": "2", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "2 tablespoons parsley, chopped", "amount": "2", "unit": "tbsp", "item": "parsley", "preparation": "chopped" },
+        { "text": "1 teaspoon oregano", "amount": "1", "unit": "tsp", "item": "oregano" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" },
+        { "text": "2 cups marinara sauce", "amount": "2", "unit": "cup", "item": "marinara sauce" },
+        { "text": "8 ounces pasta", "amount": "8", "unit": "ozm", "item": "pasta" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 400°F (204°C). Combine the ground beef, breadcrumbs, milk, egg, garlic cloves, parsley, oregano, salt, and black pepper in a large bowl.",
+          "timers": []
+        },
+        {
+          "text": "Form the mixture into 12 meatballs and place them in a baking dish. Pour the marinara sauce over the meatballs.",
+          "timers": []
+        },
+        {
+          "text": "Bake until the meatballs read 160°F in the center, 25 to 30 minutes.",
+          "timers": [1500]
+        },
+        {
+          "text": "Meanwhile, bring a large pot of water to a boil over high heat. Cook the pasta until tender, 8 to 10 minutes, then drain.",
+          "timers": [480]
+        },
+        {
+          "text": "Serve the meatballs with the marinara sauce over the pasta.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/beef-meatballs-with-marinara",
+  "attribution": "Scullery Recipe Library"
+}

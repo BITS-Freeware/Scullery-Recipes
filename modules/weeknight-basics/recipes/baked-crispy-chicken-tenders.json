@@ -1,0 +1,42 @@
+{
+  "id": "baked-crispy-chicken-tenders",
+  "title": "Baked Crispy Chicken Tenders",
+  "summary": "Chicken tenders get a crisp coating from breadcrumbs tossed with olive oil, then bake on a sheet pan until deep golden.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 900, "total": 1800 },
+  "ingredientSections": [
+    {
+      "name": "Tenders",
+      "lines": [
+        { "text": "1.5 pounds chicken tenders", "amount": "1.5", "unit": "lbm", "item": "chicken tenders" },
+        { "text": "1.5 cups breadcrumbs", "amount": "1.5", "unit": "cup", "item": "breadcrumbs" },
+        { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon paprika", "amount": "1", "unit": "tsp", "item": "paprika" },
+        { "text": "1 teaspoon garlic powder", "amount": "1", "unit": "tsp", "item": "garlic powder" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Bake",
+      "steps": [
+        { "text": "Heat the oven to 425°F (218°C).", "timers": [] },
+        { "text": "Toss the breadcrumbs with the olive oil, paprika, garlic powder, salt, and black pepper in a bowl. Add the chicken tenders and toss until evenly coated.", "timers": [] },
+        { "text": "Spread the tenders on a rimmed baking sheet and bake until deep golden and 165°F in the center, 12 to 15 minutes, flipping once halfway.", "timers": [720] },
+        { "text": "Let the tenders rest for 3 minutes before serving.", "timers": [180] }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/baked-crispy-chicken-tenders",
+  "attribution": "Scullery Recipe Library"
+}

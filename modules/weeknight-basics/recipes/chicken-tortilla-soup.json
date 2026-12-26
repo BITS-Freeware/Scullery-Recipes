@@ -1,0 +1,68 @@
+{
+  "id": "chicken-tortilla-soup",
+  "title": "Chicken Tortilla Soup",
+  "summary": "A weeknight soup: chicken and black beans simmer in a cumin-tomato broth, while tortilla strips bake crisp in the oven instead of frying.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1380, "total": 1980 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound chicken breast", "amount": "1", "unit": "lbm", "item": "chicken breast" },
+        { "text": "6 cups chicken broth", "amount": "6", "unit": "cup", "item": "chicken broth" },
+        { "text": "2 cups canned black beans, drained and rinsed", "amount": "2", "unit": "cup", "item": "canned black beans", "preparation": "drained and rinsed" },
+        { "text": "14.5 ounces canned diced tomatoes", "amount": "14.5", "unit": "ozm", "item": "canned diced tomatoes" },
+        { "text": "4 corn tortillas", "amount": "4", "item": "corn tortillas" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "1 teaspoon cumin", "amount": "1", "unit": "tsp", "item": "cumin" },
+        { "text": "2 teaspoons chili powder", "amount": "2", "unit": "tsp", "item": "chili powder" },
+        { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" },
+        { "text": "1 lime, juiced", "amount": "1", "item": "lime", "preparation": "juiced" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 425°F (218°C). Cut the corn tortillas into strips. Heat 1 tablespoon of the olive oil in a large pot over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the onion and garlic cloves and cook over medium heat until the onion softens and turns translucent, 4 to 5 minutes.",
+          "timers": [240]
+        },
+        {
+          "text": "Add the chicken breast, cumin, chili powder, salt, and black pepper to the pot. Stir in the canned diced tomatoes, pour in the chicken broth, and bring to a boil over high heat, 3 to 4 minutes.",
+          "timers": [180]
+        },
+        {
+          "text": "Reduce the heat to low, add the black beans, and simmer until the chicken reads 165°F and shreds easily, 10 to 12 minutes.",
+          "timers": [600]
+        },
+        {
+          "text": "Lift the chicken breast out of the pot with tongs and set it on a cutting board. Shred the chicken with two forks and return it to the pot. Toss the tortilla strips with the remaining olive oil on a rimmed baking sheet.",
+          "timers": []
+        },
+        {
+          "text": "Bake the strips at 425°F (218°C) until crisp at the edges, 6 to 8 minutes. Ladle the soup into bowls, top with the strips, and pour over the lime juice.",
+          "timers": [360]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/chicken-tortilla-soup",
+  "attribution": "Scullery Recipe Library"
+}

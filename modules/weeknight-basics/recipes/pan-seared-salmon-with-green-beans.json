@@ -1,0 +1,61 @@
+{
+  "id": "pan-seared-salmon-with-green-beans",
+  "title": "Pan-Seared Salmon with Green Beans",
+  "summary": "A hot skillet sets a brown crust on the salmon fast, and the green beans cook first so they stay tender-crisp beside it.",
+  "yield": { "amount": "2", "unit": "servings" },
+  "times": { "prep": 600, "cook": 660, "total": 1260 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound salmon fillets", "amount": "1", "unit": "lbm", "item": "salmon fillets" },
+        { "text": "1/2 pound green beans, trimmed", "amount": "0.5", "unit": "lbm", "item": "green beans", "preparation": "trimmed" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon", "preparation": "cut into wedges" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Season the salmon fillets with half of the salt and all of the black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Heat the olive oil in a large skillet over medium-high heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the green beans and the remaining salt and cook over medium-high heat, turning, until tender and browned in spots, 5 to 7 minutes.",
+          "timers": [300]
+        },
+        {
+          "text": "Transfer the green beans to a plate and set them aside.",
+          "timers": []
+        },
+        {
+          "text": "Add the salmon to the skillet and cook over medium-high heat, flipping once, until the center reads 145°F, 6 to 8 minutes.",
+          "timers": [360]
+        },
+        {
+          "text": "Squeeze the lemon over the salmon and serve with the green beans.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/pan-seared-salmon-with-green-beans",
+  "attribution": "Scullery Recipe Library"
+}

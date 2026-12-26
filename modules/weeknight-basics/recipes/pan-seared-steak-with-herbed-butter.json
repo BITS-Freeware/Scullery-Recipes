@@ -1,0 +1,58 @@
+{
+  "id": "pan-seared-steak-with-herbed-butter",
+  "title": "Pan-Seared Steak with Herbed Butter",
+  "summary": "High heat browns the outside of the steak fast so the center stays tender, and spooning herbed butter over it seasons the crust without extra cooking.",
+  "yield": { "amount": "2", "unit": "servings" },
+  "times": { "prep": 300, "cook": 300, "total": 900 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "2 ribeye steaks, 1 inch thick", "amount": "2", "item": "steak" },
+        { "text": "2 tablespoons butter", "amount": "2", "unit": "tbsp", "item": "butter" },
+        { "text": "1 tablespoon rosemary, chopped", "amount": "1", "unit": "tbsp", "item": "rosemary", "preparation": "chopped" },
+        { "text": "2 garlic cloves, minced", "amount": "2", "item": "garlic cloves", "preparation": "minced" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Pat the steaks dry and season both sides with the salt and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Heat the olive oil in a large skillet over high heat until it shimmers.",
+          "timers": []
+        },
+        {
+          "text": "Add the steaks and cook over high heat until browned on both sides, 3 to 4 minutes per side.",
+          "timers": [180]
+        },
+        {
+          "text": "Add the butter, rosemary, and garlic cloves and cook over medium heat, spooning the butter over the steaks, until they read 145°F, 2 to 3 minutes.",
+          "timers": [120]
+        },
+        {
+          "text": "Let the steaks rest for 5 minutes before serving.",
+          "timers": [300]
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/pan-seared-steak-with-herbed-butter",
+  "attribution": "Scullery Recipe Library"
+}

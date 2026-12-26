@@ -1,0 +1,65 @@
+{
+  "id": "stuffed-bell-peppers",
+  "title": "Stuffed Bell Peppers",
+  "summary": "Bell peppers bake around a moist beef and rice filling, softening as the pan juices steam them under foil.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 900, "cook": 2460, "total": 3360 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "4 bell peppers", "amount": "4", "item": "bell peppers" },
+        { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
+        { "text": "1 cup cooked rice", "amount": "1", "unit": "cup", "item": "rice", "preparation": "cooked" },
+        { "text": "1 cup diced tomatoes", "amount": "1", "unit": "cup", "item": "diced tomatoes" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "1/2 cup chicken stock", "amount": "0.5", "unit": "cup", "item": "chicken stock" },
+        { "text": "1 teaspoon garlic powder", "amount": "1", "unit": "tsp", "item": "garlic powder" },
+        { "text": "1 teaspoon oregano", "amount": "1", "unit": "tsp", "item": "oregano" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 375°F (191°C). Cut the tops off the peppers and remove the seeds.",
+          "timers": []
+        },
+        {
+          "text": "Heat a large skillet over medium-high heat. Add the ground beef, onion, and garlic powder.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium-high heat, breaking the beef apart, until it is browned and reads 160°F, 6 to 8 minutes.",
+          "timers": [360]
+        },
+        {
+          "text": "Stir in the cooked rice, diced tomatoes, oregano, salt, and black pepper. Pour in the chicken stock.",
+          "timers": []
+        },
+        {
+          "text": "Spoon the filling into the peppers and place them in a 9-by-13-inch baking dish. Cover with foil and bake at 375°F until the peppers are tender, 35 to 40 minutes.",
+          "timers": [2100]
+        },
+        {
+          "text": "Serve the stuffed peppers, spooning the pan juices over them.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/stuffed-bell-peppers",
+  "attribution": "Scullery Recipe Library"
+}

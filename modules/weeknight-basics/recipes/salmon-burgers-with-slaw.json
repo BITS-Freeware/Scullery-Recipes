@@ -1,0 +1,67 @@
+{
+  "id": "salmon-burgers-with-slaw",
+  "title": "Salmon Burgers with Slaw",
+  "summary": "Ground salmon formed into patties gets a brown crust in a hot skillet, and the egg and breadcrumbs hold them together.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 900, "cook": 480, "total": 1380 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound ground salmon", "amount": "1", "unit": "lbm", "item": "ground salmon" },
+        { "text": "1/2 cup breadcrumbs", "amount": "0.5", "unit": "cup", "item": "breadcrumbs" },
+        { "text": "1 egg", "amount": "1", "item": "egg" },
+        { "text": "1/2 onion, minced", "amount": "0.5", "item": "onion", "preparation": "minced" },
+        { "text": "1 clove garlic, minced", "amount": "1", "unit": "clove", "item": "garlic", "preparation": "minced" },
+        { "text": "1 tablespoon vegetable oil", "amount": "1", "unit": "tbsp", "item": "vegetable oil" },
+        { "text": "4 hamburger buns", "amount": "4", "item": "hamburger buns" },
+        { "text": "4 cups cabbage, shredded", "amount": "4", "unit": "cup", "item": "cabbage", "preparation": "shredded" },
+        { "text": "2 tablespoons mayonnaise", "amount": "2", "unit": "tbsp", "item": "mayonnaise" },
+        { "text": "1 teaspoon vinegar", "amount": "1", "unit": "tsp", "item": "vinegar" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Combine the ground salmon, breadcrumbs, egg, onion, garlic, half of the salt, and black pepper in a bowl.",
+          "timers": []
+        },
+        {
+          "text": "Form the mixture into 4 patties.",
+          "timers": []
+        },
+        {
+          "text": "Heat the vegetable oil in a large skillet over medium-high heat.",
+          "timers": []
+        },
+        {
+          "text": "Cook the patties over medium-high heat, flipping once, until the center reads 160°F, 8 to 10 minutes.",
+          "timers": [480]
+        },
+        {
+          "text": "Meanwhile, toss the cabbage with the mayonnaise, vinegar, and the remaining salt.",
+          "timers": []
+        },
+        {
+          "text": "Serve the patties on the hamburger buns with the cabbage slaw.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/salmon-burgers-with-slaw",
+  "attribution": "Scullery Recipe Library"
+}

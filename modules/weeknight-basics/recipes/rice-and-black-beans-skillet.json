@@ -1,0 +1,61 @@
+{
+  "id": "rice-and-black-beans-skillet",
+  "title": "Rice and Black Beans Skillet",
+  "summary": "Rice steams up with cumin and black beans folded in, and shredded cheese melts through it into a creamy binding.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 1140, "total": 1440 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 cup rice", "amount": "1", "unit": "cup", "item": "rice" },
+        { "text": "1½ cups water", "amount": "1.5", "unit": "cup", "item": "water" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
+        { "text": "1 teaspoon cumin", "amount": "1", "unit": "tsp", "item": "cumin" },
+        { "text": "2 cups canned black beans, drained and rinsed", "amount": "2", "unit": "cup", "item": "black beans" },
+        { "text": "3/4 cup cheese, shredded", "amount": "0.75", "unit": "cup", "item": "cheese", "preparation": "shredded" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the olive oil in a large skillet over medium heat. Add the onion and garlic and cook until the onion softens, 4 to 5 minutes.",
+          "timers": [240]
+        },
+        {
+          "text": "Stir in the rice and cumin and cook over medium heat, stirring, until fragrant, 1 to 2 minutes.",
+          "timers": [60]
+        },
+        {
+          "text": "Pour in the water and the black beans and bring to a boil over high heat, 2 to 3 minutes.",
+          "timers": [120]
+        },
+        {
+          "text": "Reduce the heat to low, cover, and steam until the rice is tender and the water is absorbed, 12 to 15 minutes.",
+          "timers": [720]
+        },
+        {
+          "text": "Stir in the cheese and season with the salt and black pepper.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/rice-and-black-beans-skillet",
+  "attribution": "Scullery Recipe Library"
+}

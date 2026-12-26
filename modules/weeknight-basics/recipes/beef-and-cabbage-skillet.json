@@ -1,0 +1,54 @@
+{
+  "id": "beef-and-cabbage-skillet",
+  "title": "Beef and Cabbage Skillet",
+  "summary": "A very hot skillet browns the beef fast and softens the cabbage just enough that it stays tender-crisp.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 720, "total": 1020 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
+        { "text": "4 cups cabbage, shredded", "amount": "4", "unit": "cup", "item": "cabbage", "preparation": "shredded" },
+        { "text": "2 carrots, sliced", "amount": "2", "item": "carrot", "preparation": "sliced" },
+        { "text": "2 tablespoons vegetable oil", "amount": "2", "unit": "tbsp", "item": "vegetable oil" },
+        { "text": "1 tablespoon fresh ginger, minced", "amount": "1", "unit": "tbsp", "item": "fresh ginger", "preparation": "minced" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
+        { "text": "3 tablespoons soy sauce", "amount": "3", "unit": "tbsp", "item": "soy sauce" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the vegetable oil in a large skillet over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the ground beef and cook over high heat, breaking it apart, until it is browned and reads 160°F, 6 to 8 minutes.",
+          "timers": [360]
+        },
+        {
+          "text": "Drain off any fat, add the cabbage, carrot, fresh ginger, and garlic, and cook over high heat, stirring, until the carrot softens, 4 to 5 minutes.",
+          "timers": [240]
+        },
+        {
+          "text": "Stir in the soy sauce and cook over high heat, tossing, until the cabbage is tender and the sauce coats the beef, 2 to 3 minutes.",
+          "timers": [120]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Chinese",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/beef-and-cabbage-skillet",
+  "attribution": "Scullery Recipe Library"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chicken-fajitas",
+  "title": "Chicken Fajitas",
+  "summary": "The hot skillet chars the peppers and onion at the edges so they sweeten instead of steaming, and the seasoned chicken wraps in warm tortillas.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 900, "cook": 720, "total": 1800 },
+  "ingredientSections": [
+    {
+      "name": "Fajitas",
+      "lines": [
+        { "text": "1 pound chicken breast", "amount": "1", "unit": "lbm", "item": "chicken breast" },
+        { "text": "3 bell peppers, sliced", "amount": "3", "item": "bell peppers", "preparation": "sliced" },
+        { "text": "1 onion, sliced", "amount": "1", "item": "onion", "preparation": "sliced" },
+        { "text": "8 flour tortillas", "amount": "8", "item": "flour tortillas" },
+        { "text": "3 tablespoons olive oil", "amount": "3", "unit": "tbsp", "item": "olive oil" },
+        { "text": "2 teaspoons cumin", "amount": "2", "unit": "tsp", "item": "cumin" },
+        { "text": "1 teaspoon chili powder", "amount": "1", "unit": "tsp", "item": "chili powder" },
+        { "text": "1 lime, cut into wedges", "amount": "1", "item": "lime" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        { "text": "Slice the chicken breast into thin strips. Toss it with 1 tablespoon of the olive oil, the cumin, the chili powder, the salt, and the black pepper.", "timers": [] },
+        { "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add the chicken and cook until deep golden and 165°F in the center, 5 to 7 minutes, then transfer to a plate.", "timers": [300] },
+        { "text": "Add the remaining olive oil, the bell peppers, and the onion to the same pan. Cook over medium-high heat until the peppers char at the edges and soften, 6 to 8 minutes.", "timers": [360] },
+        { "text": "Warm the tortillas in a dry skillet over medium heat, 30 seconds per side. Serve the chicken and the peppers with the tortillas and the lime wedges.", "timers": [30] }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/chicken-fajitas",
+  "attribution": "Scullery Recipe Library"
+}

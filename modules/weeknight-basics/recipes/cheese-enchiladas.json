@@ -1,0 +1,63 @@
+{
+  "id": "cheese-enchiladas",
+  "title": "Cheese Enchiladas",
+  "summary": "Cheese enchiladas: tortillas rolled around cheese, baked under a tomato-chili sauce. Simmering the sauce first thickens it, so the tortillas stay tender instead of turning mushy.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1920, "total": 2520 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "8 flour tortillas", "amount": "8", "item": "flour tortillas" },
+        { "text": "2 cups Monterey Jack cheese, shredded", "amount": "2", "unit": "cup", "item": "Monterey Jack cheese", "preparation": "shredded" },
+        { "text": "2 cups crushed tomatoes", "amount": "2", "unit": "cup", "item": "crushed tomatoes" },
+        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
+        { "text": "1 tablespoon chili powder", "amount": "1", "unit": "tbsp", "item": "chili powder" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 375°F (190°C).",
+          "timers": []
+        },
+        {
+          "text": "Heat the olive oil in a large saucepan over medium heat. Add the onion and garlic and cook until the onion softens, 4 to 5 minutes.",
+          "timers": [240]
+        },
+        {
+          "text": "Stir in the crushed tomatoes and chili powder and simmer over low heat, stirring occasionally, until thickened, 8 to 10 minutes.",
+          "timers": [480]
+        },
+        {
+          "text": "Season the sauce with the salt and spread half of it in a 9-by-13-inch baking dish.",
+          "timers": []
+        },
+        {
+          "text": "Divide the cheese among the flour tortillas, about 1/4 cup each. Roll each tortilla up tightly and set it seam-side down in the dish. Spoon the rest of the sauce over the tortillas.",
+          "timers": []
+        },
+        {
+          "text": "Bake at 375°F until the sauce bubbles and the cheese melts, 20 to 25 minutes.",
+          "timers": [1200]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/cheese-enchiladas",
+  "attribution": "Scullery Recipe Library"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "baked-lemon-herb-cod",
+  "title": "Baked Lemon-Herb Cod",
+  "summary": "High oven heat roasts the thin cod fillets fast, so they turn opaque and moist before the edges dry out.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 720, "total": 1020 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1.5 pounds cod fillets", "amount": "1.5", "unit": "lbm", "item": "cod fillets" },
+        { "text": "2 lemons, cut into wedges", "amount": "2", "item": "lemons", "preparation": "cut into wedges" },
+        { "text": "1 1/2 teaspoons thyme", "amount": "1.5", "unit": "tsp", "item": "thyme" },
+        { "text": "1 1/2 tablespoons olive oil", "amount": "1.5", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 1/2 teaspoons salt", "amount": "1.5", "unit": "tsp", "item": "salt" },
+        { "text": "3/4 teaspoon black pepper", "amount": "0.75", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 400°F (204°C). Pat the cod fillets dry and place them in a baking dish.",
+          "timers": []
+        },
+        {
+          "text": "Season the cod with the salt, black pepper, and thyme, and scatter the lemon wedges over them.",
+          "timers": []
+        },
+        {
+          "text": "Drizzle the olive oil over the cod and bake until it reads 145°F at the thickest point and flakes with a fork, 12 to 15 minutes.",
+          "timers": [720]
+        },
+        {
+          "text": "Serve the cod with the pan juices and lemon wedges.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mediterranean",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/baked-lemon-herb-cod",
+  "attribution": "Scullery Recipe Library"
+}

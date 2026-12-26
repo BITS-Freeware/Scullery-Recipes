@@ -1,0 +1,56 @@
+{
+  "id": "spaghetti-with-garlic-and-olive-oil",
+  "title": "Spaghetti with Garlic and Olive Oil",
+  "summary": "The spaghetti's starchy cooking water loosens the garlic oil into a light sauce that coats every strand, and the Parmesan thickens it.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 300, "cook": 600, "total": 900 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "1 pound spaghetti", "amount": "1", "unit": "lbm", "item": "spaghetti" },
+        { "text": "1/4 cup olive oil", "amount": "0.25", "unit": "cup", "item": "olive oil" },
+        { "text": "4 cloves garlic, minced", "amount": "4", "unit": "clove", "item": "garlic", "preparation": "minced" },
+        { "text": "1/2 cup Parmesan cheese, grated", "amount": "0.5", "unit": "cup", "item": "Parmesan cheese", "preparation": "grated" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of water to a boil over high heat, season it with the salt, and cook the spaghetti until al dente, 8 to 10 minutes.",
+          "timers": [480]
+        },
+        {
+          "text": "Reserve 1 cup of the cooking water, then drain the spaghetti.",
+          "timers": []
+        },
+        {
+          "text": "Meanwhile, heat the olive oil and garlic in a large skillet over medium-low heat until fragrant, 1 to 2 minutes.",
+          "timers": [60]
+        },
+        {
+          "text": "Add the spaghetti to the skillet and toss over low heat with enough of the reserved water to coat, 1 to 2 minutes.",
+          "timers": [60]
+        },
+        {
+          "text": "Stir the Parmesan cheese into the spaghetti and season to taste.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-25",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/spaghetti-with-garlic-and-olive-oil",
+  "attribution": "Scullery Recipe Library"
+}

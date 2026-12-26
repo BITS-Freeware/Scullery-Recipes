@@ -1,0 +1,46 @@
+{
+  "id": "chicken-rice-skillet",
+  "title": "Chicken and Rice Skillet",
+  "summary": "Diced chicken and vegetables cook into rice in one skillet, with the stock flavoring every grain.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1380, "total": 2280 },
+  "ingredientSections": [
+    {
+      "name": "Skillet",
+      "lines": [
+        { "text": "1 pound chicken breast", "amount": "1", "unit": "lbm", "item": "chicken breast" },
+        { "text": "1 cup white rice", "amount": "1", "unit": "cup", "item": "white rice" },
+        { "text": "2 cups chicken stock", "amount": "2", "unit": "cup", "item": "chicken stock" },
+        { "text": "1 onion, sliced", "amount": "1", "item": "onion", "preparation": "sliced" },
+        { "text": "1 bell pepper, sliced", "amount": "1", "item": "bell pepper", "preparation": "sliced" },
+        { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon smoked paprika", "amount": "1", "unit": "tsp", "item": "smoked paprika" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        { "text": "Cut the chicken breast into 1-inch pieces. Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat.", "timers": [] },
+        { "text": "Add the chicken and cook over medium-high heat until deep golden, 5 to 6 minutes, then transfer to a plate.", "timers": [300] },
+        { "text": "Add the remaining olive oil, the onion, and the bell pepper. Cook over medium heat until the onion softens, 4 to 5 minutes.", "timers": [240] },
+        { "text": "Return the chicken with the rice, the smoked paprika, the salt, and the black pepper. Pour in the chicken stock and bring to a boil over high heat, 2 to 3 minutes.", "timers": [120] },
+        { "text": "Reduce the heat to low, cover, and simmer until the rice is tender, the stock is absorbed, and the chicken reads 165°F, 12 to 15 minutes.", "timers": [720] },
+        { "text": "Let stand for 5 minutes off the heat, then fluff with a fork and serve.", "timers": [300] }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": ["dinner"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-24",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/chicken-rice-skillet",
+  "attribution": "Scullery Recipe Library"
+}
