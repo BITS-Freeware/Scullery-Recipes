@@ -3,7 +3,7 @@
   "title": "Chicken Tortilla Soup",
   "summary": "A weeknight soup: chicken and black beans simmer in a cumin-tomato broth, while tortilla strips bake crisp in the oven instead of frying.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 1380, "total": 1980 },
+  "times": { "prep": 600, "cook": 1680, "total": 2280 },
   "ingredientSections": [
     {
       "name": "Ingredients",

@@ -28,8 +28,8 @@ import tarfile
 import tempfile
 import urllib.request
 
-VERSION = "tools-v1"
-SHA256 = "703ced548f60796c04cd11e02e8fe2c4d7ef7fd717f476ed4c9374d50b807721"
+VERSION = "tools-v2"
+SHA256 = "36493307b7f2b5cad958f3db314edd65fbe65622a097cc9ddf991e03586f6878"
 
 NAME = "scullery-library-check"
 URL = (
