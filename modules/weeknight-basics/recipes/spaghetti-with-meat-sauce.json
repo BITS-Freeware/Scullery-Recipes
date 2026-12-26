@@ -10,7 +10,7 @@
       "lines": [
         { "text": "1/2 pound spaghetti", "amount": "0.5", "unit": "lbm", "item": "spaghetti" },
         { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
-        { "text": "28 ounces crushed tomatoes", "amount": "28", "unit": "oz", "item": "crushed tomatoes" },
+        { "text": "28 ounces crushed tomatoes", "amount": "28", "unit": "ozm", "item": "crushed tomatoes" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
         { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
         { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },

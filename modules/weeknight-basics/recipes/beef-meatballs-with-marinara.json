@@ -1,7 +1,7 @@
 {
   "id": "beef-meatballs-with-marinara",
   "title": "Beef Meatballs with Marinara",
-  "summary": "The marinara keeps the meatballs moist through a long bake, so they stay tender instead of drying out in the oven heat.",
+  "summary": "The marinara shields the meatballs from the dry oven heat as they bake, so the beef stays tender.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 900, "cook": 1500, "total": 2400 },
   "ingredientSections": [

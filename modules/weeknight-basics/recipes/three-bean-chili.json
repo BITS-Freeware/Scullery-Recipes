@@ -11,7 +11,7 @@
         { "text": "1 pound ground beef", "amount": "1", "unit": "lbm", "item": "ground beef" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
         { "text": "3 garlic cloves, minced", "amount": "3", "item": "garlic cloves", "preparation": "minced" },
-        { "text": "14.5 ounces canned diced tomatoes", "amount": "14.5", "unit": "oz", "item": "canned diced tomatoes" },
+        { "text": "14.5 ounces canned diced tomatoes", "amount": "14.5", "unit": "ozm", "item": "canned diced tomatoes" },
         { "text": "1 cup canned kidney beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "canned kidney beans" },
         { "text": "1 cup canned pinto beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "canned pinto beans" },
         { "text": "1 cup canned black beans, drained and rinsed", "amount": "1", "unit": "cup", "item": "canned black beans" },

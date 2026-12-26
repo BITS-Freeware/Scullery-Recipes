@@ -1,7 +1,7 @@
 {
   "id": "pan-seared-pork-chops-with-apples",
   "title": "Pan-Seared Pork Chops with Apples",
-  "summary": "Pork chops brown fast in a hot skillet, and taking them out while the apples and onion soften keeps the lean meat from overcooking.",
+  "summary": "Pork chops brown fast in a hot skillet; they come out of the pan while the apples and onion soften, so the lean meat does not overcook.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 600, "cook": 660, "total": 1440 },
   "ingredientSections": [
