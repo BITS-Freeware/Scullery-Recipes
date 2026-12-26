@@ -1,9 +1,9 @@
 {
   "id": "vegetable-frittata",
   "title": "Vegetable Frittata",
-  "summary": "Eggs baked with bell pepper, onion, spinach, cheddar cheese, and parsley until the center reads 160°F.",
+  "summary": "The filled skillet goes from stovetop to oven, so the eggs set gently into thick, even slices instead of scrambling.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 1260, "total": 2160 },
+  "times": { "prep": 600, "cook": 1320, "total": 2220 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -29,12 +29,16 @@
           "timers": []
         },
         {
-          "text": "Heat the olive oil in a large ovenproof skillet over medium heat.",
+          "text": "Heat the olive oil in a 10-inch ovenproof skillet over medium heat.",
           "timers": []
         },
         {
-          "text": "Add the onion, bell pepper, and spinach and cook over medium heat, stirring, until the spinach wilts, 3 to 4 minutes.",
+          "text": "Add the onion and bell pepper and cook over medium heat, stirring, until they soften, 3 to 4 minutes.",
           "timers": [180]
+        },
+        {
+          "text": "Stir in the spinach and cook over medium heat until it wilts, 1 minute.",
+          "timers": [60]
         },
         {
           "text": "Pour the eggs over the vegetables, sprinkle with the cheddar cheese and parsley, and bake until the center reads 160°F, 18 to 22 minutes.",
@@ -47,7 +51,7 @@
       ]
     }
   ],
-  "cuisine": "American",
+  "cuisine": "Italian",
   "categories": ["dinner"],
   "tags": [],
   "provenance": {

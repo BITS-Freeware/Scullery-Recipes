@@ -1,7 +1,7 @@
 {
   "id": "beef-and-cabbage-skillet",
   "title": "Beef and Cabbage Skillet",
-  "summary": "Ground beef simmered with cabbage, carrot, fresh ginger, and soy sauce.",
+  "summary": "A very hot skillet browns the beef fast and softens the cabbage just enough that it stays tender-crisp.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 300, "cook": 720, "total": 1020 },
   "ingredientSections": [

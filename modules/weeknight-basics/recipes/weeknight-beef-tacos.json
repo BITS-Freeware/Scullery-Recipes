@@ -1,7 +1,7 @@
 {
   "id": "weeknight-beef-tacos",
   "title": "Weeknight Beef Tacos",
-  "summary": "Seasoned ground beef in warm corn tortillas with shredded lettuce and cheese.",
+  "summary": "Browning the beef well and then toasting the spices in the same pan builds a deep, quick taco filling.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 600, "cook": 600, "total": 1200 },
   "ingredientSections": [

@@ -1,19 +1,19 @@
 {
   "id": "baked-lemon-herb-cod",
   "title": "Baked Lemon-Herb Cod",
-  "summary": "Cod fillets baked with lemon, thyme, and olive oil until they read 145°F.",
-  "yield": { "amount": "2", "unit": "servings" },
+  "summary": "High oven heat roasts the thin cod fillets fast, so they turn opaque and moist before the edges dry out.",
+  "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 300, "cook": 720, "total": 1020 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "1 pound cod fillets", "amount": "1", "unit": "lbm", "item": "cod fillets" },
-        { "text": "1 lemon, cut into wedges", "amount": "1", "item": "lemon", "preparation": "cut into wedges" },
-        { "text": "1 teaspoon thyme", "amount": "1", "unit": "tsp", "item": "thyme" },
-        { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
-        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
-        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" }
+        { "text": "1.5 pounds cod fillets", "amount": "1.5", "unit": "lbm", "item": "cod fillets" },
+        { "text": "2 lemons, cut into wedges", "amount": "2", "item": "lemons", "preparation": "cut into wedges" },
+        { "text": "1 1/2 teaspoons thyme", "amount": "1.5", "unit": "tsp", "item": "thyme" },
+        { "text": "1 1/2 tablespoons olive oil", "amount": "1.5", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 1/2 teaspoons salt", "amount": "1.5", "unit": "tsp", "item": "salt" },
+        { "text": "3/4 teaspoon black pepper", "amount": "0.75", "unit": "tsp", "item": "black pepper" }
       ]
     }
   ],
@@ -30,7 +30,7 @@
           "timers": []
         },
         {
-          "text": "Drizzle the olive oil over the cod and bake until it reads 145°F and flakes with a fork, 12 to 15 minutes.",
+          "text": "Drizzle the olive oil over the cod and bake until it reads 145°F at the thickest point and flakes with a fork, 12 to 15 minutes.",
           "timers": [720]
         },
         {

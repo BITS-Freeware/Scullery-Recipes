@@ -2,14 +2,14 @@
   "id": "baked-fish-tacos",
   "title": "Baked Fish Tacos",
   "summary": "Baking white fish fillets at 425°F cooks them fast, so they turn tender and flaky instead of drying out. Serve them in warm corn tortillas with a crisp cabbage-lime slaw.",
-  "yield": { "amount": "3", "unit": "servings" },
+  "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 600, "cook": 660, "total": 1260 },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "1 pound white fish fillets", "amount": "1", "unit": "lbm", "item": "white fish fillets" },
-        { "text": "6 corn tortillas", "amount": "6", "item": "corn tortillas" },
+        { "text": "1.5 pounds white fish fillets", "amount": "1.5", "unit": "lbm", "item": "white fish fillets" },
+        { "text": "8 corn tortillas", "amount": "8", "item": "corn tortillas" },
         { "text": "4 cups cabbage, shredded", "amount": "4", "unit": "cup", "item": "cabbage", "preparation": "shredded" },
         { "text": "1 lime, juiced", "amount": "1", "item": "lime", "preparation": "juiced" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },

@@ -1,9 +1,9 @@
 {
   "id": "beef-meatballs-with-marinara",
   "title": "Beef Meatballs with Marinara",
-  "summary": "Beef meatballs baked in marinara sauce, served over pasta.",
+  "summary": "The marinara keeps the meatballs moist through a long bake, so they stay tender instead of drying out in the oven heat.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 900, "cook": 1200, "total": 2100 },
+  "times": { "prep": 900, "cook": 1500, "total": 2400 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -35,8 +35,8 @@
           "timers": []
         },
         {
-          "text": "Bake until the meatballs read 160°F in the center, 18 to 22 minutes.",
-          "timers": [1080]
+          "text": "Bake until the meatballs read 160°F in the center, 25 to 30 minutes.",
+          "timers": [1500]
         },
         {
           "text": "Meanwhile, bring a large pot of water to a boil over high heat. Cook the pasta until tender, 8 to 10 minutes, then drain.",

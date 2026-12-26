@@ -1,7 +1,7 @@
 {
   "id": "chicken-fajitas",
   "title": "Chicken Fajitas",
-  "summary": "Charred bell peppers and onions wrap around seasoned chicken in warm flour tortillas, with lime for brightness.",
+  "summary": "The hot skillet chars the peppers and onion at the edges so they sweeten instead of steaming, and the seasoned chicken wraps in warm tortillas.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 900, "cook": 720, "total": 1800 },
   "ingredientSections": [
@@ -11,7 +11,7 @@
         { "text": "1 pound chicken breast", "amount": "1", "unit": "lbm", "item": "chicken breast" },
         { "text": "3 bell peppers, sliced", "amount": "3", "item": "bell peppers", "preparation": "sliced" },
         { "text": "1 onion, sliced", "amount": "1", "item": "onion", "preparation": "sliced" },
-        { "text": "6 flour tortillas", "amount": "6", "item": "flour tortillas" },
+        { "text": "8 flour tortillas", "amount": "8", "item": "flour tortillas" },
         { "text": "3 tablespoons olive oil", "amount": "3", "unit": "tbsp", "item": "olive oil" },
         { "text": "2 teaspoons cumin", "amount": "2", "unit": "tsp", "item": "cumin" },
         { "text": "1 teaspoon chili powder", "amount": "1", "unit": "tsp", "item": "chili powder" },

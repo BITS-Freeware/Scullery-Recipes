@@ -1,7 +1,7 @@
 {
   "id": "vegetable-fried-rice",
   "title": "Vegetable Fried Rice",
-  "summary": "Day-old rice stir-fried with carrot, bell pepper, egg, and soy sauce until steaming hot.",
+  "summary": "Cold cooked rice has dried out, so a very hot skillet fries it without clumping and toasts the edges of each grain.",
   "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 300, "cook": 300, "total": 600 },
   "ingredientSections": [
