@@ -1,9 +1,9 @@
 {
   "id": "salmon-burgers-with-slaw",
   "title": "Salmon Burgers with Slaw",
-  "summary": "Salmon patties pan-fried until they read 160°F, served with a cabbage slaw.",
+  "summary": "Ground salmon formed into patties gets a brown crust in a hot skillet, and the egg and breadcrumbs hold them together.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 900, "cook": 240, "total": 1140 },
+  "times": { "prep": 900, "cook": 480, "total": 1380 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -14,6 +14,7 @@
         { "text": "1/2 onion, minced", "amount": "0.5", "item": "onion", "preparation": "minced" },
         { "text": "1 clove garlic, minced", "amount": "1", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 tablespoon vegetable oil", "amount": "1", "unit": "tbsp", "item": "vegetable oil" },
+        { "text": "4 hamburger buns", "amount": "4", "item": "hamburger buns" },
         { "text": "4 cups cabbage, shredded", "amount": "4", "unit": "cup", "item": "cabbage", "preparation": "shredded" },
         { "text": "2 tablespoons mayonnaise", "amount": "2", "unit": "tbsp", "item": "mayonnaise" },
         { "text": "1 teaspoon vinegar", "amount": "1", "unit": "tsp", "item": "vinegar" },
@@ -27,7 +28,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Combine the ground salmon, breadcrumbs, egg, onion, garlic, salt, and black pepper in a bowl.",
+          "text": "Combine the ground salmon, breadcrumbs, egg, onion, garlic, half of the salt, and black pepper in a bowl.",
           "timers": []
         },
         {
@@ -39,15 +40,15 @@
           "timers": []
         },
         {
-          "text": "Cook the patties over medium-high heat, turning, until they read 160°F in the center, 4 to 5 minutes per side.",
-          "timers": [240]
+          "text": "Cook the patties over medium-high heat, flipping once, until the center reads 160°F, 8 to 10 minutes.",
+          "timers": [480]
         },
         {
-          "text": "Meanwhile, toss the cabbage with the mayonnaise, vinegar, and salt.",
+          "text": "Meanwhile, toss the cabbage with the mayonnaise, vinegar, and the remaining salt.",
           "timers": []
         },
         {
-          "text": "Serve the patties with the cabbage slaw.",
+          "text": "Serve the patties on the hamburger buns with the cabbage slaw.",
           "timers": []
         }
       ]

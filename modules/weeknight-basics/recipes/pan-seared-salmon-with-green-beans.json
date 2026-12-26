@@ -1,9 +1,9 @@
 {
   "id": "pan-seared-salmon-with-green-beans",
   "title": "Pan-Seared Salmon with Green Beans",
-  "summary": "Salmon fillets seared with green beans and lemon until the salmon reads 145°F.",
+  "summary": "A hot skillet sets a brown crust on the salmon fast, and the green beans cook first so they stay tender-crisp beside it.",
   "yield": { "amount": "2", "unit": "servings" },
-  "times": { "prep": 600, "cook": 540, "total": 1140 },
+  "times": { "prep": 600, "cook": 660, "total": 1260 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -22,7 +22,7 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Season the salmon fillets with the salt and black pepper.",
+          "text": "Season the salmon fillets with half of the salt and all of the black pepper.",
           "timers": []
         },
         {
@@ -30,15 +30,19 @@
           "timers": []
         },
         {
-          "text": "Add the green beans and cook over medium-high heat, turning, until tender and browned in spots, 5 to 7 minutes.",
+          "text": "Add the green beans and the remaining salt and cook over medium-high heat, turning, until tender and browned in spots, 5 to 7 minutes.",
           "timers": [300]
         },
         {
-          "text": "Push the green beans to one side of the skillet. Add the salmon and cook over medium-high heat until it reads 145°F in the thickest part, 3 to 4 minutes per side.",
-          "timers": [180]
+          "text": "Transfer the green beans to a plate and set them aside.",
+          "timers": []
         },
         {
-          "text": "Squeeze the lemon over the salmon and serve.",
+          "text": "Add the salmon to the skillet and cook over medium-high heat, flipping once, until the center reads 145°F, 6 to 8 minutes.",
+          "timers": [360]
+        },
+        {
+          "text": "Squeeze the lemon over the salmon and serve with the green beans.",
           "timers": []
         }
       ]

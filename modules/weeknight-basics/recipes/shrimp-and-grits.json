@@ -1,8 +1,8 @@
 {
   "id": "shrimp-and-grits",
   "title": "Shrimp and Grits",
-  "summary": "Shrimp seared in butter over creamy stone-ground grits.",
-  "yield": { "amount": "2", "unit": "servings" },
+  "summary": "Shrimp sear in just a few minutes over hot butter, so they stay tender on a bed of slow-cooked, creamy grits.",
+  "yield": { "amount": "4", "unit": "servings" },
   "times": { "prep": 300, "cook": 1500, "total": 1800 },
   "ingredientSections": [
     {
@@ -11,6 +11,7 @@
         { "text": "1 pound shrimp, peeled and deveined", "amount": "1", "unit": "lbm", "item": "shrimp", "preparation": "peeled and deveined" },
         { "text": "1 cup grits", "amount": "1", "unit": "cup", "item": "grits" },
         { "text": "2 cups milk", "amount": "2", "unit": "cup", "item": "milk" },
+        { "text": "2 cups water", "amount": "2", "unit": "cup", "item": "water" },
         { "text": "2 tablespoons butter", "amount": "2", "unit": "tbsp", "item": "butter" },
         { "text": "2 cloves garlic, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
         { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
@@ -23,15 +24,15 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Pour the milk into a medium saucepan and bring to a simmer over medium heat, 3 to 4 minutes.",
+          "text": "Pour the milk and water into a medium saucepan and bring to a simmer over medium heat, 3 to 4 minutes.",
           "timers": [180]
         },
         {
-          "text": "Whisk in the stone-ground grits and cook over low heat, stirring, until thick and creamy, 20 to 25 minutes.",
+          "text": "Whisk in the grits and cook over low heat, stirring, until thick and creamy, 20 to 25 minutes.",
           "timers": [1200]
         },
         {
-          "text": "Season the shrimp with the salt and black pepper. Heat the butter in a large skillet over medium-high heat.",
+          "text": "Season the shrimp with half of the salt and half of the black pepper. Heat the butter in a large skillet over medium-high heat.",
           "timers": []
         },
         {
@@ -39,7 +40,7 @@
           "timers": [120]
         },
         {
-          "text": "Season the grits with the salt and black pepper, spoon them into bowls, and top with the shrimp.",
+          "text": "Season the grits with the remaining salt and black pepper, spoon them into bowls, and top with the shrimp.",
           "timers": []
         }
       ]
