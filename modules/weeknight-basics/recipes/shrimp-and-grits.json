@@ -3,7 +3,7 @@
   "title": "Shrimp and Grits",
   "summary": "Shrimp sear in just a few minutes over hot butter, so they stay tender on a bed of slow-cooked, creamy grits.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 300, "cook": 1500, "total": 1800 },
+  "times": { "prep": 300, "cook": 1620, "total": 1920 },
   "ingredientSections": [
     {
       "name": "Ingredients",
@@ -24,8 +24,8 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Pour the milk and water into a medium saucepan and bring to a simmer over medium heat, 3 to 4 minutes.",
-          "timers": [180]
+          "text": "Pour the milk and water into a medium saucepan and bring to a simmer over medium heat, 8 to 10 minutes.",
+          "timers": [480]
         },
         {
           "text": "Whisk in the grits and cook over low heat, stirring, until thick and creamy, 20 to 25 minutes.",

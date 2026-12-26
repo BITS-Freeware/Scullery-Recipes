@@ -8,7 +8,7 @@
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "1 cup rice", "amount": "1", "unit": "cup", "item": "rice" },
+        { "text": "1 cup white rice", "amount": "1", "unit": "cup", "item": "white rice" },
         { "text": "1½ cups water", "amount": "1.5", "unit": "cup", "item": "water" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },

@@ -28,7 +28,7 @@
         { "text": "Slice the chicken breast into thin strips. Toss it with 1 tablespoon of the olive oil, the cumin, the chili powder, the salt, and the black pepper.", "timers": [] },
         { "text": "Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add the chicken and cook until deep golden and 165°F in the center, 5 to 7 minutes, then transfer to a plate.", "timers": [300] },
         { "text": "Add the remaining olive oil, the bell peppers, and the onion to the same pan. Cook over medium-high heat until the peppers char at the edges and soften, 6 to 8 minutes.", "timers": [360] },
-        { "text": "Warm the tortillas in a dry skillet over medium heat, 30 seconds per side. Serve the chicken and the peppers with the tortillas and the lime wedges.", "timers": [30] }
+        { "text": "Warm the tortillas in a dry skillet over medium heat until pliable, 30 seconds per side. Serve the chicken and the peppers with the tortillas and the lime wedges.", "timers": [30] }
       ]
     }
   ],

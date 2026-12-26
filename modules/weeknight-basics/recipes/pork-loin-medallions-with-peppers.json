@@ -3,7 +3,7 @@
   "title": "Pork Loin Medallions with Peppers",
   "summary": "Lean pork loin dries out if it cooks while the vegetables soften, so the medallions sear first, wait on a plate, and come back at the end.",
   "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 600, "total": 1380 },
+  "times": { "prep": 600, "cook": 720, "total": 1500 },
   "ingredientSections": [
     {
       "name": "Ingredients",

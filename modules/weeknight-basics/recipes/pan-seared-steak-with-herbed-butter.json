@@ -3,7 +3,7 @@
   "title": "Pan-Seared Steak with Herbed Butter",
   "summary": "High heat browns the outside of the steak fast so the center stays tender, and spooning herbed butter over it seasons the crust without extra cooking.",
   "yield": { "amount": "2", "unit": "servings" },
-  "times": { "prep": 300, "cook": 300, "total": 900 },
+  "times": { "prep": 300, "cook": 480, "total": 1080 },
   "ingredientSections": [
     {
       "name": "Ingredients",

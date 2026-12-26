@@ -9,7 +9,6 @@
       "name": "Ingredients",
       "lines": [
         { "text": "3 cups canned white beans, drained and rinsed", "amount": "3", "unit": "cup", "item": "canned white beans" },
-        { "text": "2 cups spinach", "amount": "2", "unit": "cup", "item": "spinach" },
         { "text": "5 ounces baby spinach", "amount": "5", "unit": "ozm", "item": "baby spinach" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
         { "text": "2 tablespoons olive oil", "amount": "2", "unit": "tbsp", "item": "olive oil" },
@@ -30,7 +29,7 @@
           "timers": [180]
         },
         {
-          "text": "Add the white beans, the spinach, and the chicken stock and bring to a simmer over medium heat.",
+          "text": "Add the white beans and the chicken stock and bring to a simmer over medium heat.",
           "timers": []
         },
         {

@@ -8,7 +8,7 @@
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "3 cups chickpeas, drained and rinsed", "amount": "3", "unit": "cup", "item": "chickpeas" },
+        { "text": "3 cups canned chickpeas, drained and rinsed", "amount": "3", "unit": "cup", "item": "canned chickpeas" },
         { "text": "1 1/2 cups coconut milk", "amount": "1.5", "unit": "cup", "item": "coconut milk" },
         { "text": "1 tablespoon olive oil", "amount": "1", "unit": "tbsp", "item": "olive oil" },
         { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
