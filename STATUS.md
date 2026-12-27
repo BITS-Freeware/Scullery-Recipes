@@ -1,6 +1,6 @@
 # Scullery Recipe Library: status
 
-Last updated 2026-12-26. This file records the library's current state: what is done, what is in progress, and what is blocked.
+Last updated 2026-12-27. This file records the library's current state: what is done, what is in progress, and what is blocked.
 
 ## Setup phase
 
@@ -20,11 +20,11 @@ The setup phase builds the checks, tests, schemas, and CI before any module reci
 
 ## Modules
 
-The pilot (Weeknight Basics) is in review: the maintainer's first review asked for fixes (23 recipes, module metadata, and headnotes), and every fix is now committed and pushed on agent/weeknight-basics. The tracking issue lists all 30 recipes, and pull request #40 carries the module. It waits on the maintainer's re-review and approval before it merges.
+The pilot (Weeknight Basics) is merged, with all 30 recipes (pull request #40). The next modules follow the roadmap's build order.
 
 | Module | State | Recipes | Notes |
 | --- | --- | --- | --- |
-| Weeknight Basics (pilot) | in review, fixes pushed | 30 | All review fixes are committed and pushed on agent/weeknight-basics; pull request #40 waits on the maintainer's re-review and approval before it merges |
+| Weeknight Basics (pilot) | merged | 30 | Merged in pull request #40. Not yet kitchen-tested. |
 | All other modules | planned | — | See the roadmap's prioritized module list |
 
 ## Needs the maintainer
