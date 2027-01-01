@@ -1,0 +1,108 @@
+{
+  "id": "roasted-fennel-with-orange",
+  "title": "Roasted Fennel with Orange",
+  "summary": "Fennel wedges roast until caramelized at the edges, dressed with orange juice, olive oil, and oregano.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 1500,
+    "total": 1800
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 large fennel bulbs, cut into wedges",
+          "amount": "2",
+          "item": "fennel",
+          "preparation": "cut into wedges"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 orange, juiced",
+          "amount": "1",
+          "item": "orange",
+          "preparation": "juiced"
+        },
+        {
+          "text": "1 tablespoon lemon juice",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "lemon juice"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 425\u00b0F (218\u00b0C) and line a rimmed baking sheet with parchment paper.",
+          "timers": []
+        },
+        {
+          "text": "Toss the fennel wedges with the olive oil, the orange juice, the lemon juice, the oregano, the salt, and the pepper on the prepared sheet.",
+          "timers": []
+        },
+        {
+          "text": "Spread the fennel in an even layer and roast at 425\u00b0F until caramelized at the edges and tender when pierced, 25 to 30 minutes.",
+          "timers": [
+            1500
+          ]
+        },
+        {
+          "text": "Scatter the parsley over the top and serve the fennel warm.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "side dish"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/roasted-fennel-with-orange",
+  "attribution": "Scullery Recipe Library"
+}
