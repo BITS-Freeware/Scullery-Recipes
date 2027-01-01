@@ -16,7 +16,7 @@
       "name": "Ingredients",
       "lines": [
         {
-          "text": "2 and 1/4 cups all-purpose flour",
+          "text": "2 1/4 cups all-purpose flour",
           "amount": "2.25",
           "item": "all-purpose flour",
           "unit": "cup"
@@ -63,18 +63,6 @@
           "unit": "cup"
         },
         {
-          "text": "1/2 cup butterscotch chips",
-          "amount": "0.5",
-          "item": "butterscotch chips",
-          "unit": "cup"
-        },
-        {
-          "text": "1 teaspoon instant coffee granules",
-          "amount": "1",
-          "item": "instant coffee",
-          "unit": "tsp"
-        },
-        {
           "text": "1/2 teaspoon salt",
           "amount": "0.5",
           "item": "salt",
@@ -104,7 +92,7 @@
           "timers": []
         },
         {
-          "text": "Stir in the flour mixture, the chocolate chips, the butterscotch chips, the instant coffee, and the salt until just combined.",
+          "text": "Stir in the flour mixture, the chocolate chips, and the salt until just combined.",
           "timers": []
         },
         {
