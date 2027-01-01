@@ -22,7 +22,7 @@
           "item": "linguine"
         },
         {
-          "text": "2 pounds live clams, scrubbed",
+          "text": "2 pounds clams, scrubbed",
           "amount": "2",
           "unit": "lbm",
           "item": "clams",
@@ -35,7 +35,7 @@
           "item": "dry white wine"
         },
         {
-          "text": "3 garlic cloves, thinly sliced",
+          "text": "3 cloves garlic, thinly sliced",
           "amount": "3",
           "unit": "clove",
           "item": "garlic",
