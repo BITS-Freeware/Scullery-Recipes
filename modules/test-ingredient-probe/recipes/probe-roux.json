@@ -1,0 +1,86 @@
+{
+  "id": "probe-roux",
+  "title": "Probe Roux",
+  "summary": "A probe recipe that asks whether the tree reads a roux and a milk thickening.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 300,
+    "total": 900
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "3 tablespoons butter",
+          "amount": "3",
+          "item": "butter",
+          "unit": "tbsp"
+        },
+        {
+          "text": "3 tablespoons flour",
+          "amount": "3",
+          "item": "flour",
+          "unit": "tbsp"
+        },
+        {
+          "text": "2 cups milk",
+          "amount": "2",
+          "item": "milk",
+          "unit": "cup"
+        },
+        {
+          "text": "1/4 teaspoon salt",
+          "amount": "0.25",
+          "item": "salt",
+          "unit": "tsp"
+        },
+        {
+          "text": "1/8 teaspoon white pepper",
+          "amount": "0.125",
+          "item": "white pepper",
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Melt the butter in a medium saucepan over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Whisk in the flour and cook over medium heat, stirring constantly, until the roux is pale and smells nutty, 2 to 3 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Whisking constantly, pour in the milk in a slow stream and bring to a simmer over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium heat, stirring, until the sauce thickens enough to coat the back of a spoon, 3 to 4 minutes, then season with the salt and white pepper.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "International",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-roux",
+  "attribution": "Scullery Recipe Library"
+}

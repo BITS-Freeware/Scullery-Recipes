@@ -25,6 +25,7 @@ The pilot (Weeknight Basics) is merged, with all 30 recipes (pull request #40). 
 | Module | State | Recipes | Notes |
 | --- | --- | --- | --- |
 | Weeknight Basics (pilot) | merged | 30 | Merged in pull request #40. Not yet kitchen-tested. |
+| Kitchen Foundations | drafting | 30 | Tracking issue #44 lists the planned recipes; branch agent/kitchen-foundations. Ingredients are being checked against the current tree before the first batch. |
 | All other modules | planned | — | See the roadmap's prioritized module list |
 
 ## Needs the maintainer
@@ -33,7 +34,9 @@ None yet.
 
 ## Needs Scullery
 
-None yet. Tier 2 accepts the firm-yolk cue for whole eggs. The serial-comma script flags eight lines already on main (two in STYLE.md, six in docs/ROADMAP.md); the writing check lints the pull request body, not the tree, so nothing is blocked, and both files are Scullery-owned. One is a genuine missing serial comma ("chili oil, garlic confit, some chimichurri and pesto"); the jalapeños line is the house food-line format the script reads as a list.
+- 2026-12-28: Kitchen Foundations (module 2) needs tree nodes the current ingredient tree lacks: bones (chicken, beef, and fish bones for the stock recipes) and roux (white and brown, for the mother sauces). The tree has no bone node at all and no roux node; it does read stock, chicken stock, beef stock, fish stock, vegetable stock, and bone broth, and it reads the vegetable and dairy terms the sauces need. A probe module (modules/test-ingredient-probe, removed once the answer lands) asks Tier 2 whether the binary's reader accepts any phrasing for these terms; until then the Stocks and Mother Sauces half of the module is blocked. The vinaigrettes, rice, beans, and eggs half needs no new nodes and is unblocked.
+
+Earlier notes, still open context: Tier 2 accepts the firm-yolk cue for whole eggs. The serial-comma script flags eight lines already on main (two in STYLE.md, six in docs/ROADMAP.md); the writing check lints the pull request body, not the tree, so nothing is blocked, and both files are Scullery-owned. One is a genuine missing serial comma ("chili oil, garlic confit, some chimichurri and pesto"); the jalapeños line is the house food-line format the script reads as a list.
 
 ## Last activity
 

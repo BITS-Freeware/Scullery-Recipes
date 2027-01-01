@@ -1,0 +1,17 @@
+{
+  "id": "cc.scullery.library.test-ingredient-probe",
+  "version": "0.1.0",
+  "title": "Test Ingredient Probe",
+  "description": "A temporary probe module that asks whether the ingredient tree can read the terms the Kitchen Foundations module needs. It carries no library value and is removed once the answer lands.",
+  "languages": [
+    "en"
+  ],
+  "authors": [
+    "Scullery Recipe Library"
+  ],
+  "publisher": "Bristlecone IT Services",
+  "license": "CC0-1.0",
+  "attribution": "Scullery Recipe Library (scullery.cc)",
+  "homepage": "https://scullery.cc/library/test-ingredient-probe",
+  "minTaxonomyVersion": 1
+}
