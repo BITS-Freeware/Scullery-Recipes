@@ -1,0 +1,109 @@
+{
+  "id": "roasted-broccolini-with-chili",
+  "title": "Roasted Broccolini with Chili",
+  "summary": "Broccolini roasted until the stems char at the edges, tossed with chili, garlic, and lemon.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 900,
+    "total": 1200
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 pound broccolini, trimmed",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "broccolini",
+          "preparation": "trimmed"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "2 garlic cloves, minced",
+          "amount": "2",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1/2 teaspoon red pepper flakes",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "red pepper flakes"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1 lemon, cut into wedges",
+          "amount": "1",
+          "item": "lemon"
+        },
+        {
+          "text": "2 tablespoons parmesan cheese, grated",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "parmesan",
+          "preparation": "grated"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 425\u00b0F (218\u00b0C) and line a rimmed baking sheet with parchment paper.",
+          "timers": []
+        },
+        {
+          "text": "Toss the broccolini with the olive oil, the garlic, the red pepper flakes, the salt, and the pepper on the prepared sheet.",
+          "timers": []
+        },
+        {
+          "text": "Spread the broccolini in an even layer and roast at 425\u00b0F until the stems char at the edges and the florets are tender, 12 to 15 minutes.",
+          "timers": [
+            720
+          ]
+        },
+        {
+          "text": "Squeeze the lemon over the broccolini, scatter the parmesan over the top, and serve.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "side dish"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/roasted-broccolini-with-chili",
+  "attribution": "Scullery Recipe Library"
+}

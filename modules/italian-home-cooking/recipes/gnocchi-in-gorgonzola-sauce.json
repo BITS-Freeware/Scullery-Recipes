@@ -1,0 +1,118 @@
+{
+  "id": "gnocchi-in-gorgonzola-sauce",
+  "title": "Gnocchi in Gorgonzola Sauce",
+  "summary": "Potato gnocchi boiled until they float, tossed in a melted gorgonzola cream sauce with cracked pepper.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 480,
+    "total": 1080
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 pound potato gnocchi",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "potato gnocchi"
+        },
+        {
+          "text": "4 ounces gorgonzola cheese, crumbled",
+          "amount": "4",
+          "unit": "ozm",
+          "item": "gorgonzola",
+          "preparation": "crumbled"
+        },
+        {
+          "text": "3/4 cup heavy cream",
+          "amount": "0.75",
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "text": "2 tablespoons unsalted butter",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "1/4 teaspoon ground black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped walnuts",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "walnuts",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of salted water to a boil over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Melt the butter in a large skillet over medium-low heat, add the gorgonzola, and cook, stirring, until it melts into the cream, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Pour in the heavy cream and cook over medium-low heat, stirring, until the sauce thickens enough to coat the back of a spoon, 3 to 4 minutes.",
+          "timers": [
+            180
+          ]
+        },
+        {
+          "text": "Cook the gnocchi over high heat in the boiling water until they float to the surface, 2 to 3 minutes, then drain.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Add the drained gnocchi to the skillet and toss over low heat until coated, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Season with the black pepper, scatter the walnuts and the parsley over the top, and serve the gnocchi divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/gnocchi-in-gorgonzola-sauce",
+  "attribution": "Scullery Recipe Library"
+}
