@@ -25,6 +25,7 @@ The pilot (Weeknight Basics) is merged, with all 30 recipes (pull request #40). 
 | Module | State | Recipes | Notes |
 | --- | --- | --- | --- |
 | Weeknight Basics (pilot) | merged | 30 | Merged in pull request #40. Not yet kitchen-tested. |
+| Italian Home Cooking | drafting | 35 | Tracking issue #48 lists the planned recipes; branch agent/italian-home-cooking. The ingredient-tree probe (pull request #46) confirmed its ingredients read. Kitchen Foundations (#45), German Classics, and Mexican Home Cooking (#47) are blocked on tree gaps. |
 | All other modules | planned | — | See the roadmap's prioritized module list |
 
 ## Needs the maintainer
