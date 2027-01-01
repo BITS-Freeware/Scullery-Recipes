@@ -16,9 +16,9 @@
       "name": "Ingredients",
       "lines": [
         {
-          "text": "1 large fennel bulb, shaved",
+          "text": "1 large fennel bulb",
           "amount": "1",
-          "item": "fennel",
+          "item": "fennel bulb",
           "preparation": "shaved"
         },
         {
@@ -40,7 +40,7 @@
           "item": "lemon juice"
         },
         {
-          "text": "1/2 cup parmesan cheese, shaved",
+          "text": "1/2 cup parmesan cheese",
           "amount": "0.5",
           "unit": "cup",
           "item": "parmesan",

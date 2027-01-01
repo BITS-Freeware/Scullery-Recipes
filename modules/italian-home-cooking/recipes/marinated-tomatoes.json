@@ -2,20 +2,69 @@
   "id": "marinated-tomatoes",
   "title": "Marinated Tomatoes",
   "summary": "Tomatoes marinate in olive oil, oregano, and garlic until the edges soften and the oil turns red.",
-  "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 0, "total": 3600 },
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 0,
+    "total": 3600
+  },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "1 pound cherry tomatoes", "amount": "1", "unit": "lbm", "item": "cherry tomatoes" },
-        { "text": "1/4 cup olive oil", "amount": "0.25", "unit": "cup", "item": "olive oil" },
-        { "text": "2 garlic cloves, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
-        { "text": "1 teaspoon dried oregano", "amount": "1", "unit": "tsp", "item": "dried oregano" },
-        { "text": "1 tablespoon red wine vinegar", "amount": "1", "unit": "tbsp", "item": "red wine vinegar" },
-        { "text": "1/2 teaspoon salt", "amount": "0.5", "unit": "tsp", "item": "salt" },
-        { "text": "1/4 teaspoon black pepper", "amount": "0.25", "unit": "tsp", "item": "black pepper" },
-        { "text": "1/4 cup chopped basil leaves", "amount": "0.25", "unit": "cup", "item": "basil", "preparation": "chopped" }
+        {
+          "text": "1 pound cherry tomatoes",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "cherry tomatoes"
+        },
+        {
+          "text": "1/4 cup olive oil",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "text": "2 cloves garlic, minced",
+          "amount": "2",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "text": "1 tablespoon red wine vinegar",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "red wine vinegar"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped basil leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "basil",
+          "preparation": "chopped"
+        }
       ]
     }
   ],
@@ -37,13 +86,17 @@
         },
         {
           "text": "Let the tomatoes marinate at room temperature for at least 1 hour, then scatter the basil over the top and serve.",
-          "timers": [3600]
+          "timers": [
+            3600
+          ]
         }
       ]
     }
   ],
   "cuisine": "Italian",
-  "categories": ["side dish"],
+  "categories": [
+    "side dish"
+  ],
   "tags": [],
   "provenance": {
     "written": "2026-12-28",
