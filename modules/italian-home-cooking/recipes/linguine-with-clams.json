@@ -25,7 +25,8 @@
           "text": "2 pounds live clams, scrubbed",
           "amount": "2",
           "unit": "lbm",
-          "item": "clams"
+          "item": "clams",
+          "preparation": "scrubbed"
         },
         {
           "text": "1/2 cup dry white wine",

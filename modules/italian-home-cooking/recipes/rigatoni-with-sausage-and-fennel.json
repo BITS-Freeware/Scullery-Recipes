@@ -25,7 +25,8 @@
           "text": "1 pound Italian sausage, casings removed",
           "amount": "1",
           "unit": "lbm",
-          "item": "Italian sausage"
+          "item": "Italian sausage",
+          "preparation": "casings removed"
         },
         {
           "text": "1 large fennel bulb, thinly sliced",
