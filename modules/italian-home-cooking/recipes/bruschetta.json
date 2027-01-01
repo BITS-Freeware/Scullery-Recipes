@@ -1,0 +1,56 @@
+{
+  "id": "bruschetta",
+  "title": "Bruschetta",
+  "summary": "Grilled bread rubbed with garlic, topped with tomatoes marinated in olive oil, oregano, and basil.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 600, "total": 1200 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "8 slices Italian bread, cut diagonally", "amount": "8", "item": "Italian bread", "preparation": "cut diagonally" },
+        { "text": "1 pound cherry tomatoes, halved", "amount": "1", "unit": "lbm", "item": "cherry tomatoes", "preparation": "halved" },
+        { "text": "2 garlic cloves, minced", "amount": "2", "unit": "clove", "item": "garlic", "preparation": "minced" },
+        { "text": "3 tablespoons olive oil", "amount": "3", "unit": "tbsp", "item": "olive oil" },
+        { "text": "1 teaspoon dried oregano", "amount": "1", "unit": "tsp", "item": "dried oregano" },
+        { "text": "1/4 cup chopped basil leaves", "amount": "0.25", "unit": "cup", "item": "basil", "preparation": "chopped" },
+        { "text": "1/2 teaspoon salt", "amount": "0.5", "unit": "tsp", "item": "salt" },
+        { "text": "1/4 teaspoon black pepper", "amount": "0.25", "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Combine the tomatoes, 2 tablespoons of the olive oil, the oregano, half the basil, the salt, and the pepper in a bowl and let them sit 10 minutes.",
+          "timers": [600]
+        },
+        {
+          "text": "Grill the bread slices on a grill over medium-high heat until charred at the edges, 1 to 2 minutes per side.",
+          "timers": [60]
+        },
+        {
+          "text": "Rub the hot bread with the remaining garlic on both sides, then drizzle with the remaining olive oil.",
+          "timers": []
+        },
+        {
+          "text": "Spoon the tomato mixture over the bread, scatter the remaining basil over the top, and serve the bruschetta right away.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": ["appetizer"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/bruschetta",
+  "attribution": "Scullery Recipe Library"
+}

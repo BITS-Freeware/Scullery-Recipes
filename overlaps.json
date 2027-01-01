@@ -1,14 +1,65 @@
 [
   {
-    "pair": ["italian-home-cooking/minestrone", "italian-home-cooking/ribollita"],
+    "pair": [
+      "italian-home-cooking/minestrone",
+      "italian-home-cooking/ribollita"
+    ],
     "reason": "Two distinct Italian soups that share a soffritto base: minestrone is a vegetable soup with two beans, zucchini, kale, small pasta, and parmesan; ribollita is a Tuscan bread soup thickened with stale bread and kale, with one bean and no pasta. The overlap is the shared mirepoix, not the dish."
   },
   {
-    "pair": ["italian-home-cooking/minestrone", "italian-home-cooking/pasta-e-fagioli"],
+    "pair": [
+      "italian-home-cooking/minestrone",
+      "italian-home-cooking/pasta-e-fagioli"
+    ],
     "reason": "Two distinct Italian soups that share a soffritto base: minestrone is a vegetable soup with two beans, zucchini, kale, and parmesan; pasta e fagioli is a bean-and-pasta soup built on one bean and small pasta, with no zucchini, kale, or parmesan. The overlap is the shared mirepoix, not the dish."
   },
   {
-    "pair": ["italian-home-cooking/ribollita", "italian-home-cooking/pasta-e-fagioli"],
+    "pair": [
+      "italian-home-cooking/ribollita",
+      "italian-home-cooking/pasta-e-fagioli"
+    ],
     "reason": "Two distinct Italian soups that share a soffritto base: ribollita is a Tuscan bread soup thickened with stale bread and kale, with no pasta; pasta e fagioli is a bean-and-pasta soup with small pasta and no bread or kale. The overlap is the shared mirepoix, not the dish."
+  },
+  {
+    "pair": [
+      "italian-home-cooking/tomato-basil-sauce",
+      "italian-home-cooking/pasta-al-pomodoro"
+    ],
+    "reason": "The tomato basil sauce is the base for pasta al pomodoro, which adds spaghetti and pasta water to it. The sauce alone is a jar's-worth of base; the dish is the finished pasta. They overlap because one is the other's foundation."
+  },
+  {
+    "pair": [
+      "italian-home-cooking/tomato-basil-sauce",
+      "italian-home-cooking/baked-ziti"
+    ],
+    "reason": "The tomato basil sauce is the base for baked ziti, which layers it with ziti, ricotta, and cheeses. The sauce alone is the foundation; the dish is the baked assembly."
+  },
+  {
+    "pair": [
+      "italian-home-cooking/tomato-basil-sauce",
+      "italian-home-cooking/eggplant-parmigiana"
+    ],
+    "reason": "The tomato basil sauce is the base for eggplant parmigiana, which layers it with fried eggplant, mozzarella, and parmesan. The sauce alone is the foundation; the dish is the baked assembly."
+  },
+  {
+    "pair": [
+      "italian-home-cooking/marinated-tomatoes",
+      "italian-home-cooking/bruschetta"
+    ],
+    "reason": "Bruschetta tops grilled bread with a marinated tomato mixture close to marinated tomatoes, then adds the bread and the garlic rub. The two share the tomato marinade; the dishes are different (a topping versus a salad)."
+  },
+  {
+    "pair": [
+      "italian-home-cooking/pesto-genovese",
+      "italian-home-cooking/baked-ziti"
+    ],
+    "reason": "Pesto genovese is a standalone sauce; baked ziti shares its parmesan, garlic, and olive oil but is a baked pasta dish. The overlap is the shared pantry staples, not the dish."
+  },
+  {
+    "pair": [
+      "italian-home-cooking/pesto-genovese",
+      "italian-home-cooking/eggplant-parmigiana"
+    ],
+    "reason": "Pesto genovese is a standalone sauce; eggplant parmigiana shares its parmesan and olive oil but is a baked eggplant dish. The overlap is the shared pantry staples, not the dish."
   }
 ]

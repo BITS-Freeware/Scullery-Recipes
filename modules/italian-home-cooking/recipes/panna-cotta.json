@@ -1,0 +1,122 @@
+{
+  "id": "panna-cotta",
+  "title": "Panna Cotta",
+  "summary": "Cream set gently with gelatin, chilled until it wobbles, and served with a bright berry sauce.",
+  "yield": {
+    "amount": "6",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 600,
+    "total": 25200
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 1/4 cups heavy cream",
+          "amount": "2.25",
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "text": "1/2 cup whole milk",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "whole milk"
+        },
+        {
+          "text": "1/2 cup sugar",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "sugar"
+        },
+        {
+          "text": "1 packet unflavored gelatin",
+          "amount": "1",
+          "item": "unflavored gelatin"
+        },
+        {
+          "text": "1 teaspoon vanilla extract",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "vanilla"
+        },
+        {
+          "text": "1 cup raspberries",
+          "amount": "1",
+          "unit": "cup",
+          "item": "raspberries"
+        },
+        {
+          "text": "2 tablespoons powdered sugar",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "powdered sugar"
+        },
+        {
+          "text": "1 teaspoon lemon juice",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "lemon juice"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Sprinkle the gelatin over 2 tablespoons of the cold cream in a small bowl and let it soften, 5 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Warm the remaining cream, the milk, and the sugar in a saucepan over medium heat, stirring, until the sugar dissolves. The mixture should steam but not boil, 4 to 5 minutes.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Take the saucepan off the heat, whisk in the gelatin mixture until it dissolves, then stir in the vanilla.",
+          "timers": []
+        },
+        {
+          "text": "Pour the cream into six ramekins or small dishes and cover them.",
+          "timers": []
+        },
+        {
+          "text": "Refrigerate until set, at least 4 hours or overnight.",
+          "timers": [
+            14400
+          ]
+        },
+        {
+          "text": "Mash the raspberries with the powdered sugar and the lemon juice in a small bowl until saucy.",
+          "timers": []
+        },
+        {
+          "text": "Run a knife around each panna cotta to loosen it, invert onto plates, and spoon the berry sauce over the top.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dessert"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/panna-cotta",
+  "attribution": "Scullery Recipe Library"
+}
