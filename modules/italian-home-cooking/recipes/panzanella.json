@@ -1,0 +1,57 @@
+{
+  "id": "panzanella",
+  "title": "Panzanella",
+  "summary": "Stale bread soaked in vinegar and olive oil, folded with tomatoes, cucumber, and onion into a thick Tuscan bread salad.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 900, "cook": 0, "total": 3600 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "4 cups stale bread, torn", "amount": "4", "unit": "cup", "item": "stale bread" },
+        { "text": "1 pound cherry tomatoes, halved", "amount": "1", "unit": "lbm", "item": "cherry tomatoes", "preparation": "halved" },
+        { "text": "1 cucumber, sliced", "amount": "1", "item": "cucumber", "preparation": "sliced" },
+        { "text": "1/2 red onion, thinly sliced", "amount": "0.5", "item": "red onion", "preparation": "thinly sliced" },
+        { "text": "1/4 cup red wine vinegar", "amount": "0.25", "unit": "cup", "item": "red wine vinegar" },
+        { "text": "1/3 cup olive oil", "amount": "0.33", "unit": "cup", "item": "olive oil" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/4 teaspoon black pepper", "amount": "0.25", "unit": "tsp", "item": "black pepper" },
+        { "text": "1/4 cup chopped basil leaves", "amount": "0.25", "unit": "cup", "item": "basil", "preparation": "chopped" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Assemble",
+      "steps": [
+        {
+          "text": "Place the torn bread in a large bowl and soak it with the red wine vinegar and 2 tablespoons of the olive oil, turning to coat, 10 minutes.",
+          "timers": [600]
+        },
+        {
+          "text": "Add the tomatoes, the cucumber, and the red onion to the bowl and toss gently.",
+          "timers": []
+        },
+        {
+          "text": "Drizzle the remaining olive oil over the salad and season with the salt and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Scatter the basil over the top, let the panzanella sit for 20 minutes so the bread drinks the dressing, and serve.",
+          "timers": [1200]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": ["salad"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/panzanella",
+  "attribution": "Scullery Recipe Library"
+}
