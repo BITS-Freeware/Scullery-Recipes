@@ -1,0 +1,133 @@
+{
+  "id": "saltimbocca",
+  "title": "Saltimbocca",
+  "summary": "Thin veal wrapped with prosciutto and sage sears fast, then a white-wine pan sauce reduces into a glossy glaze.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 540,
+    "total": 1440
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "4 veal cutlets, 1/4 inch thick",
+          "amount": "4",
+          "item": "veal cutlet"
+        },
+        {
+          "text": "4 slices prosciutto",
+          "amount": "4",
+          "item": "prosciutto"
+        },
+        {
+          "text": "8 fresh sage leaves",
+          "amount": "8",
+          "item": "sage"
+        },
+        {
+          "text": "1/2 cup all-purpose flour",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "2 tablespoons unsalted butter",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "1/2 cup dry white wine",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "dry white wine"
+        },
+        {
+          "text": "1/2 cup chicken stock",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "chicken stock"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1 lemon, cut into wedges",
+          "amount": "1",
+          "item": "lemon"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Season the veal cutlets with the salt and black pepper and dust them with the flour.",
+          "timers": []
+        },
+        {
+          "text": "Lay a slice of prosciutto and two sage leaves on each cutlet and roll them up, securing with a toothpick if needed.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil and the butter in a large skillet over medium-high heat, add the cutlets, and cook until browned and reads 145\u00b0F, 4 to 5 minutes per side.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Transfer the cutlets to a plate and pour the wine into the skillet, bringing to a simmer over medium-high heat, scraping up the browned bits, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Add the chicken stock and cook over medium heat, stirring, until the sauce reduces and coats the back of a spoon, 3 to 4 minutes.",
+          "timers": [
+            180
+          ]
+        },
+        {
+          "text": "Return the cutlets to the skillet, spoon the sauce over them, and serve with the lemon wedges.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/saltimbocca",
+  "attribution": "Scullery Recipe Library"
+}
