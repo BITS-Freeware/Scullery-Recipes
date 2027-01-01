@@ -69,7 +69,8 @@
           "text": "1 bunch kale",
           "amount": "1",
           "item": "kale",
-          "preparation": "stems removed and chopped"
+          "preparation": "stems removed and chopped",
+          "unit": "bunch"
         },
         {
           "text": "4 cups torn bread",
