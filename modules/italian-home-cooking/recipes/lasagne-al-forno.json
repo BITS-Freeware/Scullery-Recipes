@@ -22,7 +22,7 @@
           "item": "ground beef"
         },
         {
-          "text": "1/2 pound Italian sausage, casings removed",
+          "text": "1/2 pound Italian sausage",
           "amount": "0.5",
           "unit": "lbm",
           "item": "Italian sausage"
@@ -46,7 +46,7 @@
           "preparation": "finely chopped"
         },
         {
-          "text": "3 garlic cloves, minced",
+          "text": "3 cloves garlic, minced",
           "amount": "3",
           "unit": "clove",
           "item": "garlic",
@@ -129,9 +129,9 @@
       "name": "Assembly",
       "lines": [
         {
-          "text": "12 lasagne noodles",
+          "text": "12 lasagna noodles",
           "amount": "12",
-          "item": "lasagne noodles"
+          "item": "lasagna noodle"
         },
         {
           "text": "1 cup parmesan cheese, grated",
