@@ -1,0 +1,183 @@
+{
+  "id": "minestrone",
+  "title": "Minestrone",
+  "summary": "A vegetable soup built on a soffritto of onion, carrot, and celery, simmered with beans and small pasta until the flavors settle.",
+  "yield": {
+    "amount": "6",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 1800,
+    "total": 2700
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 carrots, chopped",
+          "amount": "2",
+          "item": "carrot",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 celery stalks, chopped",
+          "amount": "2",
+          "item": "celery",
+          "preparation": "chopped"
+        },
+        {
+          "text": "3 garlic cloves, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "3 tablespoons olive oil",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 zucchini, chopped",
+          "amount": "1",
+          "item": "zucchini",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1 cup canned kidney beans, drained and rinsed",
+          "amount": "1",
+          "unit": "cup",
+          "item": "canned kidney beans",
+          "preparation": "drained and rinsed"
+        },
+        {
+          "text": "1 cup canned cannellini beans, drained and rinsed",
+          "amount": "1",
+          "unit": "cup",
+          "item": "canned cannellini beans",
+          "preparation": "drained and rinsed"
+        },
+        {
+          "text": "28 ounces canned diced tomatoes",
+          "amount": "28",
+          "unit": "ozm",
+          "item": "canned diced tomatoes"
+        },
+        {
+          "text": "6 cups vegetable stock",
+          "amount": "6",
+          "unit": "cup",
+          "item": "vegetable stock"
+        },
+        {
+          "text": "1 cup small pasta, such as ditalini",
+          "amount": "1",
+          "unit": "cup",
+          "item": "small pasta"
+        },
+        {
+          "text": "2 cups chopped kale",
+          "amount": "2",
+          "unit": "cup",
+          "item": "kale",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1/2 cup parmesan cheese, grated",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "grated"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Warm the olive oil in a large pot over medium heat, add the onion, the carrot, and the celery, and cook until the vegetables soften, 6 to 8 minutes.",
+          "timers": [
+            360
+          ]
+        },
+        {
+          "text": "Add the garlic and the oregano and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Pour in the canned diced tomatoes, the vegetable stock, the kidney beans, and the cannellini beans. Bring to a boil over high heat, then reduce the heat to low and simmer, 15 minutes.",
+          "timers": [
+            900
+          ]
+        },
+        {
+          "text": "Stir in the zucchini and the small pasta and simmer over low heat until the pasta is tender, 8 to 10 minutes.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Stir in the kale and cook over low heat until it wilts, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Season with the salt and black pepper, scatter the parsley over the top, and serve the soup divided between bowls, passed with the parmesan.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "soup"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/minestrone",
+  "attribution": "Scullery Recipe Library"
+}

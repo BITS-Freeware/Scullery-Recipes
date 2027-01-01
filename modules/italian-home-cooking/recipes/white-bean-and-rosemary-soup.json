@@ -1,0 +1,62 @@
+{
+  "id": "white-bean-and-rosemary-soup",
+  "title": "White Bean and Rosemary Soup",
+  "summary": "Cannellini beans simmer with garlic and rosemary until the broth turns creamy, then blend smooth and finish with olive oil.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 1500, "total": 2100 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "2 cups canned cannellini beans, drained and rinsed", "amount": "2", "unit": "cup", "item": "canned cannellini beans", "preparation": "drained and rinsed" },
+        { "text": "1 onion, chopped", "amount": "1", "item": "onion", "preparation": "chopped" },
+        { "text": "3 garlic cloves, minced", "amount": "3", "unit": "clove", "item": "garlic", "preparation": "minced" },
+        { "text": "1 tablespoon fresh rosemary leaves, chopped", "amount": "1", "unit": "tbsp", "item": "rosemary", "preparation": "chopped" },
+        { "text": "3 tablespoons olive oil", "amount": "3", "unit": "tbsp", "item": "olive oil" },
+        { "text": "4 cups vegetable stock", "amount": "4", "unit": "cup", "item": "vegetable stock" },
+        { "text": "1/2 teaspoon red pepper flakes", "amount": "0.5", "unit": "tsp", "item": "red pepper flakes" },
+        { "text": "1 teaspoon salt", "amount": "1", "unit": "tsp", "item": "salt" },
+        { "text": "1/2 teaspoon black pepper", "amount": "0.5", "unit": "tsp", "item": "black pepper" },
+        { "text": "1/4 cup chopped parsley leaves", "amount": "0.25", "unit": "cup", "item": "parsley", "preparation": "chopped" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Warm the olive oil in a large pot over medium heat, add the onion, and cook until soft, 4 to 5 minutes.",
+          "timers": [240]
+        },
+        {
+          "text": "Add the garlic and the rosemary and cook over medium heat until fragrant, 1 minute.",
+          "timers": [60]
+        },
+        {
+          "text": "Pour in the vegetable stock, the cannellini beans, and the red pepper flakes, bring to a boil over high heat, then reduce the heat to low and simmer, 15 minutes.",
+          "timers": [900]
+        },
+        {
+          "text": "Work in batches if needed and blend the soup until smooth, about 1 minute.",
+          "timers": []
+        },
+        {
+          "text": "Season with the salt and black pepper, scatter the parsley over the top, and serve the soup divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": ["soup"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/white-bean-and-rosemary-soup",
+  "attribution": "Scullery Recipe Library"
+}

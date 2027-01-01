@@ -1,0 +1,168 @@
+{
+  "id": "ribollita",
+  "title": "Ribollita",
+  "summary": "A Tuscan bread soup: cannellini beans and kale simmered with a soffritto, then thickened with stale bread and reheated so the flavors deepen.",
+  "yield": {
+    "amount": "6",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 2400,
+    "total": 3300
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 carrots, chopped",
+          "amount": "2",
+          "item": "carrot",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 celery stalks, chopped",
+          "amount": "2",
+          "item": "celery",
+          "preparation": "chopped"
+        },
+        {
+          "text": "3 garlic cloves, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1/4 cup olive oil",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 cup canned cannellini beans, drained and rinsed",
+          "amount": "1",
+          "unit": "cup",
+          "item": "canned cannellini beans",
+          "preparation": "drained and rinsed"
+        },
+        {
+          "text": "28 ounces canned crushed tomatoes",
+          "amount": "28",
+          "unit": "ozm",
+          "item": "canned crushed tomatoes"
+        },
+        {
+          "text": "6 cups vegetable stock",
+          "amount": "6",
+          "unit": "cup",
+          "item": "vegetable stock"
+        },
+        {
+          "text": "1 bunch kale, stems removed and chopped",
+          "amount": "1",
+          "item": "kale",
+          "preparation": "stems removed and chopped"
+        },
+        {
+          "text": "4 cups torn stale bread",
+          "amount": "4",
+          "unit": "cup",
+          "item": "stale bread"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Warm the olive oil in a large pot over medium heat, add the onion, the carrot, and the celery, and cook until the vegetables soften, 6 to 8 minutes.",
+          "timers": [
+            360
+          ]
+        },
+        {
+          "text": "Add the garlic and the oregano and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Pour in the canned crushed tomatoes, the vegetable stock, and the cannellini beans, bring to a boil over high heat, then reduce the heat to low and simmer, 20 minutes.",
+          "timers": [
+            1200
+          ]
+        },
+        {
+          "text": "Stir in the kale and cook over low heat until it wilts, 3 to 4 minutes.",
+          "timers": [
+            180
+          ]
+        },
+        {
+          "text": "Season with the salt and black pepper, then stir in half the torn bread and cook over low heat, stirring, until it thickens the soup, 5 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Scatter the remaining torn bread over the top, cover the pot, and let it sit off the heat for 10 minutes so the bread softens into the soup.",
+          "timers": [
+            600
+          ]
+        },
+        {
+          "text": "Scatter the parsley over the top and serve the ribollita divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "soup"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/ribollita",
+  "attribution": "Scullery Recipe Library"
+}

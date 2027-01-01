@@ -1,0 +1,14 @@
+[
+  {
+    "pair": ["italian-home-cooking/minestrone", "italian-home-cooking/ribollita"],
+    "reason": "Two distinct Italian soups that share a soffritto base: minestrone is a vegetable soup with two beans, zucchini, kale, small pasta, and parmesan; ribollita is a Tuscan bread soup thickened with stale bread and kale, with one bean and no pasta. The overlap is the shared mirepoix, not the dish."
+  },
+  {
+    "pair": ["italian-home-cooking/minestrone", "italian-home-cooking/pasta-e-fagioli"],
+    "reason": "Two distinct Italian soups that share a soffritto base: minestrone is a vegetable soup with two beans, zucchini, kale, and parmesan; pasta e fagioli is a bean-and-pasta soup built on one bean and small pasta, with no zucchini, kale, or parmesan. The overlap is the shared mirepoix, not the dish."
+  },
+  {
+    "pair": ["italian-home-cooking/ribollita", "italian-home-cooking/pasta-e-fagioli"],
+    "reason": "Two distinct Italian soups that share a soffritto base: ribollita is a Tuscan bread soup thickened with stale bread and kale, with no pasta; pasta e fagioli is a bean-and-pasta soup with small pasta and no bread or kale. The overlap is the shared mirepoix, not the dish."
+  }
+]

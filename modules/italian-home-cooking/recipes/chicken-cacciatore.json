@@ -1,0 +1,164 @@
+{
+  "id": "chicken-cacciatore",
+  "title": "Chicken Cacciatore",
+  "summary": "Chicken thighs brown, then braise with tomatoes, peppers, and olives until the sauce thickens and the meat reads 165\u00b0F.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 2700,
+    "total": 3600
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "4 bone-in chicken thighs",
+          "amount": "4",
+          "item": "bone-in chicken thighs"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1 bell pepper, sliced",
+          "amount": "1",
+          "item": "bell pepper",
+          "preparation": "sliced"
+        },
+        {
+          "text": "3 garlic cloves, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "14.5 ounces canned diced tomatoes",
+          "amount": "14.5",
+          "unit": "ozm",
+          "item": "canned diced tomatoes"
+        },
+        {
+          "text": "1/4 cup tomato paste",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "tomato paste"
+        },
+        {
+          "text": "1/4 cup dry red wine",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "dry red wine"
+        },
+        {
+          "text": "1/4 cup pitted kalamata olives",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "kalamata olives"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Warm the olive oil in a large Dutch oven over medium-high heat, add the chicken thighs, and cook until browned on both sides, 6 to 8 minutes. Transfer to a plate.",
+          "timers": [
+            360
+          ]
+        },
+        {
+          "text": "Add the onion and the bell pepper to the pot and cook over medium heat until the vegetables soften, 5 to 6 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Add the garlic and the oregano and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Stir in the tomato paste and cook over medium heat, stirring, until darkened, 2 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Pour in the wine and bring to a simmer over medium-high heat, scraping up the browned bits, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Stir in the canned diced tomatoes and return the chicken to the pot. Bring to a simmer over medium heat, then cover and simmer until the chicken reads 165\u00b0F and the sauce thickens, 40 to 45 minutes.",
+          "timers": [
+            2400
+          ]
+        },
+        {
+          "text": "Stir the olives in during the last few minutes of cooking.",
+          "timers": []
+        },
+        {
+          "text": "Season with the salt and black pepper, scatter the parsley over the top, and serve the cacciatore divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/chicken-cacciatore",
+  "attribution": "Scullery Recipe Library"
+}
