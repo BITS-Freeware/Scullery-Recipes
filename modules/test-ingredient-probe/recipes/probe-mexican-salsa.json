@@ -1,0 +1,116 @@
+{
+  "id": "probe-mexican-salsa",
+  "title": "Probe Mexican Chiles",
+  "summary": "A probe recipe that asks whether the tree reads the terms Mexican home cooking needs.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1500,
+    "total": 2100
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "3 ancho chiles, stemmed and seeded",
+          "amount": "3",
+          "item": "ancho chile"
+        },
+        {
+          "text": "3 guajillo chiles, stemmed and seeded",
+          "amount": "3",
+          "item": "guajillo chile"
+        },
+        {
+          "text": "1 tablespoon masa harina",
+          "amount": "1",
+          "item": "masa harina",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1 cup hominy, drained",
+          "amount": "1",
+          "item": "hominy",
+          "unit": "cup"
+        },
+        {
+          "text": "1/4 bunch epazote",
+          "amount": "0.25",
+          "item": "epazote"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "item": "dried oregano",
+          "unit": "tsp"
+        },
+        {
+          "text": "1 teaspoon ground cumin",
+          "amount": "1",
+          "item": "ground cumin",
+          "unit": "tsp"
+        },
+        {
+          "text": "2 cloves garlic, minced",
+          "amount": "2",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1 lime, juiced",
+          "amount": "1",
+          "item": "lime"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "item": "salt",
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Toast the ancho chiles and the guajillo chiles in a dry skillet over medium heat until pliable and fragrant, 1 to 2 minutes per side.",
+          "timers": []
+        },
+        {
+          "text": "Soak the toasted chiles in hot water until soft, about 15 minutes, then drain.",
+          "timers": []
+        },
+        {
+          "text": "Blend the chiles with the garlic, the masa harina, the dried oregano, the cumin, the lime juice, and the salt until smooth.",
+          "timers": []
+        },
+        {
+          "text": "Warm the blended salsa in a saucepan over medium heat, stirring, until thickened, 3 to 4 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Stir in the hominy and the epazote and cook over medium heat, 5 minutes.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Mexican",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-mexican-salsa",
+  "attribution": "Scullery Recipe Library"
+}

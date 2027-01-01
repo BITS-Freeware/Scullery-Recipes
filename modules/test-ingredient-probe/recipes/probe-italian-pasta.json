@@ -1,0 +1,124 @@
+{
+  "id": "probe-italian-pasta",
+  "title": "Probe Italian Pasta",
+  "summary": "A probe recipe that asks whether the tree reads the terms Italian home cooking needs.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 900,
+    "total": 1500
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 pound spaghetti",
+          "amount": "1",
+          "item": "spaghetti",
+          "unit": "lbm"
+        },
+        {
+          "text": "1 cup pecorino romano, grated",
+          "amount": "1",
+          "item": "pecorino romano",
+          "unit": "cup"
+        },
+        {
+          "text": "1/2 cup parmigiano reggiano, grated",
+          "amount": "0.5",
+          "item": "parmigiano reggiano",
+          "unit": "cup"
+        },
+        {
+          "text": "1 tablespoon whole black peppercorns",
+          "amount": "1",
+          "item": "black peppercorns",
+          "unit": "tbsp"
+        },
+        {
+          "text": "2 tablespoons unsalted butter",
+          "amount": "2",
+          "item": "unsalted butter",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1/4 cup fresh basil leaves",
+          "amount": "0.25",
+          "item": "basil",
+          "unit": "cup"
+        },
+        {
+          "text": "2 tablespoons capers, drained",
+          "amount": "2",
+          "item": "capers",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1/4 cup sun-dried tomatoes",
+          "amount": "0.25",
+          "item": "sun-dried tomatoes",
+          "unit": "cup"
+        },
+        {
+          "text": "1 tablespoon olive oil",
+          "amount": "1",
+          "item": "olive oil",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1 clove garlic, minced",
+          "amount": "1",
+          "item": "garlic",
+          "preparation": "minced"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of salted water to a boil over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Crush the black peppercorns in a dry skillet over medium heat until fragrant, 1 to 2 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Cook the spaghetti over high heat in the boiling water until tender, 8 to 10 minutes, then reserve 1 cup of the cooking water.",
+          "timers": []
+        },
+        {
+          "text": "Melt the butter with the olive oil and the garlic in a large skillet over medium heat until fragrant, 1 minute.",
+          "timers": []
+        },
+        {
+          "text": "Add the capers and the sun-dried tomatoes and cook over medium heat, 2 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Toss the drained spaghetti with the sauce, the pecorino romano, the parmigiano reggiano, and the basil, loosening with the reserved water.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-italian-pasta",
+  "attribution": "Scullery Recipe Library"
+}
