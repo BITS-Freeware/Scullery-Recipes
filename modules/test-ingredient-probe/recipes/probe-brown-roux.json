@@ -1,0 +1,96 @@
+{
+  "id": "probe-brown-roux",
+  "title": "Probe Brown Roux",
+  "summary": "A probe recipe that asks whether the tree reads a dark roux.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1800,
+    "total": 2400
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1/2 cup vegetable oil",
+          "amount": "0.5",
+          "item": "vegetable oil",
+          "unit": "cup"
+        },
+        {
+          "text": "1/2 cup flour",
+          "amount": "0.5",
+          "item": "flour",
+          "unit": "cup"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1 bell pepper, chopped",
+          "amount": "1",
+          "item": "bell pepper",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 celery stalks, chopped",
+          "amount": "2",
+          "item": "celery",
+          "preparation": "chopped"
+        },
+        {
+          "text": "4 cups chicken stock",
+          "amount": "4",
+          "item": "chicken stock",
+          "unit": "cup"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oil in a large Dutch oven over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Whisk in the flour and cook over medium heat, stirring constantly, until the roux is dark brown and nutty, 20 to 30 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Stir in the onion, the bell pepper, and the celery and cook over medium heat until the vegetables soften, 5 to 6 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Pour in the chicken stock a little at a time, whisking, and bring to a simmer over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Simmer over medium heat, stirring occasionally, until the sauce thickens, 15 to 20 minutes.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "International",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-brown-roux",
+  "attribution": "Scullery Recipe Library"
+}

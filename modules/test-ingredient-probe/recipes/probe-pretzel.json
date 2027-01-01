@@ -1,0 +1,121 @@
+{
+  "id": "probe-pretzel",
+  "title": "Probe Pretzel",
+  "summary": "A probe recipe that asks whether the tree reads the terms a pretzel needs.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 900,
+    "total": 1500
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "4 cups bread flour",
+          "amount": "4",
+          "item": "bread flour",
+          "unit": "cup"
+        },
+        {
+          "text": "1 cup warm water",
+          "amount": "1",
+          "item": "water",
+          "unit": "cup"
+        },
+        {
+          "text": "1 packet active dry yeast",
+          "amount": "1",
+          "item": "active dry yeast"
+        },
+        {
+          "text": "1 tablespoon sugar",
+          "amount": "1",
+          "item": "sugar",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "item": "salt",
+          "unit": "tsp"
+        },
+        {
+          "text": "2 tablespoons butter, melted",
+          "amount": "2",
+          "item": "butter",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1/4 cup baking soda",
+          "amount": "0.25",
+          "item": "baking soda",
+          "unit": "cup"
+        },
+        {
+          "text": "1 egg, beaten",
+          "amount": "1",
+          "item": "egg",
+          "preparation": "beaten"
+        },
+        {
+          "text": "1 tablespoon coarse salt",
+          "amount": "1",
+          "item": "coarse salt",
+          "unit": "tbsp"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Stir the flour, the warm water, the yeast, the sugar, the salt, and the melted butter in a large bowl until a shaggy dough forms.",
+          "timers": []
+        },
+        {
+          "text": "Knead the dough on a floured surface until smooth and elastic, 6 to 8 minutes. Place it in a lightly oiled bowl, cover, and let rise until doubled, about 1 hour.",
+          "timers": []
+        },
+        {
+          "text": "Divide the dough into 8 pieces and roll each into a rope about 20 inches long.",
+          "timers": []
+        },
+        {
+          "text": "Bring a large pot of water to a boil over high heat and stir in the baking soda.",
+          "timers": []
+        },
+        {
+          "text": "Dip each rope into the baking soda water for 10 seconds, lift it out, and place it on a baking sheet.",
+          "timers": []
+        },
+        {
+          "text": "Brush each rope with the beaten egg and sprinkle with the coarse salt.",
+          "timers": []
+        },
+        {
+          "text": "Bake at 450\u00b0F until deep brown, 12 to 15 minutes.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "German",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-pretzel",
+  "attribution": "Scullery Recipe Library"
+}

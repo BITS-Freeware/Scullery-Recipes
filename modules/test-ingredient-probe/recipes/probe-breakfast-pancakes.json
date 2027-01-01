@@ -1,0 +1,113 @@
+{
+  "id": "probe-breakfast-pancakes",
+  "title": "Probe Buttermilk Pancakes",
+  "summary": "A probe recipe that asks whether the tree reads buttermilk and a baking-powder acid.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 420,
+    "total": 1020
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 cups all-purpose flour",
+          "amount": "2",
+          "item": "all-purpose flour",
+          "unit": "cup"
+        },
+        {
+          "text": "1 tablespoon sugar",
+          "amount": "1",
+          "item": "sugar",
+          "unit": "tbsp"
+        },
+        {
+          "text": "2 teaspoons baking powder",
+          "amount": "2",
+          "item": "baking powder",
+          "unit": "tsp"
+        },
+        {
+          "text": "1/2 teaspoon baking soda",
+          "amount": "0.5",
+          "item": "baking soda",
+          "unit": "tsp"
+        },
+        {
+          "text": "1/4 teaspoon salt",
+          "amount": "0.25",
+          "item": "salt",
+          "unit": "tsp"
+        },
+        {
+          "text": "2 cups buttermilk",
+          "amount": "2",
+          "item": "buttermilk",
+          "unit": "cup"
+        },
+        {
+          "text": "2 eggs",
+          "amount": "2",
+          "item": "eggs"
+        },
+        {
+          "text": "3 tablespoons melted butter",
+          "amount": "3",
+          "item": "melted butter",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1 teaspoon vanilla extract",
+          "amount": "1",
+          "item": "vanilla extract",
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Whisk the flour, the sugar, the baking powder, the baking soda, and the salt in a large bowl.",
+          "timers": []
+        },
+        {
+          "text": "Whisk the buttermilk, the eggs, the melted butter, and the vanilla extract in a second bowl.",
+          "timers": []
+        },
+        {
+          "text": "Pour the wet ingredients into the dry and stir until just combined; a few lumps are fine.",
+          "timers": []
+        },
+        {
+          "text": "Let the batter rest for 5 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Cook spoonfuls of batter on a griddle or nonstick skillet over medium heat, flipping once, until golden on both sides, 2 to 3 minutes per side.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-breakfast-pancakes",
+  "attribution": "Scullery Recipe Library"
+}

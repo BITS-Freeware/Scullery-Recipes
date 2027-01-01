@@ -1,0 +1,121 @@
+{
+  "id": "probe-baking-cookies",
+  "title": "Probe Chocolate Chip Cookies",
+  "summary": "A probe recipe that asks whether the tree reads butterscotch chips, instant coffee, and chocolate curls.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 720,
+    "total": 1320
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 1/4 cups all-purpose flour",
+          "amount": "2.25",
+          "item": "all-purpose flour",
+          "unit": "cup"
+        },
+        {
+          "text": "1 teaspoon baking soda",
+          "amount": "1",
+          "item": "baking soda",
+          "unit": "tsp"
+        },
+        {
+          "text": "1 cup unsalted butter, softened",
+          "amount": "1",
+          "item": "unsalted butter",
+          "unit": "cup"
+        },
+        {
+          "text": "3/4 cup granulated sugar",
+          "amount": "0.75",
+          "item": "granulated sugar",
+          "unit": "cup"
+        },
+        {
+          "text": "3/4 cup light brown sugar",
+          "amount": "0.75",
+          "item": "light brown sugar",
+          "unit": "cup"
+        },
+        {
+          "text": "2 eggs",
+          "amount": "2",
+          "item": "eggs"
+        },
+        {
+          "text": "2 teaspoons vanilla extract",
+          "amount": "2",
+          "item": "vanilla extract",
+          "unit": "tsp"
+        },
+        {
+          "text": "1 cup chocolate chips",
+          "amount": "1",
+          "item": "chocolate chips",
+          "unit": "cup"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "item": "salt",
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 375\u00b0F (190\u00b0C) and line two baking sheets with parchment paper.",
+          "timers": []
+        },
+        {
+          "text": "Whisk the flour and the baking soda in a small bowl.",
+          "timers": []
+        },
+        {
+          "text": "Beat the butter, the granulated sugar, and the light brown sugar in a large bowl until light and fluffy.",
+          "timers": []
+        },
+        {
+          "text": "Beat in the eggs one at a time, then the vanilla extract.",
+          "timers": []
+        },
+        {
+          "text": "Stir in the flour mixture, the chocolate chips, and the salt until just combined.",
+          "timers": []
+        },
+        {
+          "text": "Drop rounded tablespoons of dough onto the prepared baking sheets, spacing them 2 inches apart.",
+          "timers": []
+        },
+        {
+          "text": "Bake at 375\u00b0F until the edges are golden and the centers look set, 10 to 12 minutes.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "American",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-baking-cookies",
+  "attribution": "Scullery Recipe Library"
+}

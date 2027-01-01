@@ -1,0 +1,111 @@
+{
+  "id": "probe-juniper",
+  "title": "Probe Juniper",
+  "summary": "A probe recipe that asks whether the tree reads juniper berries.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 7680,
+    "total": 8280
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 pounds beef chuck roast",
+          "amount": "2",
+          "item": "beef chuck",
+          "unit": "lbm"
+        },
+        {
+          "text": "1 tablespoon juniper berries",
+          "amount": "1",
+          "item": "juniper berries",
+          "unit": "tbsp"
+        },
+        {
+          "text": "1 cup red wine vinegar",
+          "amount": "1",
+          "item": "red wine vinegar",
+          "unit": "cup"
+        },
+        {
+          "text": "1 cup water",
+          "amount": "1",
+          "item": "water",
+          "unit": "cup"
+        },
+        {
+          "text": "2 bay leaves",
+          "amount": "2",
+          "item": "bay leaves"
+        },
+        {
+          "text": "1 teaspoon black peppercorns",
+          "amount": "1",
+          "item": "black peppercorns",
+          "unit": "tsp"
+        },
+        {
+          "text": "1 onion, sliced",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "sliced"
+        },
+        {
+          "text": "1 carrot, sliced",
+          "amount": "1",
+          "item": "carrot",
+          "preparation": "sliced"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Place the beef chuck in a large nonreactive dish.",
+          "timers": []
+        },
+        {
+          "text": "Stir together the juniper berries, the red wine vinegar, the water, the bay leaves, the peppercorns, the onion, and the carrot, and pour it over the beef.",
+          "timers": []
+        },
+        {
+          "text": "Cover and refrigerate overnight, turning the beef once.",
+          "timers": []
+        },
+        {
+          "text": "Drain the beef, reserving the marinade, and pat it dry.",
+          "timers": []
+        },
+        {
+          "text": "Sear the beef in a large skillet over medium-high heat until browned on all sides, 8 to 10 minutes.",
+          "timers": []
+        },
+        {
+          "text": "Pour the reserved marinade into a Dutch oven with the beef, bring to a simmer over medium heat, cover, and braise until the beef is fork-tender, 2 to 3 hours.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "German",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/probe-juniper",
+  "attribution": "Scullery Recipe Library"
+}
