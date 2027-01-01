@@ -34,7 +34,7 @@
           "preparation": "chopped"
         },
         {
-          "text": "3 garlic cloves, minced",
+          "text": "3 cloves garlic, minced",
           "amount": "3",
           "unit": "clove",
           "item": "garlic",
@@ -66,16 +66,16 @@
           "item": "vegetable stock"
         },
         {
-          "text": "1 bunch kale, stems removed and chopped",
+          "text": "1 bunch kale",
           "amount": "1",
           "item": "kale",
           "preparation": "stems removed and chopped"
         },
         {
-          "text": "4 cups torn stale bread",
+          "text": "4 cups torn bread",
           "amount": "4",
           "unit": "cup",
-          "item": "stale bread"
+          "item": "bread"
         },
         {
           "text": "1 teaspoon dried oregano",
