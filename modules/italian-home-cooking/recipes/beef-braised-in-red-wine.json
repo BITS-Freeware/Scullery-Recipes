@@ -137,6 +137,12 @@
           ]
         },
         {
+          "text": "Lift the beef out and let it rest for 5 minutes before serving.",
+          "timers": [
+            300
+          ]
+        },
+        {
           "text": "Discard the bay leaves, season with more salt and pepper if needed, scatter the parsley over the top, and serve.",
           "timers": []
         }
