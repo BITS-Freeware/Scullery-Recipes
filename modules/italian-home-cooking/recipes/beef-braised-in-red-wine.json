@@ -19,7 +19,7 @@
           "text": "1 1/2 pounds beef chuck",
           "amount": "1.5",
           "unit": "lb",
-          "item": "beef",
+          "item": "beef chuck",
           "preparation": "cut into 2-inch pieces"
         },
         {
@@ -103,11 +103,11 @@
       "name": "Cook",
       "steps": [
         {
-          "text": "Season the beef with the salt and black pepper.",
+          "text": "Season the beef chuck with the salt and black pepper.",
           "timers": []
         },
         {
-          "text": "Warm the olive oil in a large Dutch oven over medium-high heat, add the beef in batches, and brown on all sides, 8 to 10 minutes. Transfer to a plate.",
+          "text": "Warm the olive oil in a large Dutch oven over medium-high heat. Add the beef chuck in batches and brown on all sides, 8 to 10 minutes. Transfer to a plate.",
           "timers": [
             480
           ]
@@ -131,7 +131,7 @@
           ]
         },
         {
-          "text": "Return the beef to the pot with the bay leaves and pour in the beef stock. Bring to a simmer over medium heat, then cover and braise until the beef reads 145\u00b0F and is fork-tender, 3 hours.",
+          "text": "Return the beef chuck to the pot with the bay leaves and pour in the beef stock. Bring to a simmer over medium heat, then cover and braise until the beef reads 145\u00b0F and is fork-tender, 3 hours.",
           "timers": [
             10800
           ]
