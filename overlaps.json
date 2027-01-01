@@ -61,5 +61,12 @@
       "italian-home-cooking/eggplant-parmigiana"
     ],
     "reason": "Pesto genovese is a standalone sauce; eggplant parmigiana shares its parmesan and olive oil but is a baked eggplant dish. The overlap is the shared pantry staples, not the dish."
+  },
+  {
+    "pair": [
+      "italian-home-cooking/roasted-fennel-with-orange",
+      "italian-home-cooking/insalata-di-finocchi"
+    ],
+    "reason": "Two distinct fennel dishes: the roasted fennel is a warm cooked side caramelized in the oven with orange and oregano; the insalata di finocchi is a raw salad with orange, olives, and oregano. They share fennel, orange, and oregano, but one is cooked and one is raw."
   }
 ]

@@ -1,0 +1,129 @@
+{
+  "id": "melanzane-alla-ghiotta",
+  "title": "Melanzane alla Ghiotta",
+  "summary": "Eggplant saut\u00e9ed fast, then simmered briefly in a garlic-tomato sauce with basil so it stays firm instead of turning to paste.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1200,
+    "total": 1800
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 large eggplant, cut into 1/2-inch cubes",
+          "amount": "2",
+          "item": "eggplant",
+          "preparation": "cut into 1/2-inch cubes"
+        },
+        {
+          "text": "1/3 cup olive oil",
+          "amount": "0.33",
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "text": "3 garlic cloves, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "14.5 ounces canned diced tomatoes",
+          "amount": "14.5",
+          "unit": "ozm",
+          "item": "canned diced tomatoes"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "text": "1/2 teaspoon red pepper flakes",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "red pepper flakes"
+        },
+        {
+          "text": "1/2 teaspoon salt",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped basil leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "basil",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Warm the olive oil in a large skillet over medium-high heat. Add the eggplant in a single layer and cook without stirring until browned on one side, 4 to 5 minutes.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Turn the eggplant and cook over medium-high heat until browned on all sides and tender when pierced, 4 to 5 minutes more, then transfer to a plate.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Add the garlic, the oregano, and the red pepper flakes to the skillet and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Pour in the canned diced tomatoes, bring to a simmer over medium heat, then return the eggplant to the skillet.",
+          "timers": []
+        },
+        {
+          "text": "Simmer over medium heat, stirring gently, until the sauce thickens and coats the eggplant, 8 to 10 minutes.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Season with the salt and black pepper, scatter the basil over the top, and serve.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/melanzane-alla-ghiotta",
+  "attribution": "Scullery Recipe Library"
+}
