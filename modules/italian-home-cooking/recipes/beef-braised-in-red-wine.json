@@ -16,7 +16,7 @@
       "name": "Ingredients",
       "lines": [
         {
-          "text": "1 1/2 pounds beef chuck, cut into 2-inch pieces",
+          "text": "1 1/2 pounds beef chuck",
           "amount": "1.5",
           "unit": "lbm",
           "item": "beef",
@@ -41,7 +41,7 @@
           "preparation": "chopped"
         },
         {
-          "text": "3 garlic cloves, minced",
+          "text": "3 cloves garlic, minced",
           "amount": "3",
           "unit": "clove",
           "item": "garlic",
@@ -131,7 +131,7 @@
           ]
         },
         {
-          "text": "Return the beef to the pot with the bay leaves and pour in the beef stock. Bring to a simmer over medium heat, then cover and braise until the beef is fork-tender, 3 hours.",
+          "text": "Return the beef to the pot with the bay leaves and pour in the beef stock. Bring to a simmer over medium heat, then cover and braise until the beef reads 145\u00b0F and is fork-tender, 3 hours.",
           "timers": [
             10800
           ]

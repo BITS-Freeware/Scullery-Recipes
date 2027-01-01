@@ -39,7 +39,7 @@
           "preparation": "chopped"
         },
         {
-          "text": "3 garlic cloves, minced",
+          "text": "3 cloves garlic, minced",
           "amount": "3",
           "unit": "clove",
           "item": "garlic",
@@ -150,6 +150,12 @@
         {
           "text": "Combine the parsley, the lemon zest, and the minced anchovy in a small bowl for the gremolata.",
           "timers": []
+        },
+        {
+          "text": "Lift the shanks out and let them rest for 5 minutes before serving.",
+          "timers": [
+            300
+          ]
         },
         {
           "text": "Serve the osso buco divided between bowls, spooned with the braising liquid and topped with the gremolata.",

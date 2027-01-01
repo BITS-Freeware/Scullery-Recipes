@@ -111,6 +111,12 @@
           ]
         },
         {
+          "text": "Let the cutlets rest for 3 minutes before serving.",
+          "timers": [
+            180
+          ]
+        },
+        {
           "text": "Return the cutlets to the skillet, spoon the sauce over them, and serve with the lemon wedges.",
           "timers": []
         }
