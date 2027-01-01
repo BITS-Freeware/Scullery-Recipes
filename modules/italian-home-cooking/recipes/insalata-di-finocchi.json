@@ -2,19 +2,61 @@
   "id": "insalata-di-finocchi",
   "title": "Insalata di Finocchi",
   "summary": "Shaved fennel and orange with olives and oregano, a Sicilian salad that balances the anise with citrus and brine.",
-  "yield": { "amount": "4", "unit": "servings" },
-  "times": { "prep": 600, "cook": 0, "total": 600 },
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 0,
+    "total": 600
+  },
   "ingredientSections": [
     {
       "name": "Ingredients",
       "lines": [
-        { "text": "2 large fennel bulbs, shaved", "amount": "2", "item": "fennel", "preparation": "shaved" },
-        { "text": "1 orange, peeled and sectioned", "amount": "1", "item": "orange", "preparation": "peeled and sectioned" },
-        { "text": "1/4 cup pitted green olives", "amount": "0.25", "unit": "cup", "item": "green olives" },
-        { "text": "1/4 cup olive oil", "amount": "0.25", "unit": "cup", "item": "olive oil" },
-        { "text": "1 tablespoon lemon juice", "amount": "1", "unit": "tbsp", "item": "lemon juice" },
-        { "text": "1 teaspoon dried oregano", "amount": "1", "unit": "tsp", "item": "dried oregano" },
-        { "text": "1/4 teaspoon black pepper", "amount": "0.25", "unit": "tsp", "item": "black pepper" }
+        {
+          "text": "2 large fennel bulbs",
+          "amount": "2",
+          "item": "fennel bulbs",
+          "preparation": "shaved"
+        },
+        {
+          "text": "1 orange",
+          "amount": "1",
+          "item": "orange",
+          "preparation": "peeled and sectioned"
+        },
+        {
+          "text": "1/4 cup pitted green olives",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "green olives"
+        },
+        {
+          "text": "1/4 cup olive oil",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 tablespoon lemon juice",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "lemon juice"
+        },
+        {
+          "text": "1 teaspoon dried oregano",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        }
       ]
     }
   ],
@@ -42,7 +84,9 @@
     }
   ],
   "cuisine": "Italian",
-  "categories": ["salad"],
+  "categories": [
+    "salad"
+  ],
   "tags": [],
   "provenance": {
     "written": "2026-12-28",
