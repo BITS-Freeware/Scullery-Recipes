@@ -1,0 +1,155 @@
+{
+  "id": "baked-ziti",
+  "title": "Baked Ziti",
+  "summary": "Ziti baked with ricotta, mozzarella, and a tomato sauce, browned on top under the broiler.",
+  "yield": {
+    "amount": "6",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 1800,
+    "total": 2700
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 pound ziti",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "ziti"
+        },
+        {
+          "text": "28 ounces crushed tomatoes",
+          "amount": "28",
+          "unit": "ozm",
+          "item": "crushed tomatoes"
+        },
+        {
+          "text": "3 cloves garlic, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "15 ounces ricotta cheese",
+          "amount": "15",
+          "unit": "ozm",
+          "item": "ricotta"
+        },
+        {
+          "text": "8 ounces mozzarella cheese, shredded",
+          "amount": "8",
+          "unit": "ozm",
+          "item": "mozzarella",
+          "preparation": "shredded"
+        },
+        {
+          "text": "1/2 cup parmesan cheese, grated",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "grated"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped basil leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "basil",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 375\u00b0F (190\u00b0C) and grease a 9-by-13-inch baking dish.",
+          "timers": []
+        },
+        {
+          "text": "Bring a large pot of salted water to a boil over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil in a large skillet over medium heat, add the garlic, and cook until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Pour in the crushed tomatoes, bring to a simmer over medium heat, then reduce the heat to low and simmer, uncovered, until thickened, 15 to 20 minutes.",
+          "timers": [
+            900
+          ]
+        },
+        {
+          "text": "Cook the ziti over high heat in the boiling water until just tender, 8 to 10 minutes, then drain.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Stir the ricotta, half the mozzarella, half the parmesan, the salt, and the black pepper into the drained ziti.",
+          "timers": []
+        },
+        {
+          "text": "Spread half the ziti in the prepared dish, spoon over half the sauce, and repeat with the remaining ziti and sauce.",
+          "timers": []
+        },
+        {
+          "text": "Scatter the remaining mozzarella and parmesan over the top.",
+          "timers": []
+        },
+        {
+          "text": "Bake at 375\u00b0F until bubbling and browned on top, 25 to 30 minutes.",
+          "timers": [
+            1500
+          ]
+        },
+        {
+          "text": "Let the baked ziti stand for 5 minutes, scatter the basil over the top, and serve.",
+          "timers": [
+            300
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/baked-ziti",
+  "attribution": "Scullery Recipe Library"
+}

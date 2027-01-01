@@ -1,0 +1,180 @@
+{
+  "id": "osso-buco",
+  "title": "Osso Buco",
+  "summary": "Veal shank braised low and long in wine and stock until the meat slides from the bone, finished with a bright gremolata.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 5400,
+    "total": 6300
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "4 veal shanks, 1 inch thick",
+          "amount": "4",
+          "item": "veal shank"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 carrots, chopped",
+          "amount": "2",
+          "item": "carrot",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 celery stalks, chopped",
+          "amount": "2",
+          "item": "celery",
+          "preparation": "chopped"
+        },
+        {
+          "text": "3 cloves garlic, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1/2 cup all-purpose flour",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "text": "3 tablespoons olive oil",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1/2 cup dry white wine",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "dry white wine"
+        },
+        {
+          "text": "2 cups chicken stock",
+          "amount": "2",
+          "unit": "cup",
+          "item": "chicken stock"
+        },
+        {
+          "text": "2 tablespoons tomato paste",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1 tablespoon grated lemon zest",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "lemon zest"
+        },
+        {
+          "text": "1 anchovy fillet, minced",
+          "amount": "1",
+          "item": "anchovy",
+          "preparation": "minced"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Season the veal shanks with the salt and black pepper and dust them with the flour.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil in a large Dutch oven over medium-high heat, add the shanks, and brown them on both sides, 6 to 8 minutes. Transfer to a plate.",
+          "timers": [
+            360
+          ]
+        },
+        {
+          "text": "Add the onion, the carrot, and the celery to the pot and cook over medium heat until the vegetables soften, 5 to 6 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Add the garlic and the tomato paste and cook over medium heat, stirring, until the paste darkens, 2 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Pour in the wine and bring to a simmer over medium-high heat, scraping up the browned bits, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Return the shanks to the pot and pour in the chicken stock. Bring to a simmer over medium heat, then cover and braise until the meat reads 145\u00b0F and slides from the bone, 2 hours.",
+          "timers": [
+            7200
+          ]
+        },
+        {
+          "text": "Combine the parsley, the lemon zest, and the minced anchovy in a small bowl for the gremolata.",
+          "timers": []
+        },
+        {
+          "text": "Lift the shanks out and let them rest for 5 minutes before serving.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Serve the osso buco divided between bowls, spooned with the braising liquid and topped with the gremolata.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/osso-buco",
+  "attribution": "Scullery Recipe Library"
+}

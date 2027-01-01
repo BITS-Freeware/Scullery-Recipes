@@ -1,0 +1,139 @@
+{
+  "id": "pasta-al-pomodoro",
+  "title": "Pasta al Pomodoro",
+  "summary": "Crushed tomatoes simmer down with garlic and basil into a fast sauce, loosened with pasta water so it clings to the spaghetti.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 1200,
+    "total": 1500
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 pound spaghetti",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "spaghetti"
+        },
+        {
+          "text": "28 ounces crushed tomatoes",
+          "amount": "28",
+          "unit": "ozm",
+          "item": "crushed tomatoes"
+        },
+        {
+          "text": "3 cloves garlic, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "3 tablespoons olive oil",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 small onion, finely chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "finely chopped"
+        },
+        {
+          "text": "1/2 teaspoon red pepper flakes",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "red pepper flakes"
+        },
+        {
+          "text": "1/4 cup fresh basil leaves, torn",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "basil",
+          "preparation": "torn"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of salted water to a boil over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil, the onion, and the red pepper flakes in a large skillet over medium heat until the onion softens, 4 to 5 minutes.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Add the garlic and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Pour in the crushed tomatoes, bring to a simmer over medium heat, then reduce the heat to low and simmer, uncovered, until thickened, 15 to 20 minutes.",
+          "timers": [
+            900
+          ]
+        },
+        {
+          "text": "Cook the spaghetti over high heat in the boiling water until tender, 8 to 10 minutes, then reserve 1 cup of the cooking water.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Season the sauce with the salt and black pepper, then add the drained spaghetti and half of the reserved water. Toss over low heat until the spaghetti coats the sauce, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Take the skillet off the heat, scatter the basil over the top, and toss once more.",
+          "timers": []
+        },
+        {
+          "text": "Serve the spaghetti right away, divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/pasta-al-pomodoro",
+  "attribution": "Scullery Recipe Library"
+}

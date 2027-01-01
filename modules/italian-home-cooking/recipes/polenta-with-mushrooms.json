@@ -1,0 +1,135 @@
+{
+  "id": "polenta-with-mushrooms",
+  "title": "Polenta with Mushrooms",
+  "summary": "Cornmeal cooked low and slow until creamy, topped with mushrooms browned in butter and finished with parmesan.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 1800,
+    "total": 2100
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 cup cornmeal",
+          "amount": "1",
+          "unit": "cup",
+          "item": "cornmeal"
+        },
+        {
+          "text": "4 cups water",
+          "amount": "4",
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "text": "1 pound mushrooms, sliced",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "mushrooms",
+          "preparation": "sliced"
+        },
+        {
+          "text": "2 tablespoons unsalted butter",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "1 tablespoon olive oil",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "2 cloves garlic, minced",
+          "amount": "2",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1/2 cup parmesan cheese, grated",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "grated"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring the water to a boil over high heat in a medium saucepan.",
+          "timers": []
+        },
+        {
+          "text": "Whisk the cornmeal and the salt into the boiling water. Reduce the heat to low and cook, stirring often, until the polenta is thick and pulls from the pan, 40 to 45 minutes.",
+          "timers": [
+            2400
+          ]
+        },
+        {
+          "text": "Warm the olive oil and the butter in a large skillet over medium-high heat, add the mushrooms, and cook without stirring until browned, 6 to 8 minutes.",
+          "timers": [
+            360
+          ]
+        },
+        {
+          "text": "Add the garlic and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Season the mushrooms with the black pepper and scatter the parsley over the top.",
+          "timers": []
+        },
+        {
+          "text": "Spoon the polenta into bowls, top with the mushrooms, and pass the parmesan at the table.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/polenta-with-mushrooms",
+  "attribution": "Scullery Recipe Library"
+}

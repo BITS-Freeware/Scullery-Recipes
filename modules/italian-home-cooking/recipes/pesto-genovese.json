@@ -1,0 +1,99 @@
+{
+  "id": "pesto-genovese",
+  "title": "Pesto Genovese",
+  "summary": "Basil, pine nuts, garlic, and parmesan pounded into a loose paste, loosened with olive oil so it stays bright green.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 0,
+    "total": 900
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 cups fresh basil leaves, packed",
+          "amount": "2",
+          "unit": "cup",
+          "item": "basil",
+          "preparation": "packed"
+        },
+        {
+          "text": "1/4 cup pine nuts",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "pine nuts"
+        },
+        {
+          "text": "2 cloves garlic, minced",
+          "amount": "2",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1/2 cup parmesan cheese, grated",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "grated"
+        },
+        {
+          "text": "1/2 cup olive oil",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "text": "1/4 teaspoon salt",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Pound the basil, the pine nuts, and the garlic in a mortar until coarse, adding the oil a little at a time.",
+          "timers": []
+        },
+        {
+          "text": "Stir in the parmesan, the salt, and the pepper until combined.",
+          "timers": []
+        },
+        {
+          "text": "Taste and adjust the salt and pepper, then use the pesto right away or cover the surface with oil and chill.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "sauce"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/pesto-genovese",
+  "attribution": "Scullery Recipe Library",
+  "notes": "Store the pesto covered with oil in the refrigerator and use it within 4 days, or freeze it."
+}

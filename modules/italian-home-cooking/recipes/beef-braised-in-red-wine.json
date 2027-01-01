@@ -1,0 +1,165 @@
+{
+  "id": "beef-braised-in-red-wine",
+  "title": "Beef Braised in Red Wine",
+  "summary": "Beef chuck braised low in red wine with aromatics until it falls apart, the sauce reduced thick and glossy.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 900,
+    "cook": 9000,
+    "total": 9900
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 1/2 pounds beef chuck",
+          "amount": "1.5",
+          "unit": "lb",
+          "item": "beef chuck",
+          "preparation": "cut into 2-inch pieces"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 carrots, chopped",
+          "amount": "2",
+          "item": "carrot",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 celery stalks, chopped",
+          "amount": "2",
+          "item": "celery",
+          "preparation": "chopped"
+        },
+        {
+          "text": "3 cloves garlic, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "2 tablespoons tomato paste",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "text": "1 cup dry red wine",
+          "amount": "1",
+          "unit": "cup",
+          "item": "dry red wine"
+        },
+        {
+          "text": "2 cups beef stock",
+          "amount": "2",
+          "unit": "cup",
+          "item": "beef stock"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "2 bay leaves",
+          "amount": "2",
+          "item": "bay leaves"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Season the beef chuck with the salt and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil in a large Dutch oven over medium-high heat. Add the beef chuck in batches and brown on all sides, 8 to 10 minutes. Transfer to a plate.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Add the onion, the carrot, and the celery to the pot and cook over medium heat until the vegetables soften, 5 to 6 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Add the garlic and the tomato paste and cook over medium heat, stirring, until the paste darkens, 2 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Pour in the wine and bring to a simmer over medium-high heat, scraping up the browned bits, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Return the beef chuck to the pot with the bay leaves and pour in the beef stock. Bring to a simmer over medium heat, then cover and braise until the beef reads 145\u00b0F and is fork-tender, 3 hours.",
+          "timers": [
+            10800
+          ]
+        },
+        {
+          "text": "Lift the beef out and let it rest for 5 minutes before serving.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Discard the bay leaves, season with more salt and pepper if needed, scatter the parsley over the top, and serve.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/beef-braised-in-red-wine",
+  "attribution": "Scullery Recipe Library"
+}

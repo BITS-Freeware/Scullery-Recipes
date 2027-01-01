@@ -1,0 +1,106 @@
+{
+  "id": "spaghetti-cacio-e-pepe",
+  "title": "Spaghetti Cacio e Pepe",
+  "summary": "Pecorino and cracked black pepper melt into starchy pasta water, tossed off the heat until the sauce clings to every strand.",
+  "yield": {
+    "amount": "2",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 720,
+    "total": 1020
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "8 ounces spaghetti",
+          "amount": "8",
+          "unit": "ozm",
+          "item": "spaghetti"
+        },
+        {
+          "text": "1 cup pecorino romano, finely grated",
+          "amount": "1",
+          "unit": "cup",
+          "item": "pecorino",
+          "preparation": "finely grated"
+        },
+        {
+          "text": "1 tablespoon whole black peppercorns",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "black peppercorns"
+        },
+        {
+          "text": "1 tablespoon unsalted butter",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of water to a boil over high heat and stir in the salt.",
+          "timers": []
+        },
+        {
+          "text": "Toast the black peppercorns in a dry skillet over medium heat, crushing them with the back of a spoon, until fragrant, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Cook the spaghetti over high heat in the boiling water until tender, 8 to 10 minutes, then reserve 1 cup of the cooking water.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Melt the butter with 1/2 cup of the reserved water and the toasted pepper in a large skillet over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Add the drained spaghetti and toss over medium heat until the spaghetti coats the sauce, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Take the skillet off the heat, add the pecorino and half of the remaining reserved water, and toss until it melts into a glossy sauce, adding more water as needed.",
+          "timers": []
+        },
+        {
+          "text": "Serve the spaghetti right away, divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/spaghetti-cacio-e-pepe",
+  "attribution": "Scullery Recipe Library"
+}

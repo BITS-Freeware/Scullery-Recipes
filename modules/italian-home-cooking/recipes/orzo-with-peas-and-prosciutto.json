@@ -1,0 +1,131 @@
+{
+  "id": "orzo-with-peas-and-prosciutto",
+  "title": "Orzo with Peas and Prosciutto",
+  "summary": "Orzo cooked like risotto until creamy, finished with sweet peas and crisp prosciutto torn over the top.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 1200,
+    "total": 1500
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 1/4 cups orzo",
+          "amount": "1.25",
+          "unit": "cup",
+          "item": "orzo"
+        },
+        {
+          "text": "1 cup frozen peas",
+          "amount": "1",
+          "unit": "cup",
+          "item": "peas"
+        },
+        {
+          "text": "3 ounces prosciutto, coarsely chopped",
+          "amount": "3",
+          "unit": "ozm",
+          "item": "prosciutto",
+          "preparation": "coarsely chopped"
+        },
+        {
+          "text": "1 small onion, finely chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "finely chopped"
+        },
+        {
+          "text": "3 cups chicken stock, warm",
+          "amount": "3",
+          "unit": "cup",
+          "item": "chicken stock"
+        },
+        {
+          "text": "2 tablespoons unsalted butter",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "1/4 cup parmesan cheese, grated",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "grated"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Warm the stock in a small saucepan over low heat.",
+          "timers": []
+        },
+        {
+          "text": "Melt the butter in a large saucepan over medium heat, add the onion, and cook until soft, 4 to 5 minutes.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Add the orzo and cook over medium heat, stirring, until the edges turn golden, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Add stock one ladle at a time over medium heat, stirring, until each is absorbed before the next and the orzo is tender, about 12 to 14 minutes.",
+          "timers": [
+            720
+          ]
+        },
+        {
+          "text": "Stir the peas in during the last minute of cooking, then take the saucepan off the heat.",
+          "timers": []
+        },
+        {
+          "text": "Beat in the parmesan and season with the salt and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Serve the orzo divided between bowls, topped with the chopped prosciutto.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/orzo-with-peas-and-prosciutto",
+  "attribution": "Scullery Recipe Library"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "caprese-salad",
+  "title": "Caprese Salad",
+  "summary": "Tomatoes, mozzarella, and basil layered with olive oil and a splash of balsamic, the colors of the flag on one plate.",
+  "yield": { "amount": "4", "unit": "servings" },
+  "times": { "prep": 600, "cook": 0, "total": 600 },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        { "text": "4 large tomatoes, sliced", "amount": "4", "item": "tomato", "preparation": "sliced" },
+        { "text": "8 ounces fresh mozzarella, sliced", "amount": "8", "unit": "ozm", "item": "fresh mozzarella", "preparation": "sliced" },
+        { "text": "1/4 cup olive oil", "amount": "0.25", "unit": "cup", "item": "olive oil" },
+        { "text": "1 tablespoon balsamic vinegar", "amount": "1", "unit": "tbsp", "item": "balsamic vinegar" },
+        { "text": "1/2 teaspoon salt", "amount": "0.5", "unit": "tsp", "item": "salt" },
+        { "text": "1/4 teaspoon black pepper", "amount": "0.25", "unit": "tsp", "item": "black pepper" },
+        { "text": "1/4 cup fresh basil leaves", "amount": "0.25", "unit": "cup", "item": "basil" }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Assemble",
+      "steps": [
+        {
+          "text": "Slice the tomatoes and the mozzarella into even rounds.",
+          "timers": []
+        },
+        {
+          "text": "Layer the tomato and mozzarella rounds on a platter, alternating and tucking basil leaves between.",
+          "timers": []
+        },
+        {
+          "text": "Drizzle the olive oil over the top and spoon the balsamic vinegar around the platter.",
+          "timers": []
+        },
+        {
+          "text": "Season with the salt and black pepper and serve the caprese right away.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": ["appetizer"],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/caprese-salad",
+  "attribution": "Scullery Recipe Library"
+}

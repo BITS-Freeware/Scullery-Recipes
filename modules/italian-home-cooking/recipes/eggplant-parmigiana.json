@@ -1,0 +1,182 @@
+{
+  "id": "eggplant-parmigiana",
+  "title": "Eggplant Parmigiana",
+  "summary": "Eggplant slices fried golden, layered with tomato sauce, mozzarella, and parmesan, then baked until bubbling and browned.",
+  "yield": {
+    "amount": "6",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 1200,
+    "cook": 2400,
+    "total": 3600
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "2 large eggplant, sliced 1/4 inch thick",
+          "amount": "2",
+          "item": "eggplant",
+          "preparation": "sliced 1/4 inch thick"
+        },
+        {
+          "text": "1 1/2 cups all-purpose flour",
+          "amount": "1.5",
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "text": "2 eggs",
+          "amount": "2",
+          "item": "egg"
+        },
+        {
+          "text": "2 cups breadcrumbs",
+          "amount": "2",
+          "unit": "cup",
+          "item": "breadcrumbs"
+        },
+        {
+          "text": "1 quart vegetable oil for frying",
+          "amount": "1",
+          "unit": "quart",
+          "item": "vegetable oil"
+        },
+        {
+          "text": "28 ounces crushed tomatoes",
+          "amount": "28",
+          "unit": "ozm",
+          "item": "crushed tomatoes"
+        },
+        {
+          "text": "3 cloves garlic, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "3 tablespoons olive oil",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "12 ounces mozzarella cheese, shredded",
+          "amount": "12",
+          "unit": "ozm",
+          "item": "mozzarella",
+          "preparation": "shredded"
+        },
+        {
+          "text": "1 cup parmesan cheese, grated",
+          "amount": "1",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "grated"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped basil leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "basil",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 375\u00b0F (190\u00b0C) and grease a 9-by-13-inch baking dish.",
+          "timers": []
+        },
+        {
+          "text": "Salt the eggplant slices and let them drain in a colander for 30 minutes, then pat them dry.",
+          "timers": [
+            1800
+          ]
+        },
+        {
+          "text": "Warm the olive oil in a large skillet over medium heat, add the garlic, and cook until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Pour in the crushed tomatoes, bring to a simmer over medium heat, then reduce the heat to low and simmer, uncovered, until thickened, 15 to 20 minutes.",
+          "timers": [
+            900
+          ]
+        },
+        {
+          "text": "Season the sauce with the salt and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Set out three shallow bowls: the flour, the beaten eggs, and the breadcrumbs.",
+          "timers": []
+        },
+        {
+          "text": "Dredge each eggplant slice in the flour, then the egg, then the breadcrumbs.",
+          "timers": []
+        },
+        {
+          "text": "Heat the vegetable oil in a large skillet to 350\u00b0F (177\u00b0C) over medium-high heat.",
+          "timers": []
+        },
+        {
+          "text": "Fry the eggplant in batches over medium-high heat until golden on both sides, 2 to 3 minutes per side, and drain on paper towels.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Spread a thin layer of the sauce in the prepared dish, then layer eggplant, sauce, mozzarella, and parmesan, repeating until the eggplant is used.",
+          "timers": []
+        },
+        {
+          "text": "Bake at 375\u00b0F until bubbling and browned on top, 30 to 35 minutes.",
+          "timers": [
+            1800
+          ]
+        },
+        {
+          "text": "Let the parmigiana stand for 10 minutes, scatter the basil over the top, and serve.",
+          "timers": [
+            600
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/eggplant-parmigiana",
+  "attribution": "Scullery Recipe Library"
+}

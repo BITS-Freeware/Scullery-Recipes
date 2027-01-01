@@ -1,0 +1,13 @@
+{
+  "id": "cc.scullery.library.italian-home-cooking",
+  "version": "0.1.0",
+  "title": "Italian Home Cooking",
+  "description": "Thirty-five Italian home dishes built from ordinary pantry staples. Every recipe is written for the Scullery Recipe Library with help from AI tools and reviewed by people. None of the recipes has been kitchen-tested.",
+  "languages": ["en"],
+  "authors": ["Scullery Recipe Library"],
+  "publisher": "Bristlecone IT Services",
+  "license": "CC0-1.0",
+  "attribution": "Scullery Recipe Library (scullery.cc)",
+  "homepage": "https://scullery.cc/library/italian-home-cooking",
+  "minTaxonomyVersion": 1
+}

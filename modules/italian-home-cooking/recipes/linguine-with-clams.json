@@ -1,0 +1,137 @@
+{
+  "id": "linguine-with-clams",
+  "title": "Linguine with Clams",
+  "summary": "Clams steam open in white wine, garlic, and chili, and the briny liquor becomes a light sauce for the linguine.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1200,
+    "total": 1800
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 pound linguine",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "linguine"
+        },
+        {
+          "text": "2 pounds clams",
+          "amount": "2",
+          "unit": "lbm",
+          "item": "clams",
+          "preparation": "scrubbed"
+        },
+        {
+          "text": "1/2 cup dry white wine",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "dry white wine"
+        },
+        {
+          "text": "3 cloves garlic, thinly sliced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "thinly sliced"
+        },
+        {
+          "text": "1/2 teaspoon red pepper flakes",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "red pepper flakes"
+        },
+        {
+          "text": "3 tablespoons olive oil",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1 lemon, cut into wedges",
+          "amount": "1",
+          "item": "lemon"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of water to a boil over high heat and stir in the salt.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil, the garlic, and the red pepper flakes in a large pot with a tight-fitting lid over medium heat. Cook until the garlic is fragrant, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Add the clams, pour in the wine, cover, and steam over high heat until the clams open, 5 to 7 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Strain the steaming liquid through a fine-mesh sieve into a saucepan, reserving 2 cups, and discard any grit that passes through.",
+          "timers": []
+        },
+        {
+          "text": "Cook the linguine over high heat in the boiling water until tender, 8 to 10 minutes, then reserve 1/2 cup of the cooking water.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Bring the reserved clam liquid to a simmer over medium heat in the saucepan, then add the drained linguine and the remaining 1/2 cup of reserved water. Toss until the linguine coats the sauce, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Take the saucepan off the heat, stir in the parsley and half of the clams in their shells, and toss once more.",
+          "timers": []
+        },
+        {
+          "text": "Serve the linguine right away, divided between bowls, with the remaining clams and the lemon wedges.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/linguine-with-clams",
+  "attribution": "Scullery Recipe Library"
+}

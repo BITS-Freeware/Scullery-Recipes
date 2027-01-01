@@ -1,0 +1,109 @@
+{
+  "id": "spaghetti-aglio-e-olio",
+  "title": "Spaghetti Aglio e Olio",
+  "summary": "Garlic slices gold in olive oil, then a splash of pasta water turns the oil into a light sauce that coats the spaghetti.",
+  "yield": {
+    "amount": "2",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 720,
+    "total": 1020
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "8 ounces spaghetti",
+          "amount": "8",
+          "unit": "ozm",
+          "item": "spaghetti"
+        },
+        {
+          "text": "4 tablespoons extra-virgin olive oil",
+          "amount": "4",
+          "unit": "tbsp",
+          "item": "extra-virgin olive oil"
+        },
+        {
+          "text": "4 cloves garlic, thinly sliced",
+          "amount": "4",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "thinly sliced"
+        },
+        {
+          "text": "1/2 teaspoon red pepper flakes",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "red pepper flakes"
+        },
+        {
+          "text": "1/4 cup fresh parsley leaves, chopped",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of water to a boil over high heat and stir in the salt.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil, the garlic, and the red pepper flakes in a large skillet over medium-low heat until the garlic is pale gold, 3 to 4 minutes.",
+          "timers": [
+            180
+          ]
+        },
+        {
+          "text": "Cook the spaghetti over high heat in the boiling water until tender, 8 to 10 minutes, then reserve 1 cup of the cooking water.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Add the drained spaghetti and 1/4 cup of the reserved water to the skillet and toss over medium heat until the sauce coats the spaghetti, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Take the skillet off the heat, stir in the parsley, and toss again.",
+          "timers": []
+        },
+        {
+          "text": "Serve the spaghetti right away, divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/spaghetti-aglio-e-olio",
+  "attribution": "Scullery Recipe Library"
+}

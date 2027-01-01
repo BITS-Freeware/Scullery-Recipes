@@ -1,0 +1,170 @@
+{
+  "id": "rigatoni-with-sausage-and-fennel",
+  "title": "Rigatoni with Sausage and Fennel",
+  "summary": "Sausage browns and releases its fat, fennel seeds bloom in it, and crushed tomatoes reduce into a sauce that clings to the rigatoni.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1800,
+    "total": 2400
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 pound rigatoni",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "rigatoni"
+        },
+        {
+          "text": "1 pound Italian sausage",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "Italian sausage",
+          "preparation": "casings removed"
+        },
+        {
+          "text": "1 large fennel bulb, thinly sliced",
+          "amount": "1",
+          "item": "fennel",
+          "preparation": "thinly sliced"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "3 cloves garlic, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "1 teaspoon fennel seeds",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "fennel seeds"
+        },
+        {
+          "text": "28 ounces crushed tomatoes",
+          "amount": "28",
+          "unit": "ozm",
+          "item": "crushed tomatoes"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1/4 cup dry red wine",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "dry red wine"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Bring a large pot of salted water to a boil over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil in a large skillet over medium-high heat, add the sausage, and cook, breaking it apart, until browned and reads 160\u00b0F, 8 to 10 minutes.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Add the fennel and the onion and cook over medium heat until the vegetables soften, 5 to 6 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Add the garlic and the fennel seeds and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Pour in the wine and bring to a simmer over medium-high heat, scraping up the browned bits, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Stir in the crushed tomatoes, bring to a simmer over medium heat, then reduce the heat to low and simmer, uncovered, until thickened, 15 to 20 minutes.",
+          "timers": [
+            900
+          ]
+        },
+        {
+          "text": "Cook the rigatoni over high heat in the boiling water until tender, 10 to 12 minutes, then reserve 1 cup of the cooking water.",
+          "timers": [
+            600
+          ]
+        },
+        {
+          "text": "Season the sauce with the salt and black pepper, then add the drained rigatoni and half of the reserved water. Toss over low heat until the rigatoni coats the sauce, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Take the skillet off the heat, scatter the parsley over the top, and toss once more.",
+          "timers": []
+        },
+        {
+          "text": "Serve the rigatoni right away, divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/rigatoni-with-sausage-and-fennel",
+  "attribution": "Scullery Recipe Library"
+}

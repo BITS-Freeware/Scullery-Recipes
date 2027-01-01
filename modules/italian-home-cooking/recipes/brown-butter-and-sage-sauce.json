@@ -1,0 +1,85 @@
+{
+  "id": "brown-butter-and-sage-sauce",
+  "title": "Brown Butter and Sage Sauce",
+  "summary": "Butter browned nutty with sage, loosened with lemon, tossed with pasta or gnocchi so it coats every piece.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 300,
+    "cook": 180,
+    "total": 480
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1/2 cup unsalted butter",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "12 fresh sage leaves",
+          "amount": "12",
+          "item": "sage"
+        },
+        {
+          "text": "1 tablespoon lemon juice",
+          "amount": "1",
+          "unit": "tbsp",
+          "item": "lemon juice"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "text": "1/4 cup chopped parsley leaves",
+          "amount": "0.25",
+          "unit": "cup",
+          "item": "parsley",
+          "preparation": "chopped"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Melt the butter in a large skillet over medium heat, add the sage leaves, and cook, swirling the pan, until the butter foams and turns nutty, 3 to 4 minutes.",
+          "timers": [
+            180
+          ]
+        },
+        {
+          "text": "Take the skillet off the heat and stir in the lemon juice and the black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Scatter the parsley over the top, then spoon the sauce over the dish it accompanies or serve it alongside the main course.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "sauce"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/brown-butter-and-sage-sauce",
+  "attribution": "Scullery Recipe Library"
+}
