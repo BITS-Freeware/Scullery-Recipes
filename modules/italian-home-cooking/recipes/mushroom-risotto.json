@@ -1,0 +1,145 @@
+{
+  "id": "mushroom-risotto",
+  "title": "Mushroom Risotto",
+  "summary": "Mushrooms brown deep and set aside, then return to a slow-built risotto so the rice stays creamy and the mushrooms stay meaty.",
+  "yield": {
+    "amount": "4",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 600,
+    "cook": 1800,
+    "total": 2400
+  },
+  "ingredientSections": [
+    {
+      "name": "Ingredients",
+      "lines": [
+        {
+          "text": "1 1/2 cups arborio rice",
+          "amount": "1.5",
+          "unit": "cup",
+          "item": "arborio rice"
+        },
+        {
+          "text": "1 pound mushrooms, sliced",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "mushrooms",
+          "preparation": "sliced"
+        },
+        {
+          "text": "4 cups vegetable stock, warm",
+          "amount": "4",
+          "unit": "cup",
+          "item": "vegetable stock"
+        },
+        {
+          "text": "1/2 cup dry white wine",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "dry white wine"
+        },
+        {
+          "text": "1 small onion, finely chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "finely chopped"
+        },
+        {
+          "text": "3 tablespoons unsalted butter",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1/2 cup parmesan cheese, finely grated",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "finely grated"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/4 teaspoon black pepper",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Warm the stock in a small saucepan over low heat.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil in a large skillet over medium-high heat, add half the mushrooms, and cook until browned, 5 to 6 minutes. Transfer to a plate and repeat with the remaining mushrooms.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Melt 2 tablespoons of the butter in a large saucepan over medium heat, add the onion, and cook until soft, 4 to 5 minutes.",
+          "timers": [
+            240
+          ]
+        },
+        {
+          "text": "Add the rice and cook over medium heat, stirring, until the edges turn translucent, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Pour in the wine and cook over medium heat, stirring, until absorbed, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Add stock one ladle at a time over medium heat, stirring, until each is absorbed before the next, about 18 to 20 minutes.",
+          "timers": [
+            1080
+          ]
+        },
+        {
+          "text": "Stir the mushrooms back in, then take the saucepan off the heat and beat in the remaining butter and the parmesan.",
+          "timers": []
+        },
+        {
+          "text": "Season with the salt and black pepper, and serve the risotto right away, divided between bowls.",
+          "timers": []
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/mushroom-risotto",
+  "attribution": "Scullery Recipe Library"
+}

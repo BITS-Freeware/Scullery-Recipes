@@ -1,0 +1,261 @@
+{
+  "id": "lasagne-al-forno",
+  "title": "Lasagne al Forno",
+  "summary": "Layers of pasta, a slow beef rag\u00f9, b\u00e9chamel, and parmesan baked until the edges bubble and brown.",
+  "yield": {
+    "amount": "8",
+    "unit": "servings"
+  },
+  "times": {
+    "prep": 1200,
+    "cook": 2700,
+    "total": 3900
+  },
+  "ingredientSections": [
+    {
+      "name": "Rag\u00f9",
+      "lines": [
+        {
+          "text": "1 pound ground beef",
+          "amount": "1",
+          "unit": "lbm",
+          "item": "ground beef"
+        },
+        {
+          "text": "1/2 pound Italian sausage, casings removed",
+          "amount": "0.5",
+          "unit": "lbm",
+          "item": "Italian sausage"
+        },
+        {
+          "text": "1 onion, chopped",
+          "amount": "1",
+          "item": "onion",
+          "preparation": "chopped"
+        },
+        {
+          "text": "2 carrots, finely chopped",
+          "amount": "2",
+          "item": "carrot",
+          "preparation": "finely chopped"
+        },
+        {
+          "text": "2 celery stalks, finely chopped",
+          "amount": "2",
+          "item": "celery",
+          "preparation": "finely chopped"
+        },
+        {
+          "text": "3 garlic cloves, minced",
+          "amount": "3",
+          "unit": "clove",
+          "item": "garlic",
+          "preparation": "minced"
+        },
+        {
+          "text": "28 ounces crushed tomatoes",
+          "amount": "28",
+          "unit": "ozm",
+          "item": "crushed tomatoes"
+        },
+        {
+          "text": "2 tablespoons tomato paste",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "text": "1/2 cup dry red wine",
+          "amount": "0.5",
+          "unit": "cup",
+          "item": "dry red wine"
+        },
+        {
+          "text": "2 tablespoons olive oil",
+          "amount": "2",
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "text": "1 teaspoon salt",
+          "amount": "1",
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "text": "1/2 teaspoon black pepper",
+          "amount": "0.5",
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "name": "B\u00e9chamel",
+      "lines": [
+        {
+          "text": "3 tablespoons unsalted butter",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "text": "3 tablespoons all-purpose flour",
+          "amount": "3",
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "text": "3 cups whole milk",
+          "amount": "3",
+          "unit": "cup",
+          "item": "whole milk"
+        },
+        {
+          "text": "1/4 teaspoon ground nutmeg",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "ground nutmeg"
+        },
+        {
+          "text": "1/4 teaspoon salt",
+          "amount": "0.25",
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "name": "Assembly",
+      "lines": [
+        {
+          "text": "12 lasagne noodles",
+          "amount": "12",
+          "item": "lasagne noodles"
+        },
+        {
+          "text": "1 cup parmesan cheese, grated",
+          "amount": "1",
+          "unit": "cup",
+          "item": "parmesan",
+          "preparation": "grated"
+        },
+        {
+          "text": "1 cup whole-milk mozzarella cheese, shredded",
+          "amount": "1",
+          "unit": "cup",
+          "item": "mozzarella",
+          "preparation": "shredded"
+        }
+      ]
+    }
+  ],
+  "stepSections": [
+    {
+      "name": "Cook",
+      "steps": [
+        {
+          "text": "Heat the oven to 375\u00b0F (190\u00b0C) and grease a 9-by-13-inch baking dish.",
+          "timers": []
+        },
+        {
+          "text": "Warm the olive oil in a large Dutch oven over medium-high heat. Add the ground beef and the Italian sausage and cook, breaking the meat apart, until browned and reads 160\u00b0F, 8 to 10 minutes.",
+          "timers": [
+            480
+          ]
+        },
+        {
+          "text": "Add the onion, the carrots, and the celery and cook over medium heat until the vegetables soften, 5 to 6 minutes.",
+          "timers": [
+            300
+          ]
+        },
+        {
+          "text": "Add the garlic and cook over medium heat until fragrant, 1 minute.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Stir in the tomato paste and cook over medium heat, stirring, until darkened, 2 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Pour in the wine and bring to a simmer over medium-high heat, scraping up the browned bits, 2 to 3 minutes.",
+          "timers": [
+            120
+          ]
+        },
+        {
+          "text": "Stir in the crushed tomatoes, bring to a simmer over medium heat, then reduce the heat to low and simmer, partially covered, until thickened, 7200 seconds.",
+          "timers": [
+            7200
+          ]
+        },
+        {
+          "text": "Season the rag\u00f9 with the salt and black pepper.",
+          "timers": []
+        },
+        {
+          "text": "Melt the butter in a medium saucepan over medium heat, whisk in the flour, and cook until smooth and fragrant, 1 to 2 minutes.",
+          "timers": [
+            60
+          ]
+        },
+        {
+          "text": "Whisking constantly, pour in the milk in a slow stream and bring to a simmer over medium heat.",
+          "timers": []
+        },
+        {
+          "text": "Cook over medium heat, stirring, until the sauce thickens enough to coat the back of a spoon, 3 to 4 minutes, then whisk in the nutmeg and the salt.",
+          "timers": [
+            180
+          ]
+        },
+        {
+          "text": "Bring a large pot of salted water to a boil over high heat.",
+          "timers": []
+        },
+        {
+          "text": "Spread a thin layer of the b\u00e9chamel in the prepared dish.",
+          "timers": []
+        },
+        {
+          "text": "Layer a third of the rag\u00f9, four lasagne noodles, half the mozzarella, and half the parmesan over the b\u00e9chamel. Repeat with two more layers of rag\u00f9, noodles, mozzarella, and parmesan.",
+          "timers": []
+        },
+        {
+          "text": "Top with the remaining b\u00e9chamel, the remaining mozzarella, and the remaining parmesan.",
+          "timers": []
+        },
+        {
+          "text": "Bake at 375\u00b0F until bubbling and browned on top, 35 to 40 minutes.",
+          "timers": [
+            2100
+          ]
+        },
+        {
+          "text": "Let the lasagne stand for 10 minutes before cutting and serving.",
+          "timers": [
+            600
+          ]
+        }
+      ]
+    }
+  ],
+  "cuisine": "Italian",
+  "categories": [
+    "dinner"
+  ],
+  "tags": [],
+  "provenance": {
+    "written": "2026-12-28",
+    "writer": "Scullery Recipe Library",
+    "reviewer": "Recipe review, 2026-12-28",
+    "kitchenTested": false
+  },
+  "sourceURL": "https://scullery.cc/library/recipes/lasagne-al-forno",
+  "attribution": "Scullery Recipe Library"
+}
